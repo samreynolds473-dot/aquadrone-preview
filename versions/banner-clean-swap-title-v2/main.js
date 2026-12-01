@@ -95,7 +95,7 @@
     });
   });
 
-  // lead form — posts to FormSubmit (static host). Honeypot field name is company_website.
+  // lead form — posts to the endpoint on the form. Honeypot field name is _honey.
   const form = $('#leadForm');
   if (form) form.addEventListener('submit', async e => {
     e.preventDefault();
