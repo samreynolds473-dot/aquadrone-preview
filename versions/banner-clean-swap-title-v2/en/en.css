@@ -14,5 +14,7 @@ html[dir="ltr"] .hero h1{text-align:left;padding-inline-start:0}
 html[dir="ltr"] .hero h1 span{white-space:normal}
 html[dir="ltr"] .hero-side{justify-self:end;align-items:flex-start}
 html[dir="ltr"] .hero-side p,
-html[dir="ltr"] .hero h1{text-align:left}
+html[dir="ltr"] .hero h1,
+html[dir="ltr"] .hero-intro{text-align:left}
+html[dir="ltr"] .post ul,html[dir="ltr"] .post ol{margin:12px 0 0 1.2em}
 html[dir="ltr"] .banner .tl{text-align:left}

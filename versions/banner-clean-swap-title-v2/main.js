@@ -78,9 +78,9 @@
     });
   });
 
-  // lead form — PREVIEW ONLY, not wired to any backend
+  // lead form — posts to FormSubmit (static host). Honeypot field name is company_website.
   const form = $('#leadForm');
-  if (form) form.addEventListener('submit', e => {
+  if (form) form.addEventListener('submit', async e => {
     e.preventDefault();
     let ok = true;
     $$('[required]', form).forEach(f => {
@@ -89,10 +89,27 @@
       if (bad) ok = false;
     });
     const ph = $('#f-phone');
-    if (ph.value && !/^[0-9+\-\s()]{9,}$/.test(ph.value)) { ph.closest('.field').classList.add('err'); ok = false; }
+    if (ph && ph.value && !/^[0-9+\-\s()]{9,}$/.test(ph.value)) { ph.closest('.field').classList.add('err'); ok = false; }
     if (!ok) return;
-    // TODO: send to CRM / email service here.
-    $('#formBox').classList.add('done');
+    if (form.querySelector('[name="company_website"]')?.value) return;
+    const btn = form.querySelector('[type="submit"]');
+    if (btn) btn.disabled = true;
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/info@aquadrone.co.il', {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: new FormData(form)
+      });
+      if (!res.ok) throw new Error('form');
+      $('#formBox').classList.add('done');
+    } catch (err) {
+      if (btn) btn.disabled = false;
+      const he = document.documentElement.lang !== 'en';
+      const msg = he
+        ? 'לא הצלחנו לשלוח. התקשרו ל-053-464-1133 או כתבו ל-info@aquadrone.co.il.'
+        : 'We could not send this. Call 053-464-1133 or email info@aquadrone.co.il.';
+      form.insertAdjacentHTML('beforeend', '<p class="note" role="alert">' + msg + '</p>');
+    }
   });
 
   $('#yr').textContent = new Date().getFullYear();
