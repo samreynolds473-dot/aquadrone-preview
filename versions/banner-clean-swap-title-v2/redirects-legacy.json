@@ -1,0 +1,173 @@
+{
+  "host_note": "GitHub Pages cannot emit 301s. This map is the list to install on a host that can. Do not publish the from-URLs as pages.",
+  "rules": [
+    {
+      "from": "/הדור-הבא-של-רחפני-הניקוי-7/",
+      "to": "/ניקוי-מבנים-באמצעות-רחפן/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/en/הדור-הבא-של-רחפני-הניקוי-7/",
+      "to": "/en/ניקוי-מבנים-באמצעות-רחפן/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/הדור-הבא-של-רחפני-הניקוי-2/",
+      "to": "/ניקוי-מבנים-בגובה-באמצעות-רחפן/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/en/הדור-הבא-של-רחפני-הניקוי-2/",
+      "to": "/en/ניקוי-מבנים-בגובה-באמצעות-רחפן/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/הדור-הבא-של-רחפני-הניקוי-5/",
+      "to": "/תחזוקת-חזיתות-וערך-הנדלן/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/en/הדור-הבא-של-רחפני-הניקוי-5/",
+      "to": "/en/תחזוקת-חזיתות-וערך-הנדלן/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/הדור-הבא-של-רחפני-הניקוי-4/",
+      "to": "/ניקוי-רחפני-מהפכת-התחזוקה/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/en/הדור-הבא-של-רחפני-הניקוי-4/",
+      "to": "/en/ניקוי-רחפני-מהפכת-התחזוקה/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/הדור-הבא-של-רחפני-הניקוי-6/",
+      "to": "/מתי-לנקות-חזית-בניין/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/en/הדור-הבא-של-רחפני-הניקוי-6/",
+      "to": "/en/מתי-לנקות-חזית-בניין/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/הדור-הבא-של-רחפני-הניקוי-8/",
+      "to": "/ניקוי-פאנלים-סולאריים-עם-רחפן/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/en/הדור-הבא-של-רחפני-הניקוי-8/",
+      "to": "/en/ניקוי-פאנלים-סולאריים-עם-רחפן/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/ניקוי-חלונות-בגובה-ללא-סנפלינג-הפתר/",
+      "to": "/ניקוי-חלונות-בגובה-באמצעות-רחפן/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/en/ניקוי-חלונות-בגובה-ללא-סנפלינג-הפתר/",
+      "to": "/en/ניקוי-חלונות-בגובה-באמצעות-רחפן/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/1308-2/",
+      "to": "/ניקוי-חזיתות-מסחריות/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/en/1308-2/",
+      "to": "/en/ניקוי-חזיתות-מסחריות/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/service/מבנים-מסחריים-2/",
+      "to": "/service/מבנים-מסחריים/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/en/service/מבנים-מסחריים-2/",
+      "to": "/en/service/מבנים-מסחריים/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/service/סולארי-וגגות/",
+      "to": "/service/סולרי-וגגות/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/en/service/סולארי-וגגות/",
+      "to": "/en/service/סולרי-וגגות/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/service/סולי-וגגות/",
+      "to": "/service/סולרי-וגגות/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/en/service/סולי-וגגות/",
+      "to": "/en/service/סולרי-וגגות/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/service/סולרי-ודגות/",
+      "to": "/service/סולרי-וגגות/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/en/service/סולרי-ודגות/",
+      "to": "/en/service/סולרי-וגגות/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/כמה-עולה-ניקוי-חזית-בניין-באזצעון-רחפן/",
+      "to": "/כמה-עולה-ניקוי-חזית-בניין-באמצעות-רחפן/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/en/כמה-עולה-ניקוי-חזית-בניין-באזצעון-רחפן/",
+      "to": "/en/כמה-עולה-ניקוי-חזית-בניין-באמצעות-רחפן/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/service/סולרי-וגות/",
+      "to": "/service/סולרי-וגגות/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    },
+    {
+      "from": "/en/service/סולרי-וגות/",
+      "to": "/en/service/סולרי-וגגות/",
+      "status": 301,
+      "note": "Data only. GitHub Pages cannot send this redirect."
+    }
+  ]
+}
