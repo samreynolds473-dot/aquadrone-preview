@@ -10,7 +10,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0a0b0d">
 <link rel="icon" href="../assets/logos/favicon.png">
-<link rel="preload" as="image" href="../assets/img/hero-poster-lite.webp">
+<link rel="preload" as="image" href="../assets/img/hero-poster-640.webp" imagesrcset="../assets/img/hero-poster-640.webp 640w, ../assets/img/hero-poster-lite.webp 1280w" imagesizes="100vw">
 <link rel="stylesheet" href="../styles.css?v=31">
 <link rel="stylesheet" href="../swap.css?v=5">
 <link rel="stylesheet" href="../home-nav.css?v=1">
@@ -123,8 +123,12 @@
 <main id="top">
 <!-- HERO -->
 <section class="hero">
- <img class="poster" src="../assets/img/hero-poster-lite.webp" alt="A drone washing a glass tower facade" width="1280" height="720">
- <video id="heroVideo" muted loop playsinline preload="none" poster="../assets/img/hero-poster-lite.webp" data-src-desktop="../assets/video/hero-lite.mp4" data-src-mobile="../assets/video/hero-lite-720.mp4"></video>
+ <picture>
+  <source type="image/avif" srcset="../assets/img/hero-poster-lite.avif">
+  <source type="image/webp" srcset="../assets/img/hero-poster-640.webp 640w, ../assets/img/hero-poster-lite.webp 1280w" sizes="100vw">
+  <img class="poster" src="../assets/img/hero-poster-lite.webp" alt="A drone washing a glass tower facade" width="1280" height="720">
+ </picture>
+ <video id="heroVideo" muted loop playsinline preload="none" poster="../assets/img/hero-poster-640.webp" data-src-desktop="../assets/video/hero-lite.mp4" data-src-mobile="../assets/video/hero-lite-720.mp4"></video>
  <div class="hero-grid" aria-hidden="true"></div>
  <div class="wrap">
   <div class="hero-top">
@@ -165,7 +169,7 @@
     <span class="svc-photo-cap"><span>Homes and residential</span><span class="svc-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
    </a>
    <a class="svc-photo" href="service/סולרי-וגגות/">
-    <img src="../assets/img/service-solar-v2.jpg" alt="ניקוי פאנלים סולאריים וגגות באמצעות רחפן" width="969" height="480" loading="lazy" style="object-position:center 40%">
+    <img src="../assets/img/service-solar-v2.webp" alt="ניקוי פאנלים סולאריים וגגות באמצעות רחפן" width="969" height="480" loading="lazy" style="object-position:center 40%">
     <span class="svc-photo-cap"><span>Solar and roofs</span><span class="svc-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
    </a>
    <a class="svc-photo" href="service/תעשייה-ותשתיות/">
@@ -192,7 +196,7 @@
     <div class="handle"><span><svg><use href="#i-lr"/></svg></span></div>
    </div>
    <div class="media-card rv d2">
-    <video class="lazyvid" muted loop playsinline preload="none" poster="../assets/img/wall-poster.jpg" data-src="../assets/video/wall-lite.mp4"></video>
+    <video class="lazyvid" muted loop playsinline preload="none" poster="../assets/img/wall-poster.webp" data-src="../assets/video/wall-lite.mp4"></video>
     <div class="cap"><h3>Targeted cleaning with active detergent</h3><p>Precise high-pressure spraying, right from the site.</p></div>
    </div>
   </div>
@@ -262,7 +266,7 @@
   <div class="center rv"><a class="btn btn-dark" href="#contact">Want to hear more? Contact us<svg><use href="#i-arrow"/></svg></a></div>
 
   <div class="banner rv">
-   <video class="lazyvid from-air" muted loop playsinline preload="none" poster="../assets/img/commercial-original-poster.jpg" data-src="../assets/video/banner-lite.mp4"></video>
+   <video class="lazyvid from-air" muted loop playsinline preload="none" poster="../assets/img/commercial-original-poster.webp" data-src="../assets/video/banner-lite.mp4"></video>
    <p class="tl">Smart, efficient facade cleaning with advanced drones</p>
    <img class="tr" src="../assets/logos/aquadrone-wordmark.png" alt="Aquadrone" style="filter:brightness(2.2)" width="1200" height="106">
    <div class="in">
@@ -374,7 +378,7 @@
 <!-- CONTACT / LEAD FORM -->
 
 <section class="dark pad contact" id="contact">
- <video class="lazyvid" poster="../assets/img/contact-stable-poster.jpg" preload="none" muted loop playsinline data-src="../assets/video/contact-lite.mp4"></video>
+ <video class="lazyvid" poster="../assets/img/contact-stable-poster.webp" preload="none" muted loop playsinline data-src="../assets/video/contact-lite.mp4"></video>
  <div class="wrap">
   <div class="rv">
    <p class="eyebrow">Contact</p>
@@ -423,7 +427,7 @@
 Facade and window cleaning
 <strong>with drones</strong>
 
-<p>Aquadrone specialises in drone cleaning for facades and windows - an advanced, safe and cost-effective way to clean buildings at height, without scaffolding, ropes or the usual risks. For details on drone window cleaning in towers and high-rise buildings, see <a href="../en/ניקוי-חלונות-בגובה-באמצעות-רחפן/">drone window cleaning</a>. Cleaning by drone can reach every facade safely, throughout Israel.</p>
+<p>Aquadrone specialises in drone cleaning for facades and windows - an advanced, safe and cost-effective way to clean buildings at height, without scaffolding, ropes or the usual risks. For details on drone window cleaning in towers and high-rise buildings, see <a href="../en/ניקוי-חלונות-בגובה-באמצעות-רחפן/">high-rise window washing</a>. Cleaning by drone can reach every facade safely, throughout Israel.</p>
  aqd-hero-wa v2 <a href="../en/contact-us/">Get a quote</a>
 
 Join the change
@@ -586,7 +590,7 @@ If you're unsure about something, have a question we haven't answered or need mo
 
 <p>FAQ</p>
 
-<p>A cleaning drone cleans buildings at height: it is connected to a water system on the ground, sprays a cleaning agent and rinses with purified water, while our licensed operators stay on the ground, with no scaffolding. Aquadrone is a drone cleaning company that cleans facades, windows, curtain walls, roofs and solar panels throughout Israel. For windows on towers and high-rise buildings, see <a href="../en/ניקוי-חלונות-בגובה-באמצעות-רחפן/">drone window cleaning</a>; for facades, see <a href="../en/ניקוי-חזיתות-מבנים-באמצעות-רחפן-המד/">facade cleaning without scaffolding</a>.</p>
+<p>A cleaning drone cleans buildings at height: it is connected to a water system on the ground, sprays a cleaning agent and rinses with purified water, while our licensed operators stay on the ground, with no scaffolding. Aquadrone is a drone cleaning company that cleans facades, windows, curtain walls, roofs and solar panels throughout Israel. For windows on towers and high-rise buildings, see <a href="../en/ניקוי-חלונות-בגובה-באמצעות-רחפן/">high-rise window washing</a>; for facades, see <a href="../en/ניקוי-חזיתות-מבנים-באמצעות-רחפן-המד/">facade cleaning without scaffolding</a>.</p>
 
 <p>Yes. With strong water pressure, our wide range of detergents and the drone's ability to reach complex areas easily, we can carry out a deep, thorough clean that removes stubborn dirt from both the windows and the building's cladding.</p>
 

@@ -10,7 +10,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0a0b0d">
 <link rel="icon" href="assets/logos/favicon.png">
-<link rel="preload" as="image" href="assets/img/hero-poster-lite.webp">
+<link rel="preload" as="image" href="assets/img/hero-poster-640.webp" imagesrcset="assets/img/hero-poster-640.webp 640w, assets/img/hero-poster-lite.webp 1280w" imagesizes="100vw">
 <link rel="stylesheet" href="styles.css?v=31">
 <link rel="stylesheet" href="swap.css?v=5">
 <link rel="stylesheet" href="home-nav.css?v=1">
@@ -122,8 +122,12 @@
 <main id="top">
 <!-- HERO -->
 <section class="hero">
- <img class="poster" src="assets/img/hero-poster-lite.webp" alt="רחפן שוטף חזית זכוכית של מגדל" width="1280" height="720">
- <video id="heroVideo" muted loop playsinline preload="none" poster="assets/img/hero-poster-lite.webp" data-src-desktop="assets/video/hero-lite.mp4" data-src-mobile="assets/video/hero-lite-720.mp4"></video>
+ <picture>
+  <source type="image/avif" srcset="assets/img/hero-poster-lite.avif">
+  <source type="image/webp" srcset="assets/img/hero-poster-640.webp 640w, assets/img/hero-poster-lite.webp 1280w" sizes="100vw">
+  <img class="poster" src="assets/img/hero-poster-lite.webp" alt="רחפן שוטף חזית זכוכית של מגדל" width="1280" height="720">
+ </picture>
+ <video id="heroVideo" muted loop playsinline preload="none" poster="assets/img/hero-poster-640.webp" data-src-desktop="assets/video/hero-lite.mp4" data-src-mobile="assets/video/hero-lite-720.mp4"></video>
  <div class="hero-grid" aria-hidden="true"></div>
  <div class="wrap">
   <div class="hero-top">
@@ -163,7 +167,7 @@
     <span class="svc-photo-cap"><span>בתים ומגורים</span><span class="svc-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
    </a>
    <a class="svc-photo" href="service/סולרי-וגגות/">
-    <img src="assets/img/service-solar-v2.jpg" alt="ניקוי פאנלים סולאריים וגגות באמצעות רחפן" width="969" height="480" loading="lazy" style="object-position:center 40%">
+    <img src="assets/img/service-solar-v2.webp" alt="ניקוי פאנלים סולאריים וגגות באמצעות רחפן" width="969" height="480" loading="lazy" style="object-position:center 40%">
     <span class="svc-photo-cap"><span>סולארי וגגות</span><span class="svc-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
    </a>
    <a class="svc-photo" href="service/תעשייה-ותשתיות/">
@@ -190,7 +194,7 @@
     <div class="handle"><span><svg><use href="#i-lr"/></svg></span></div>
    </div>
    <div class="media-card rv d2">
-    <video class="lazyvid" muted loop playsinline preload="none" poster="assets/img/wall-poster.jpg" data-src="assets/video/wall-lite.mp4"></video>
+    <video class="lazyvid" muted loop playsinline preload="none" poster="assets/img/wall-poster.webp" data-src="assets/video/wall-lite.mp4"></video>
     <div class="cap"><h3>ניקוי ממוקד עם סבון פעיל</h3><p>התזה בלחץ גבוה ומדויק – ישירות מהשטח.</p></div>
    </div>
   </div>
@@ -260,7 +264,7 @@
   <div class="center rv"><a class="btn btn-dark" href="#contact">רוצים לשמוע עוד? צרו קשר<svg><use href="#i-arrow"/></svg></a></div>
 
   <div class="banner rv">
-   <video class="lazyvid from-air" muted loop playsinline preload="none" poster="assets/img/commercial-original-poster.jpg" data-src="assets/video/banner-lite.mp4"></video>
+   <video class="lazyvid from-air" muted loop playsinline preload="none" poster="assets/img/commercial-original-poster.webp" data-src="assets/video/banner-lite.mp4"></video>
    <p class="tl">ניקוי חזיתות חכם ויעיל בעזרת רחפנים מתקדמים</p>
    <img class="tr" src="assets/logos/aquadrone-wordmark.png" alt="אקוודרון" style="filter:brightness(2.2)" width="1200" height="106">
    <div class="in">
@@ -372,7 +376,7 @@
 <!-- CONTACT / LEAD FORM -->
 
 <section class="dark pad contact" id="contact">
- <video class="lazyvid" poster="assets/img/contact-stable-poster.jpg" preload="none" muted loop playsinline data-src="assets/video/contact-lite.mp4"></video>
+ <video class="lazyvid" poster="assets/img/contact-stable-poster.webp" preload="none" muted loop playsinline data-src="assets/video/contact-lite.mp4"></video>
  <div class="wrap">
   <div class="rv">
    <p class="eyebrow">Contact</p>
@@ -421,7 +425,7 @@
 ניקוי חזיתות וחלונות
 <strong>באמצעות רחפנים</strong>
 
-<p>אקוודרון מתמחה בניקוי עם רחפן לחזיתות וחלונות – פתרון מתקדם, בטוח וחסכוני לניקוי מבנים בגובה, ללא פיגומים, חבלים וסיכונים. לפירוט על ניקוי חלונות ברחפן במגדלים ובבניינים רבי קומות, ראו <a href="ניקוי-חלונות-בגובה-באמצעות-רחפן/">ניקוי חלונות</a>. ניקוי באמצעות רחפן מאפשר להגיע לכל חזית בבטחה, בכל רחבי ישראל.</p>
+<p>אקוודרון מתמחה בניקוי עם רחפן לחזיתות וחלונות – פתרון מתקדם, בטוח וחסכוני לניקוי מבנים בגובה, ללא פיגומים, חבלים וסיכונים. לפירוט על ניקוי חלונות ברחפן במגדלים ובבניינים רבי קומות, ראו <a href="ניקוי-חלונות-בגובה-באמצעות-רחפן/">שטיפת חלונות בגובה</a>. ניקוי באמצעות רחפן מאפשר להגיע לכל חזית בבטחה, בכל רחבי ישראל.</p>
  aqd-hero-wa v2 <a href="contact-us/">לקבלת הצעת מחיר</a>
 
 הצטרפו לשינוי
