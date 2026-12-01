@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aquadrone | Drone facade, window and roof cleaning, with no scaffolding</title>
+<meta name="description" content="Aquadrone cleans facades, windows, roofs and solar panels by drone, from the ground, with no scaffolding, no ropes and no rope access.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0a0b0d">
+<link rel="icon" href="../assets/logos/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&family=Rubik:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../assets/img/hero-poster.jpg">
+<link rel="stylesheet" href="../styles.css?v=29">
+<link rel="stylesheet" href="../swap.css?v=5">
+<link rel="stylesheet" href="../home-nav.css?v=1">
+<link rel="stylesheet" href="../home-hero.css?v=12">
+<link rel="stylesheet" href="en.css?v=2">
+</head>
+<body class="home">
+<!-- Icon sprite (original line icons) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m6-6-6 6 6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 1v10M1 6h10"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path d="M10 10h4v4h-4z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M15 9.2c-.6-.8-1.7-1.2-3-1.2-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .9 3 2.1-1.3 1.9-3 1.9c-1.3 0-2.5-.5-3.1-1.3M12 6.5V8m0 8v1.5"/></symbol>
+  <symbol id="i-reach" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l5-3v15M9 21h11V4l-6 2v15"/><path d="M12 10h0M16 9h0M12 14h0M16 13h0M16 17h0"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5" stroke-linecap="round"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="m12 2 9 5v10l-9 5-9-5V7z"/><path d="m3 7 9 5 9-5M12 12v10"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 3s6 6.4 6 11a6 6 0 0 1-12 0c0-4.6 6-11 6-11z"/><path d="M9 14.5a3 3 0 0 0 3 3" stroke-linecap="round"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-13 15-14-1 10-6 15-14 15"/><path d="M5 19 13 11"/></symbol>
+  <symbol id="i-drone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="5" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="m7 7 3 3m7-3-3 3m-7 7 3-3m7 3-3-3"/><rect x="9.5" y="9.5" width="5" height="5" rx="1.2"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V4h3M21 7V4h-3M3 17v3h3M21 17v3h-3"/><circle cx="12" cy="12" r="3.5"/><path d="M12 8.5V7M12 17v-1.5"/></symbol>
+  <symbol id="i-spray" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h6l2-2h3v4h-3l-2-2"/><path d="M18 8l2-1M18.5 12H21M18 16l2 1"/></symbol>
+  <symbol id="i-ground" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><circle cx="8" cy="7" r="2"/><path d="M8 9v6l-2 6M8 15l2 6M5 12h6"/><path d="M14 5h6M17 5v4" /><path d="M11 11l5-3" stroke-dasharray="1.5 2"/></symbol>
+  <symbol id="i-360" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><ellipse cx="12" cy="12" rx="9" ry="4"/><path d="M12 3v18" stroke-dasharray="2 2"/><path d="m18 14.8 2.2-.9-.9 2.3"/></symbol>
+  <symbol id="i-survey" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H6a1 1 0 0 0-1 1v15a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1h-3"/><rect x="9" y="2.5" width="6" height="3" rx="1"/><path d="m9 12 2 2 4-4M9 17h6"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-lr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 3.8h2.1c.5 0 .9.3 1 .8l.7 2.5a1 1 0 0 1-.4 1.1l-1.5.9a12.2 12.2 0 0 0 6.6 6.6l.9-1.5a1 1 0 0 1 1.1-.4l2.5.7c.5.1.8.5.8 1v2.1c0 .9-.7 1.6-1.6 1.6C9.6 20.2 3.8 14.4 3.8 5.4c0-.9.7-1.6 1.6-1.6z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2a9.7 9.7 0 0 0-8.3 14.8L2.4 21.6l4.8-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.3 11.3 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.3c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.2H8v3.2h2.6V22H14v-10.3h2.6l.4-3.2z"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 8.5h3.2V20H4.5zM6.1 3.5a1.9 1.9 0 1 1 0 3.8 1.9 1.9 0 0 1 0-3.8zM10 8.5h3v1.6h.1c.4-.8 1.5-1.8 3.1-1.8 3.3 0 3.9 2.2 3.9 5V20h-3.2v-5.9c0-1.4 0-3.2-2-3.2s-2.2 1.5-2.2 3.1v6H10z"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.3v13.4a2.9 2.9 0 1 1-2-2.8V9.2a6.2 6.2 0 1 0 5.3 6.2V8.6a7.9 7.9 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.7z"/></symbol>
+ </defs>
+</svg>
+
+
+<header class="header" id="header">
+ <div class="wrap">
+  <a class="logo" href="./" aria-label="Home"><img src="../assets/logos/aquadrone-wordmark.png" alt="AquaDrone" width="249" height="22"></a>
+  <nav class="nav" aria-label="Main">
+   <div class="nav-svc" id="navSvc">
+    <a href="our-services/">Services</a>
+    <button type="button" class="nav-svc-btn" id="navSvcBtn" aria-expanded="false" aria-controls="navSvcMenu" aria-haspopup="true" aria-label="Open the services list"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.2 4.3 6 8.1 9.8 4.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="nav-svc-menu" id="navSvcMenu">
+     <div class="nav-svc-panel">
+      <a href="our-services/commercial/">Commercial buildings</a>
+      <a href="our-services/residential/">Homes and residential</a>
+      <a href="our-services/solar/">Solar and roofs</a>
+      <a href="our-services/industry/">Industry and infrastructure</a>
+     </div>
+    </div>
+   </div>
+   <a href="about/">About</a><a href="blog/">Blog</a><a href="contact-us/">Contact</a>
+  </nav>
+  <div class="header-cta">
+   <a class="lang-pill" href="../" lang="he">עב</a>
+   <a class="btn btn-ghost btn-sm" href="https://wa.me/972534641133" target="_blank" rel="noopener">WhatsApp</a>
+   <a class="btn btn-primary btn-sm quote-cta" href="#contact">Get a quote</a>
+   <button class="burger" id="burger" aria-label="Open menu"><i></i></button>
+  </div>
+ </div>
+</header>
+<div class="mnav" id="mnav">
+ <button class="mnav-close" id="mclose" aria-label="Close menu">✕</button>
+ <a class="lang-pill" href="../" lang="he">עב</a>
+ <div class="mnav-svc" id="mnavSvc">
+  <div class="mnav-svc-row">
+   <a href="our-services/">Services</a>
+   <button type="button" class="mnav-svc-btn" id="mnavSvcBtn" aria-expanded="false" aria-controls="mnavSvcMenu" aria-haspopup="true" aria-label="Open the services list"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.2 4.3 6 8.1 9.8 4.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
+  <div class="mnav-svc-menu" id="mnavSvcMenu">
+   <a href="our-services/commercial/">Commercial buildings</a>
+   <a href="our-services/residential/">Homes and residential</a>
+   <a href="our-services/solar/">Solar and roofs</a>
+   <a href="our-services/industry/">Industry and infrastructure</a>
+  </div>
+ </div>
+ <a href="about/">About</a><a href="blog/">Blog</a><a href="contact-us/">Contact</a>
+ <a class="btn btn-primary" href="#contact">Get a quote</a>
+</div>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+ <img class="poster" src="../assets/img/hero-poster.jpg" alt="">
+ <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="../assets/img/hero-poster.jpg" data-src-desktop="../assets/video/hero.mp4" data-src-mobile="../assets/video/hero-720.mp4"></video>
+ <div class="hero-grid" aria-hidden="true"></div>
+ <div class="wrap">
+  <div class="hero-top">
+   <p class="hero-kicker" dir="ltr"><b>AQUADRONE</b><span> — AERIAL CLEANING SYSTEMS</span></p>
+   
+  </div>
+  <div class="hero-split">
+   <h1><span>Facade and window cleaning,</span><span class="accent">fast and precise</span></h1>
+   <div class="hero-side">
+    <p>Aquadrone cleans facades, windows, roofs and solar panels by drone: an advanced, safe and cost-effective way to maintain buildings at height, with no scaffolding, ropes or risk.</p>
+    <a class="btn btn-primary btn-lg" href="#contact">Get a quote <svg><use href="#i-arrow"/></svg></a>
+   </div>
+  </div>
+ </div>
+ <div class="hero-foot">
+  <a class="hero-scroll" href="#sectors"><span class="hero-scroll-line" aria-hidden="true"></span><span class="hero-scroll-label">Scroll to explore</span></a>
+ </div>
+</section>
+
+<!-- SECTORS -->
+<section class="light pad sectors" id="sectors">
+ <div class="wrap">
+  <div class="center svc-intro">
+   <p class="eyebrow">Facade · Windows · Roofs · Solar</p>
+   <h2 class="h2 title-v2" style="margin-top:14px"><span>Smart cleaning for every building.</span> <span class="tv2-b">No rope access. No compromises.</span></h2>
+   <p class="lead">A new way to clean facades at height, with precision, safety and shorter working times. The method, water, pressure and detergent are matched to each building.</p>
+   <a class="btn btn-dark" href="#contact">Want to hear more? Contact us <svg><use href="#i-arrow"/></svg></a>
+  </div>
+  <div class="svc-cards">
+   <a class="svc-photo" href="our-services/commercial/">
+    <img src="../assets/img/service-commercial.jpg" alt="Commercial building cleaning by drone" width="1394" height="1857" loading="lazy" style="object-position:32% 40%">
+    <span class="svc-photo-cap"><span>Commercial buildings</span><span class="svc-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
+   </a>
+   <a class="svc-photo" href="our-services/residential/">
+    <img src="../assets/img/residential-card-1200.webp" srcset="../assets/img/residential-card-800.webp 800w, ../assets/img/residential-card-1200.webp 1200w" sizes="(max-width: 820px) 46vw, 320px" alt="רחפן עם כבל שוטף חזית של מגדל Residential לבן עם מרפסות מעוגלות" width="1200" height="1600" loading="lazy" style="object-position:center 35%">
+    <span class="svc-photo-cap"><span>Homes and residential</span><span class="svc-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
+   </a>
+   <a class="svc-photo" href="our-services/solar/">
+    <img src="../assets/img/service-solar-v2.jpg" alt="ניקוי פאנלים סולאריים וגגות באמצעות רחפן" width="969" height="480" loading="lazy" style="object-position:center 40%">
+    <span class="svc-photo-cap"><span>Solar and roofs</span><span class="svc-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
+   </a>
+   <a class="svc-photo" href="our-services/industry/">
+    <img src="../assets/img/industry-card-1600.webp" srcset="../assets/img/industry-card-800.webp 800w, ../assets/img/industry-card-1600.webp 1600w" sizes="(max-width: 820px) 46vw, 320px" alt="ניקוי Industry and infrastructure באמצעות רחפן" width="1600" height="1200" loading="lazy" style="object-position:35% 72%">
+    <span class="svc-photo-cap"><span>Industry and infrastructure</span><span class="svc-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
+   </a>
+  </div>
+ </div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section class="dark pad" id="results">
+ <div class="wrap">
+  <div class="center">
+   <p class="eyebrow rv">PURE precision</p>
+   <h2 class="h2 rv d1" style="margin-top:14px">See the result. <span class="accent">Feel the difference.</span></h2>
+   <p class="lead rv d2" style="margin-top:16px">Drag the slider to compare the wall before and after the drone pass.</p>
+  </div>
+  <div class="ba-grid">
+   <div class="ba rv" id="ba" style="--pos:50%" role="slider" aria-label="Before and after comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+    <img src="../assets/img/tank-before-1600.webp" srcset="../assets/img/tank-before-1600.webp 1600w, ../assets/img/tank-before-2400.webp 2400w" sizes="(min-width: 900px) 820px, 100vw" alt="Tank roof before cleaning" width="2400" height="1615" loading="lazy">
+    <div class="after-wrap"><img src="../assets/img/tank-after-1600.webp" srcset="../assets/img/tank-after-1600.webp 1600w, ../assets/img/tank-after-2400.webp 2400w" sizes="(min-width: 900px) 820px, 100vw" alt="Tank roof after cleaning" width="2400" height="1615" loading="lazy"></div>
+    <span class="lbl l">Before</span><span class="lbl r">After</span>
+    <div class="handle"><span><svg><use href="#i-lr"/></svg></span></div>
+   </div>
+   <div class="media-card rv d2">
+    <video class="lazyvid" muted loop playsinline preload="none" poster="../assets/img/wall-poster.jpg" data-src="../assets/video/wall.mp4"></video>
+    <div class="cap"><span class="live">LIVE</span><h3>Targeted cleaning with active detergent</h3><p>Precise high-pressure spraying, right from the site.</p></div>
+   </div>
+  </div>
+  <div class="ba-mini-row">
+   <div class="ba rv" id="ba-2" style="--pos:50%" role="slider" aria-label="Dome roof before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+    <img src="../assets/img/dome-before.jpg" alt="Dome roof before cleaning" width="1800" height="1012" loading="lazy">
+    <div class="after-wrap"><img src="../assets/img/dome-after.jpg" alt="Dome roof after cleaning" width="1800" height="1012" loading="lazy"></div>
+    <span class="lbl l">Before</span><span class="lbl r">After</span>
+    <div class="handle"><span><svg><use href="#i-lr"/></svg></span></div>
+   </div>
+   <div class="ba rv d2" id="ba-3" style="--pos:50%" role="slider" aria-label="Window before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+    <img src="../assets/img/window-before-aligned-1500.webp" srcset="../assets/img/window-before-aligned-1000.webp 1000w, ../assets/img/window-before-aligned-1500.webp 1500w" sizes="(min-width: 900px) 640px, 100vw" alt="Window before cleaning" width="1500" height="2000" loading="lazy">
+    <div class="after-wrap"><img src="../assets/img/window-after-aligned-1500.webp" srcset="../assets/img/window-after-aligned-1000.webp 1000w, ../assets/img/window-after-aligned-1500.webp 1500w" sizes="(min-width: 900px) 640px, 100vw" alt="Window after cleaning" width="1500" height="2000" loading="lazy"></div>
+    <span class="lbl l">Before</span><span class="lbl r">After</span>
+    <div class="handle"><span><svg><use href="#i-lr"/></svg></span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- STATS -->
+<section class="dark stats" id="why" style="padding-top:0">
+ <div class="wrap center">
+  <h2 class="h2 rv">Clean at height, <span class="grad-text">without going up</span></h2>
+  <p class="lead rv d1" style="margin-top:16px">What changes when scaffolding and rope access are replaced by a cleaning drone</p>
+  <div class="stat-strip">
+   <div class="stat rv d1"><div class="big"><span class="count" data-to="80">0</span><small>%</small></div><h4>Shorter working time</h4><p>Up to 80% less working time than traditional methods</p></div>
+   <div class="stat rv d2"><div class="big"><small style="margin:0 2px 0 0">×</small><span class="count" data-to="4">0</span></div><h4>Faster</h4><p>Four times faster than traditional cleaning methods</p></div>
+   <div class="stat rv d3"><div class="big"><span class="count" data-to="360">0</span><small>°</small></div><h4>Full coverage</h4><p>A full clean of the whole building envelope</p></div>
+   <div class="stat rv d4"><div class="big"><span>0</span></div><h4>Scaffolding and ropes</h4><p>The team works from the ground, with no rope access and no risk</p></div>
+  </div>
+ </div>
+ <div class="scene">
+  <img src="../assets/img/stats-bg.webp" alt="רחפן Aquadrone מול חזית זכוכית" loading="lazy">
+  <div class="hotspot rv" style="top:24%;right:16%"><span class="dot"></span><span class="tag"><i><svg><use href="#i-eye"/></svg></i><span><em>4K</em>Imaging and flight control</span></span></div>
+  <div class="hotspot rv d2" style="top:40%;left:14%"><span class="dot"></span><span class="tag"><i><svg><use href="#i-chip"/></svg></i><span><em>AI</em>Smart dirt detection</span></span></div>
+  <div class="hotspot rv d3" style="top:58%;right:30%"><span class="dot"></span><span class="tag"><i><svg><use href="#i-drop"/></svg></i><span><em>RO</em>Reverse-osmosis water</span></span></div>
+  <div class="hotspot rv d4" style="top:20%;left:38%"><span class="dot"></span><span class="tag"><i><svg><use href="#i-spray"/></svg></i><span><em>HIGH PRESSURE</em>Precise spraying</span></span></div>
+  <h2 class="h2 rv">Faster. Safer.<br><span class="accent">Cleaner.</span></h2>
+ </div>
+ <div class="wrap" style="padding-bottom:clamp(80px,9vw,130px)">
+  <div class="benefits">
+   <div class="bcard rv"><span class="icon"><svg><use href="#i-chip"/></svg></span><div><h3>Smart technology</h3><p>Advanced drones with 4K and precise cleaning.</p></div></div>
+   <div class="bcard rv d1"><span class="icon"><svg><use href="#i-bolt"/></svg></span><div><h3>Speed and efficiency</h3><p>Up to 80% less working time, and less disruption for residents and businesses.</p></div></div>
+   <div class="bcard rv d2"><span class="icon"><svg><use href="#i-coin"/></svg></span><div><h3>Cost savings</h3><p>No scaffolding to put up, no rope-access kit, and fewer working hours.</p></div></div>
+   <div class="bcard rv"><span class="icon"><svg><use href="#i-reach"/></svg></span><div><h3>Reaching the unreachable</h3><p>The drone reaches heights and complex areas that are difficult or unsafe to access.</p></div></div>
+   <div class="bcard rv d1"><span class="icon"><svg><use href="#i-shield"/></svg></span><div><h3>Maximum safety</h3><p>All the work is done from the ground. Nobody is suspended at height.</p></div></div>
+   <div class="bcard rv d2"><span class="icon"><svg><use href="#i-cube"/></svg></span><div><h3>A full clean of the building</h3><p>Windows, cladding and walls, including pigeon marks, mould and soot.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<!-- PURPOSE BUILT -->
+<section class="light pad" id="tech">
+ <div class="wrap">
+  <div class="center">
+   <p class="eyebrow rv">Purpose built</p>
+   <h2 class="h2 rv d1" style="margin-top:14px">Smart technology for a precise clean</h2>
+   <p class="lead rv d2" style="margin-top:16px">One system that combines a powerful drone, advanced water treatment and a dedicated detergent, so the facade looks clean, with no marks.</p>
+  </div>
+  <div class="pb-grid">
+   <div class="pcard rv" tabindex="0"><span class="icon"><svg><use href="#i-drop"/></svg></span><h3>Advanced water system</h3><p>Pure water with reverse osmosis, for a clean with no marks and no water spots.</p></div>
+   <div class="pcard rv d1" tabindex="0"><span class="icon"><svg><use href="#i-leaf"/></svg></span><h3>Smart, eco-friendly detergent</h3><p>An active, biodegradable detergent, powerful and suited to every facade.</p></div>
+   <div class="pcard rv d2" tabindex="0"><span class="icon"><svg><use href="#i-drone"/></svg></span><h3>A powerful drone</h3><p>Precise high-pressure spraying, including in places that are hard to reach.</p></div>
+   <div class="pcard rv d3" tabindex="0"><span class="icon"><svg><use href="#i-eye"/></svg></span><h3>Precision in every move</h3><p>4K imaging and dirt detection, so the clean is focused where it is needed.</p></div>
+  </div>
+  <div class="center rv"><a class="btn btn-dark" href="#contact">Want to hear more? Contact us <svg><use href="#i-arrow"/></svg></a></div>
+
+  <div class="banner rv">
+   <video class="lazyvid from-air" muted loop playsinline preload="none" poster="../our-services/commercial/assets/media/commercial-original-poster.jpg" data-src="../our-services/commercial/assets/media/commercial-original.mp4"></video>
+   <p class="tl">Smart, efficient facade cleaning with advanced drones</p>
+   <img class="tr" src="../assets/logos/aquadrone-wordmark.png" alt="" style="filter:brightness(2.2)">
+   <div class="in">
+    <h2>No cranes. No rope access.<br><span class="accent">No risk.</span></h2>
+    <a class="btn btn-primary btn-lg" href="#contact">Get a quote <svg><use href="#i-arrow"/></svg></a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- PARTNERS -->
+<!-- CONFIRM: partner logos taken from the live site's partners slider (Apellix logo removed). Confirm list/permissions before launch. -->
+<section class="light partners" style="padding-top:0">
+ <div class="wrap center">
+  <h2 class="h2 rv" style="font-size:clamp(26px,2.6vw,36px)">Creating innovation alongside the best</h2>
+ </div>
+ <div class="marquee rv d1"><div class="track" id="track">
+  <img src="../assets/logos/partner-dji.png" alt="DJI"><img src="../assets/logos/partner-antigravity.png" alt="Antigravity"><img src="../assets/logos/partner-orqa.png" alt="Orqa"><img src="../assets/logos/partner-gb.png" alt="partner">
+  <img src="../assets/logos/partner-dji.png" alt="DJI"><img src="../assets/logos/partner-antigravity.png" alt="Antigravity"><img src="../assets/logos/partner-orqa.png" alt="Orqa"><img src="../assets/logos/partner-gb.png" alt="partner">
+ </div></div>
+</section>
+
+<!-- SYSTEMS -->
+<section class="dark pad systems">
+ <div class="wrap">
+  <h2 class="h2 center rv">A cleaning system, <span class="grad-text">end to end</span></h2>
+  <article class="sys rv">
+   <div class="sys-head"><span class="eyebrow">Cleaning drone</span><span class="sys-name">AQUA<b>DRONE</b> · SPRAY</span><a class="pill-link" href="#contact">Details <svg width="14" height="14"><use href="#i-arrow"/></svg></a></div>
+   <div class="sys-body">
+    <div><h3>High-pressure spray drone</h3><p class="sub">Facade and window cleaning from the air, fast and efficient, while the team stays on the ground.</p></div>
+    <div class="sys-media"><img src="../assets/img/spray-orange.webp" alt="A drone spraying a facade זכוכית" loading="lazy"></div>
+    <div class="specs">
+     <div class="spec"><svg><use href="#i-spray"/></svg><p>Precise high-pressure spraying</p></div>
+     <div class="spec"><svg><use href="#i-ground"/></svg><p>Operated from the ground, with no scaffolding</p></div>
+     <div class="spec"><svg><use href="#i-reach"/></svg><p>Access to areas that are hard to reach</p></div>
+     <div class="spec"><svg><use href="#i-360"/></svg><p>360° coverage of the building</p></div>
+    </div>
+   </div>
+  </article>
+  <div class="sys-row">
+   <article class="sys rv">
+    <div class="sys-head"><span class="sys-name">SMART <b>FLIGHT</b></span><a class="pill-link" href="#contact">Details <svg width="14" height="14"><use href="#i-arrow"/></svg></a></div>
+    <div class="sys-body">
+     <div class="sys-media flight"><img src="../assets/img/drone-closeup-2048.webp" srcset="../assets/img/drone-closeup-1200.webp 1200w, ../assets/img/drone-closeup-2048.webp 2048w" sizes="(max-width: 900px) 92vw, 640px" alt="רחפן Aquadrone בתקריב" width="2048" height="1367" loading="lazy"></div>
+     <div><h3>Precision in every move</h3><p class="sub">4K imaging and identify dirt and guide the clean.</p></div>
+     <div class="specs four">
+      <div class="spec"><svg><use href="#i-eye"/></svg><p>4K imaging</p></div>
+      <div class="spec"><svg><use href="#i-chip"/></svg><p>AI dirt detection</p></div>
+      <div class="spec"><svg><use href="#i-drop"/></svg><p>Spot-free RO water</p></div>
+      <div class="spec"><svg><use href="#i-leaf"/></svg><p>Biodegradable detergent</p></div>
+     </div>
+    </div>
+   </article>
+   <article class="sys rv d2">
+    <div class="sys-head"><span class="sys-name">360° <b>ENVELOPE</b></span><a class="pill-link" href="#contact">Details <svg width="14" height="14"><use href="#i-arrow"/></svg></a></div>
+    <div class="sys-body">
+     <div class="sys-media sys-trio">
+      <img src="../assets/img/envelope-1.webp" alt="A drone spraying a facade אבן ועץ, ועובד בקסדה ואפוד זוהר" width="1600" height="1200" loading="lazy">
+      <img src="../assets/img/envelope-2.webp" alt="רחפן מתיז מים על קיר בהיר גבוה" width="1600" height="1200" loading="lazy">
+      <img src="../assets/img/envelope-3.webp" alt="רחפן מנקה חגורת מרפסות לבנה במגדל Residential" width="1600" height="1200" loading="lazy">
+     </div>
+     <div><h3>360° cleaning envelope</h3><p class="sub">Cleaning the whole building envelope, across the country.</p></div>
+     <div class="surfaces surfaces-accent"><span>Glass windows</span><span>Aluminium cladding</span><span>Stone cladding</span><span>Curtain walls</span><span>Alucobond panels</span></div>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<!-- PROCESS -->
+<section class="dark pad" id="process" style="padding-top:0">
+ <div class="wrap">
+  <div class="center">
+   <p class="eyebrow rv">How it works</p>
+   <h2 class="h2 rv d1" style="margin-top:14px">How does it work?</h2>
+   <p class="lead rv d2" style="margin-top:16px">Four simple steps, from a first survey to a clean facade.</p>
+  </div>
+  <div class="steps rv" id="steps">
+   <div class="step"><span class="n">01</span><span class="icon"><svg><use href="#i-survey"/></svg></span><h3>Site survey</h3><p>We look at the building, the surfaces and how dirty they are, and match the cleaning method.</p><div class="progress"><i></i></div></div>
+   <div class="step"><span class="n">02</span><span class="icon"><svg><use href="#i-cal"/></svg></span><h3>Scheduling the work</h3><p>We set a time that suits you, with minimal disruption to the building's routine.</p><div class="progress"><i style="transition-delay:.3s"></i></div></div>
+   <div class="step"><span class="n">03</span><span class="icon"><svg><use href="#i-spray"/></svg></span><h3>Targeted cleaning with active detergent</h3><p>The drone sprays a biodegradable detergent at a precise pressure on every area that was identified.</p><div class="progress"><i style="transition-delay:.6s"></i></div></div>
+   <div class="step"><span class="n">04</span><span class="icon"><svg><use href="#i-drop"/></svg></span><h3>Final rinse with filtered water</h3><p>A reverse-osmosis rinse for a clean finish, with no water spots or marks.</p><div class="progress"><i style="transition-delay:.9s"></i></div></div>
+  </div>
+ </div>
+</section>
+
+<!-- FAQ -->
+<section class="light pad faq" id="faq">
+ <div class="wrap">
+  <div class="intro rv">
+   <p class="eyebrow">FAQ</p>
+   <h2 class="h2" style="margin-top:14px">Got questions?<br>We have answers.</h2>
+   <p class="lead">Didn't find what you were looking for? Talk to us and we will help.</p>
+   <a class="btn btn-dark" href="#contact">Talk to us <svg><use href="#i-arrow"/></svg></a>
+  </div>
+  <div class="qa-list rv d1">
+   <div class="qa open"><button aria-expanded="true">Which buildings can a drone clean?<span class="pm"><svg><use href="#i-plus"/></svg></span></button><div class="a"><div><p>Residential and office towers, hotels, shopping centres, billboards, industrial buildings and factories, solar panels, public buildings and infrastructure. On every building we match the method, the water, the pressure and the detergent.</p></div></div></div>
+   <div class="qa"><button aria-expanded="false">Why is drone cleaning better than the traditional method?<span class="pm"><svg><use href="#i-plus"/></svg></span></button><div class="a"><div><p>It is safer, four times faster, covers the whole building through 360°, causes less disruption for residents and businesses, needs no scaffolding, and saves cost.</p></div></div></div>
+   <div class="qa"><button aria-expanded="false">Can the drone deal with pigeon marks, mould and soot?<span class="pm"><svg><use href="#i-plus"/></svg></span></button><div class="a"><div><p>Yes. Strong water pressure, a range of active detergents and the ability to reach every point on the building mean even heavily soiled walls get a deep clean.</p></div></div></div>
+   <div class="qa"><button aria-expanded="false">Are there water marks after the clean?<span class="pm"><svg><use href="#i-plus"/></svg></span></button><div class="a"><div><p>No. The last step is a reverse-osmosis rinse. Pure water leaves the surface clean, with no marks.</p></div></div></div>
+   <div class="qa"><button aria-expanded="false">Can you also clean the areas between the windows?<span class="pm"><svg><use href="#i-plus"/></svg></span></button><div class="a"><div><p>Yes. Our cleaning envelope covers the whole facade: glass windows, aluminium and stone cladding, curtain walls and Alucobond panels.</p></div></div></div>
+   <div class="qa"><button aria-expanded="false">Do you need scaffolding or workers on ropes?<span class="pm"><svg><use href="#i-plus"/></svg></span></button><div class="a"><div><p>No. The drone is operated from the ground, so there is no need for scaffolding, ropes or rope access, and nobody works at height.</p></div></div></div>
+  </div>
+ </div>
+</section>
+
+<!-- CONTACT / LEAD FORM -->
+<section class="dark pad contact" id="contact">
+ <video poster="../assets/img/contact-stable-poster.jpg" preload="metadata" muted autoplay loop playsinline>
+  <source src="../assets/video/contact-stable.mp4?v=2" type="video/mp4">
+ </video>
+ <div class="wrap">
+  <div class="rv">
+   <p class="eyebrow">Contact</p>
+   <h2 style="margin-top:14px"><span class="accent">Want to hear more?</span><br>Let's talk.</h2>
+   <p class="lead">Leave your details and we will come back with clear information, a quote and an initial consultation, with no obligation.</p>
+   <div class="soc-line">
+    <a class="wa" href="tel:+972534641133"><span class="icon"><svg><use href="#i-phone"/></svg></span><span class="num">053-464-1133</span></a>
+    <a class="wa" href="https://wa.me/972534641133" target="_blank" rel="noopener"><span class="icon"><svg><use href="#i-wa"/></svg></span><span>WhatsApp<span class="sub">053-464-1133</span></span></a>
+    <div class="soc-row">
+     <a href="https://www.instagram.com/aquadrone.il/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+     <a href="https://www.facebook.com/profile.php?id=61588244887552" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+     <a href="https://www.linkedin.com/company/aquadrone-il" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
+     <a href="https://www.tiktok.com/@aquadrone0" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#i-tt"/></svg></a>
+    </div>
+   </div>
+  </div>
+  <div class="form rv d2" id="formBox">
+   <!-- PREVIEW ONLY: this form does not submit anywhere. Wire it to a backend / CRM / email service before launch. -->
+   <form id="leadForm" novalidate>
+    <h3>Get a quote</h3>
+    <div class="row2">
+     <div class="field"><label for="f-name">Full name *</label><input id="f-name" name="name" required autocomplete="name"></div>
+     <div class="field"><label for="f-phone">Phone *</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel" dir="ltr" style="text-align:right"></div>
+    </div>
+    <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" dir="ltr" style="text-align:right"></div>
+    <div class="field"><label for="f-type">Building type *</label><select id="f-type" name="type" required><option value="">Choose a building type</option><option>Commercial building / offices</option><option>Residential</option><option>Solar and roofs</option><option>Industry and infrastructure</option><option>Other</option></select></div>
+    <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" placeholder="Tell us about the building: height, facade type, location"></textarea></div>
+    <label class="consent"><input type="checkbox" required id="f-consent"><span>I agree to receive messages from Aquadrone and accept the privacy policy.</span></label>
+    <button class="btn btn-primary btn-lg" type="submit">Send <svg><use href="#i-arrow"/></svg></button>
+   </form>
+   <div class="success" role="status">
+    <div class="ok"><svg><use href="#i-check"/></svg></div>
+    <h3>Thank you. We have your details.</h3>
+    <p>We will get back to you shortly with information and a quote.</p>
+    <p class="note"></p>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="footer dark">
+ <div class="wrap">
+  <div class="top">
+   <div class="brand"><a href="./" aria-label="Home"><img src="../assets/logos/aquadrone-wordmark.png" alt="AquaDrone"></a><p class="brand-lines"><span>Innovation in building cleaning</span><span class="accent">This is only the beginning.</span></p></div>
+   <div><h5>Navigation</h5><ul><li><a href="./">Home</a></li><li><a href="our-services/">Services</a></li><li><a href="about/">About</a></li><li><a href="blog/">Blog</a></li><li><a href="contact-us/">Contact</a></li></ul></div>
+   <div><h5>Services</h5><ul><li><a href="our-services/commercial/">Commercial buildings</a></li><li><a href="our-services/residential/">Homes and residential</a></li><li><a href="our-services/solar/">Solar and roofs</a></li><li><a href="our-services/industry/">Industry and infrastructure</a></li></ul></div>
+   <div><h5>Contact</h5><ul><li><a href="tel:+972534641133" dir="ltr">053-464-1133</a></li><li><a href="https://wa.me/972534641133" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="contact-us/">Get a quote</a></li><li>Working across the country</li></ul></div>
+  </div>
+  <div class="bottom">
+   <span>© <span id="yr">2026</span> AquaDrone · All rights reserved</span>
+   <div class="socials">
+    <a href="https://www.instagram.com/aquadrone.il/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+    <a href="https://www.facebook.com/profile.php?id=61588244887552" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+    <a href="https://www.linkedin.com/company/aquadrone-il" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
+    <a href="https://www.tiktok.com/@aquadrone0" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#i-tt"/></svg></a>
+   </div>
+  </div>
+ </div>
+</footer>
+<script src="../main.js?v=5" defer></script>
+<script src="../hero-quote.js?v=1" defer></script>
+<script src="../home-nav.js?v=1" defer></script>
+</body>
+</html>
