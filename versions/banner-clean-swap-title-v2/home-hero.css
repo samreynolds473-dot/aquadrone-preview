@@ -15,6 +15,9 @@
 /* Video layer matches versions/before-banner: same file, default center crop, no grade, original scrim. */
 .header-cta .quote-cta{opacity:1;visibility:visible;transition:opacity .35s ease,visibility .35s ease}
 .header-cta .quote-cta.is-hero-hidden{opacity:0;visibility:hidden}
+@media (max-width:1100px){
+  body.home .header-cta .btn-ghost{display:inline-flex}
+}
 .hero video,
 .hero .poster{
   object-fit:cover;
