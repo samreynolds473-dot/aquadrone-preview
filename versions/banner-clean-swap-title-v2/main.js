@@ -108,19 +108,18 @@
     const ph = $('#f-phone');
     if (ph && ph.value && !/^[0-9+\-\s()]{9,}$/.test(ph.value)) { ph.closest('.field').classList.add('err'); ok = false; }
     if (!ok) return;
-    if (form.querySelector('[name="company_website"]')?.value) return;
+    if (form.querySelector('[name="_honey"]')?.value) return;
     const btn = form.querySelector('[type="submit"]');
     if (btn) btn.disabled = true;
     try {
-      const res = await fetch('https://formsubmit.co/ajax/info@aquadrone.co.il', {
+      const res = await fetch(form.dataset.endpoint, {
         method: 'POST',
         headers: { Accept: 'application/json' },
         body: new FormData(form)
       });
       if (!res.ok) throw new Error('form');
       $('#formBox').classList.add('done');
-      const en = (document.documentElement.lang || '').toLowerCase().startsWith('en');
-      location.assign('/aquadrone-preview/versions/banner-clean-swap-title-v2/' + (en ? 'en/thank-you/' : 'thank-you/'));
+      if (form.dataset.thanks) location.assign(form.dataset.thanks);
     } catch (err) {
       if (btn) btn.disabled = false;
       const he = !(document.documentElement.lang || '').toLowerCase().startsWith('en');
