@@ -1,0 +1,56 @@
+.blog-hero{min-height:420px}
+.blog-hero h1{max-width:18em}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.blog-card{display:flex;flex-direction:column;background:#fff;border-radius:var(--r-lg);overflow:hidden;color:var(--ink);min-width:0;transition:transform .2s ease,box-shadow .2s ease}
+.blog-card:hover{transform:translateY(-6px);box-shadow:0 16px 34px -18px rgba(0,0,0,.35)}
+.blog-card .pic{aspect-ratio:16/10;background:#d7dde3}
+.blog-card img{width:100%;height:100%;object-fit:cover}
+.blog-card .meta{padding:16px 18px 0;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.08em;color:#68C1EE}
+.blog-card .ttl{padding:8px 18px 0;font-family:Rubik,Heebo,sans-serif;font-weight:600;font-size:20px;line-height:1.35}
+.blog-card .ex{padding:8px 18px 20px;color:var(--muted-d);font-size:15px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.post{max-width:760px}
+.post p,.post li{font-size:17.5px;line-height:1.75}
+.post h2{margin-top:28px;font-size:28px}
+.post h3{margin-top:22px;font-size:22px}
+.post ul,.post ol{margin:12px 1.2em 0 0}
+.post img{width:100%;height:auto;border-radius:16px;margin:18px 0}
+.post a{color:#0b6e96}
+.post .back{margin-top:28px}
+@media (max-width:900px){
+  .blog-grid{grid-template-columns:1fr}
+  .blog-hero{min-height:340px}
+}
+
+/* Blog index header. Post pages do not use these. */
+@font-face{
+  font-family:TelAviv;
+  font-style:normal;
+  font-weight:700;
+  font-display:swap;
+  src:url("../assets/fonts/TelAviv-BrutalistBold.woff2") format("woff2");
+}
+body.blog-index{background:#F8F6F3}
+body.blog-index .header:not(.scrolled) .nav,
+body.blog-index .header:not(.scrolled) .nav a{color:#1c1e22}
+body.blog-index .header:not(.scrolled) .nav a:hover{color:#000}
+body.blog-index .header:not(.scrolled) .btn-ghost{color:#1c1e22;border-color:rgba(28,30,34,.28)}
+body.blog-index .header:not(.scrolled) .burger{border-color:rgba(28,30,34,.28)}
+body.blog-index .header:not(.scrolled) .burger i,
+body.blog-index .header:not(.scrolled) .burger i::before,
+body.blog-index .header:not(.scrolled) .burger i::after{background:#1c1e22}
+.blog-intro{background:#F8F6F3;padding:148px 0 8px;text-align:center}
+.blog-intro h1{font-family:TelAviv,Heebo,sans-serif;font-weight:700;font-synthesis:none;font-size:clamp(36px,5vw,64px);line-height:1.15;letter-spacing:-.04em;color:#16181c}
+.blog-intro-sub{margin:14px auto 0;max-width:40em;color:#6d727a;font-size:clamp(15px,1.35vw,18px);font-weight:400}
+.blog-filters{display:flex;justify-content:center;margin:28px auto 0;max-width:100%;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.blog-filters::-webkit-scrollbar{display:none}
+.blog-filters{background:#fff;border:1px solid #e4dfd8;border-radius:999px;padding:5px;width:max-content}
+.blog-filters button{border:0;background:transparent;color:#2a2e33;font-family:inherit;font-size:15px;font-weight:500;padding:10px 18px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.blog-filters button.is-on{background:#6FA8DC;color:#fff}
+.blog-filters button:focus-visible{outline:2px solid #6FA8DC;outline-offset:2px}
+.blog-index-grid{background:#F8F6F3;padding-top:36px}
+.blog-empty{text-align:center;color:#5d646e;margin:8px 0 20px;font-size:16px}
+@media (max-width:700px){
+  .blog-intro{padding-top:128px}
+  .blog-filters{width:100%;flex-wrap:wrap;justify-content:center;overflow:visible;border-radius:28px}
+  .blog-filters button{font-size:14px;padding:9px 14px}
+}
