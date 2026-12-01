@@ -1,0 +1,6 @@
+{
+  "launch": false,
+  "previewOrigin": "https://samreynolds473-dot.github.io/aquadrone-preview/versions/banner-clean-swap-title-v2",
+  "liveOrigin": "https://aquadrone.co.il",
+  "note": "Leave launch false until Sam approves. When true, apply-launch.py rewrites canonical, hreflang, schema, sitemap and robots to the live origin and removes noindex."
+}
