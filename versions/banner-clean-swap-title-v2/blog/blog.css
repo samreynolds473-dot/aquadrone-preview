@@ -6,7 +6,7 @@
 .blog-card .pic{aspect-ratio:16/10;background:#d7dde3}
 .blog-card img{width:100%;height:100%;object-fit:cover}
 .blog-card .meta{padding:16px 18px 0;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.08em;color:#68C1EE}
-.blog-card .ttl{padding:8px 18px 0;font-family:Rubik,Heebo,sans-serif;font-weight:600;font-size:20px;line-height:1.35}
+.blog-card .ttl{padding:8px 18px 0;font-family:Heebo,sans-serif;font-weight:600;font-size:20px;line-height:1.35}
 .blog-card .ex{padding:8px 18px 20px;color:var(--muted-d);font-size:15px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .post{max-width:760px}
 .post p,.post li{font-size:17.5px;line-height:1.75}
@@ -15,6 +15,7 @@
 .post ul,.post ol{margin:12px 1.2em 0 0}
 .post img{width:100%;height:auto;border-radius:16px;margin:18px 0}
 .post a{color:#0b6e96}
+.post a.btn{color:#fff}
 .post .back{margin-top:28px}
 @media (max-width:900px){
   .blog-grid{grid-template-columns:1fr}

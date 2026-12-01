@@ -68,7 +68,7 @@
 .hero-kicker{
   margin:0;
   max-width:min(100%,420px);
-  font-family:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  font-family:Heebo,sans-serif;
   font-weight:500;
   font-size:clamp(10px,1.05vw,12px);
   line-height:1.55;
@@ -87,7 +87,7 @@
   flex-direction:column;
   align-items:flex-end;
   gap:0;
-  font-family:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  font-family:Heebo,sans-serif;
   font-size:clamp(10px,1vw,12px);
   line-height:1.4;
   letter-spacing:.14em;
@@ -132,7 +132,7 @@
   margin:22px 0 0;
   padding-inline-start:8px;
   max-width:38ch;
-  font-family:"IBM Plex Sans Hebrew",Heebo,sans-serif;
+  font-family:Heebo,sans-serif;
   font-weight:400;
   font-size:clamp(16.5px,1.15vw,18.5px);
   line-height:1.55;
@@ -156,7 +156,7 @@
 .hero-side p{
   margin:0;
   max-width:24em;
-  font-family:"IBM Plex Sans Hebrew",Heebo,sans-serif;
+  font-family:Heebo,sans-serif;
   font-weight:400;
   font-size:clamp(16px,1.25vw,19px);
   line-height:1.62;
@@ -165,7 +165,7 @@
   text-align:right;
 }
 .hero .btn{
-  font-family:"IBM Plex Sans Hebrew",Heebo,sans-serif;
+  font-family:Heebo,sans-serif;
   font-weight:600;
   letter-spacing:0;
   align-self:flex-start;
@@ -202,7 +202,7 @@
   color:rgba(226,232,240,.82);
   text-decoration:none;
   pointer-events:auto;
-  font-family:Rubik,Heebo,sans-serif;
+  font-family:Heebo,sans-serif;
 }
 .hero-scroll::after{content:none;display:none;animation:none}
 .hero-scroll-line{

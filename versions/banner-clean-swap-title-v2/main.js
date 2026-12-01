@@ -2,9 +2,30 @@
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // hero video: pick resolution
+  // Poster stays up. Video loads only after that, and only on a fast desktop connection once the hero is in view.
   const hv = $('#heroVideo');
-  if (hv) { hv.src = innerWidth < 820 ? hv.dataset.srcMobile : hv.dataset.srcDesktop; hv.play().catch(() => {}); }
+  const conn = navigator.connection;
+  const fast = !conn || (!conn.saveData && (!conn.effectiveType || conn.effectiveType === '4g'));
+  const arm = (video, pick) => {
+    if (!video || video.dataset.armed) return;
+    video.dataset.armed = '1';
+    const start = () => {
+      if (video.src) return;
+      video.preload = 'metadata';
+      video.src = pick();
+      video.play().catch(() => {});
+    };
+    const mobile = matchMedia('(max-width: 820px)').matches;
+    if (reduce || mobile || !fast) {
+      video.addEventListener('click', start, { once: true });
+      return;
+    }
+    const vio = new IntersectionObserver(es => {
+      if (es.some(e => e.isIntersecting)) { start(); vio.disconnect(); }
+    });
+    vio.observe(video);
+  };
+  if (hv) arm(hv, () => innerWidth < 820 ? hv.dataset.srcMobile : hv.dataset.srcDesktop);
 
   // contact background: reduced motion keeps the poster only
   const cv = $('.contact > video');
@@ -23,8 +44,8 @@
 
   // mobile nav
   const mnav = $('#mnav');
-  $('#burger').onclick = () => mnav.classList.add('open');
-  $('#mclose').onclick = () => mnav.classList.remove('open');
+  if ($('#burger') && mnav) $('#burger').onclick = () => mnav.classList.add('open');
+  if ($('#mclose') && mnav) $('#mclose').onclick = () => mnav.classList.remove('open');
   $$('a', mnav).forEach(a => a.addEventListener('click', () => mnav.classList.remove('open')));
 
   // reveal + counters
@@ -41,12 +62,8 @@
   }), { threshold: .15, rootMargin: '0px 0px -6% 0px' });
   $$('.rv').forEach(el => io.observe(el));
 
-  // lazy videos: load when near, pause when away
-  const vio = new IntersectionObserver(es => es.forEach(e => {
-    const v = e.target;
-    if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else if (v.src) v.pause();
-  }), { rootMargin: '200px' });
-  $$('.lazyvid').forEach(v => vio.observe(v));
+  // Other films: poster only until a fast desktop view, or a tap.
+  $$('.lazyvid').forEach(v => arm(v, () => v.dataset.src));
 
   // sectors accordion — linked cards navigate; unlinked cards still toggle
   $$('.sector').forEach(s => {
@@ -102,9 +119,11 @@
       });
       if (!res.ok) throw new Error('form');
       $('#formBox').classList.add('done');
+      const en = (document.documentElement.lang || '').toLowerCase().startsWith('en');
+      location.assign('/aquadrone-preview/versions/banner-clean-swap-title-v2/' + (en ? 'en/thank-you/' : 'thank-you/'));
     } catch (err) {
       if (btn) btn.disabled = false;
-      const he = document.documentElement.lang !== 'en';
+      const he = !(document.documentElement.lang || '').toLowerCase().startsWith('en');
       const msg = he
         ? 'לא הצלחנו לשלוח. התקשרו ל-053-464-1133 או כתבו ל-info@aquadrone.co.il.'
         : 'We could not send this. Call 053-464-1133 or email info@aquadrone.co.il.';
