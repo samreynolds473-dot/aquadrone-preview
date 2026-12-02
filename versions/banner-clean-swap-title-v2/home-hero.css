@@ -97,10 +97,10 @@
   text-align:right;
 }
 .hero-split{
-  display:grid;
-  grid-template-columns:minmax(0,1.22fr) minmax(0,0.88fr);
-  align-items:end;
-  gap:clamp(28px,4vw,56px);
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:0;
   width:100%;
   margin-top:auto;
   direction:rtl;
@@ -146,10 +146,10 @@
   display:flex;
   flex-direction:column;
   align-items:flex-start;
-  justify-self:end;
   gap:26px;
   max-width:430px;
-  width:100%;
+  width:auto;
+  margin-top:26px;
   padding-bottom:6px;
   opacity:1;
 }
@@ -229,10 +229,10 @@
   .hero-top{flex-direction:column;align-items:flex-start;direction:rtl;gap:10px}
   .hero-kicker{max-width:100%}
   .hero-field{align-items:flex-start;text-align:right}
-  .hero-split{grid-template-columns:1fr;gap:18px;align-items:start;margin-top:auto}
+  .hero-split{align-items:flex-start;margin-top:auto}
   .hero h1{font-size:clamp(30px,8.1vw,33px);max-width:none;top:0;padding-inline-start:0}
   .hero h1 span{white-space:normal}
-  .hero-side{justify-self:stretch;max-width:none;align-items:flex-start;padding-bottom:0;gap:18px;position:relative;top:0;margin-top:18px}
+  .hero-side{max-width:none;align-items:flex-start;padding-bottom:0;gap:18px;position:relative;top:0;margin-top:18px}
   .hero-intro{max-width:40ch;font-size:16px;line-height:1.5;margin-top:14px;padding-inline-start:0}
   .hero-copy{max-width:none}
   .hero .btn{align-self:flex-start}
