@@ -2,30 +2,34 @@
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Poster stays up. Video loads only after that, and only on a fast desktop connection once the hero is in view.
+  // Hero plays the matching rendition. Phones never request the desktop file.
   const hv = $('#heroVideo');
-  const conn = navigator.connection;
-  const fast = !conn || (!conn.saveData && (!conn.effectiveType || conn.effectiveType === '4g'));
-  const arm = (video, pick) => {
+  const mobile = matchMedia('(max-width: 820px)');
+  const pickSrc = (video) => mobile.matches && video.dataset.srcMobile ? video.dataset.srcMobile : (video.dataset.srcDesktop || video.dataset.src);
+  if (hv && !reduce) {
+    hv.preload = 'auto';
+    hv.src = pickSrc(hv);
+    const kick = () => hv.play().catch(() => {});
+    if (hv.readyState >= 2) kick();
+    else hv.addEventListener('loadeddata', kick, { once: true });
+  }
+  const armLazy = (video) => {
     if (!video || video.dataset.armed) return;
     video.dataset.armed = '1';
+    if (reduce) return;
     const start = () => {
       if (video.src) return;
       video.preload = 'metadata';
-      video.src = pick();
+      video.src = pickSrc(video);
       video.play().catch(() => {});
     };
-    const mobile = matchMedia('(max-width: 820px)').matches;
-    if (reduce || mobile || !fast) {
-      video.addEventListener('click', start, { once: true });
-      return;
-    }
     const vio = new IntersectionObserver(es => {
-      if (es.some(e => e.isIntersecting)) { start(); vio.disconnect(); }
-    });
+      if (!es.some(e => e.isIntersecting)) return;
+      start();
+      vio.disconnect();
+    }, { rootMargin: '240px' });
     vio.observe(video);
   };
-  if (hv) arm(hv, () => innerWidth < 820 ? hv.dataset.srcMobile : hv.dataset.srcDesktop);
 
   // contact background: reduced motion keeps the poster only
   const cv = $('.contact > video');
@@ -62,8 +66,8 @@
   }), { threshold: .15, rootMargin: '0px 0px -6% 0px' });
   $$('.rv').forEach(el => io.observe(el));
 
-  // Other films: poster only until a fast desktop view, or a tap.
-  $$('.lazyvid').forEach(v => arm(v, () => v.dataset.src));
+  // Below the fold: poster only until the film is about to enter view.
+  $$('.lazyvid').forEach(armLazy);
 
   // sectors accordion — linked cards navigate; unlinked cards still toggle
   $$('.sector').forEach(s => {
