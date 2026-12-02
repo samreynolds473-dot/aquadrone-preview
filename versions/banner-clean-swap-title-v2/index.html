@@ -10,12 +10,12 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0a0b0d">
 <link rel="icon" href="assets/logos/favicon.png">
-<link rel="preload" as="image" href="assets/img/hero-poster.jpg" imagesrcset="assets/img/hero-poster.jpg 1600w" imagesizes="100vw">
-<link rel="stylesheet" href="styles.css?v=32">
+<link rel="preload" as="image" href="assets/img/srcset/hero-1920.webp" imagesrcset="assets/img/srcset/hero-640.webp 640w, assets/img/srcset/hero-1024.webp 1024w, assets/img/srcset/hero-1600.webp 1600w, assets/img/srcset/hero-1920.webp 1920w" imagesizes="100vw" fetchpriority="high">
+<link rel="stylesheet" href="styles.css?v=33">
 <link rel="stylesheet" href="seo-layout.css?v=1">
 <link rel="stylesheet" href="swap.css?v=6">
 <link rel="stylesheet" href="home-nav.css?v=2">
-<link rel="stylesheet" href="home-hero.css?v=18">
+<link rel="stylesheet" href="home-hero.css?v=19">
 <!-- seo-parity -->
 <link rel="canonical" href="https://samreynolds473-dot.github.io/aquadrone-preview/versions/banner-clean-swap-title-v2/">
 <link rel="alternate" hreflang="he-IL" href="https://samreynolds473-dot.github.io/aquadrone-preview/versions/banner-clean-swap-title-v2/">
@@ -124,11 +124,11 @@
 <!-- HERO -->
 <section class="hero">
  <picture>
-  <source type="image/avif" srcset="assets/img/hero-poster-lite.avif">
-  <source type="image/webp" srcset="assets/img/hero-poster-lite.webp 1280w" sizes="100vw">
-  <img class="poster" src="assets/img/hero-poster.jpg" alt="רחפן שוטף חזית זכוכית של מגדל" width="1600" height="900">
+  <source type="image/avif" srcset="assets/img/srcset/hero-1920.avif 1920w" sizes="100vw">
+  <source type="image/webp" srcset="assets/img/srcset/hero-640.webp 640w, assets/img/srcset/hero-1024.webp 1024w, assets/img/srcset/hero-1600.webp 1600w, assets/img/srcset/hero-1920.webp 1920w" sizes="100vw">
+  <img fetchpriority="high" class="poster" src="assets/img/srcset/hero-1920.webp" srcset="assets/img/srcset/hero-640.webp 640w, assets/img/srcset/hero-1024.webp 1024w, assets/img/srcset/hero-1600.webp 1600w, assets/img/srcset/hero-1920.webp 1920w" alt="רחפן שוטף חזית זכוכית של מגדל" width="1600" height="900">
  </picture>
- <video id="heroVideo" muted loop playsinline preload="none" poster="assets/img/hero-poster.jpg" data-src-desktop="assets/video/hero.mp4" data-src-mobile="assets/video/hero-720.mp4"></video>
+ <video id="heroVideo" muted loop playsinline preload="none" poster="assets/img/srcset/hero-1920.webp" data-src-desktop="assets/video/hero.mp4" data-src-mobile="assets/video/hero.mp4"></video>
  <div class="hero-grid" aria-hidden="true"></div>
  <div class="wrap">
   <div class="hero-top">
@@ -160,19 +160,19 @@
   </div>
   <div class="svc-cards">
    <a class="svc-photo" href="service/מבנים-מסחריים/">
-    <img src="assets/img/service-commercial-960.webp" alt="ניקוי מבנים מסחריים באמצעות רחפן" width="960" height="1278" loading="lazy" style="object-position:32% 40%">
+    <img src="assets/img/srcset/commercial-1394.webp" srcset="assets/img/srcset/commercial-640.webp 640w, assets/img/srcset/commercial-1024.webp 1024w, assets/img/srcset/commercial-1394.webp 1394w" sizes="(max-width: 820px) 100vw, 1200px" alt="ניקוי מבנים מסחריים באמצעות רחפן" width="960" height="1278" loading="lazy" style="object-position:32% 40%">
     <span class="svc-photo-cap"><span>מבנים מסחריים</span><span class="svc-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
    </a>
    <a class="svc-photo" href="service/בתים-ומגורים/">
-    <img src="assets/img/residential-card-1200.webp" srcset="assets/img/residential-card-800.webp 800w, assets/img/residential-card-1200.webp 1200w" sizes="(max-width: 820px) 46vw, 320px" alt="רחפן עם כבל שוטף חזית של מגדל מגורים לבן עם מרפסות מעוגלות" width="1200" height="1600" loading="lazy" style="object-position:center 35%">
+    <img src="assets/img/srcset/residential-1200.webp" srcset="assets/img/srcset/residential-640.webp 640w, assets/img/srcset/residential-1024.webp 1024w, assets/img/srcset/residential-1200.webp 1200w" sizes="(max-width: 820px) 46vw, 320px" alt="רחפן עם כבל שוטף חזית של מגדל מגורים לבן עם מרפסות מעוגלות" width="1200" height="1600" loading="lazy" style="object-position:center 35%">
     <span class="svc-photo-cap"><span>בתים ומגורים</span><span class="svc-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
    </a>
    <a class="svc-photo" href="service/סולרי-וגגות/">
-    <img src="assets/img/service-solar-v2.webp" alt="ניקוי פאנלים סולאריים וגגות באמצעות רחפן" width="969" height="480" loading="lazy" style="object-position:center 40%">
+    <img src="assets/img/srcset/solar-969.webp" srcset="assets/img/srcset/solar-640.webp 640w, assets/img/srcset/solar-969.webp 969w" sizes="(max-width: 820px) 100vw, 1200px" alt="ניקוי פאנלים סולאריים וגגות באמצעות רחפן" width="969" height="480" loading="lazy" style="object-position:center 40%">
     <span class="svc-photo-cap"><span>סולארי וגגות</span><span class="svc-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
    </a>
    <a class="svc-photo" href="service/תעשייה-ותשתיות/">
-    <img src="assets/img/industry-card-800.webp" sizes="(max-width: 820px) 46vw, 320px" alt="ניקוי תעשייה ותשתיות באמצעות רחפן" width="1600" height="1200" loading="lazy" style="object-position:35% 72%">
+    <img src="assets/img/srcset/industry-1600.webp" srcset="assets/img/srcset/industry-640.webp 640w, assets/img/srcset/industry-1024.webp 1024w, assets/img/srcset/industry-1600.webp 1600w" sizes="(max-width: 820px) 46vw, 320px" alt="ניקוי תעשייה ותשתיות באמצעות רחפן" width="1600" height="1200" loading="lazy" style="object-position:35% 72%">
     <span class="svc-photo-cap"><span>תעשייה ותשתיות</span><span class="svc-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
    </a>
   </div>
@@ -189,26 +189,26 @@
   </div>
   <div class="ba-grid">
    <div class="ba rv" id="ba" style="--pos:50%" role="slider" aria-label="השוואת לפני ואחרי" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
-    <img src="assets/img/tank-before-960.webp" alt="גג המכל לפני הניקוי" width="960" height="646" loading="lazy">
-    <div class="after-wrap"><img src="assets/img/tank-after-960.webp" alt="גג המכל אחרי הניקוי" width="960" height="646" loading="lazy"></div>
+    <img src="assets/img/srcset/tank-before-2400.webp" srcset="assets/img/srcset/tank-before-640.webp 640w, assets/img/srcset/tank-before-1024.webp 1024w, assets/img/srcset/tank-before-1600.webp 1600w, assets/img/srcset/tank-before-2400.webp 2400w" sizes="(max-width: 820px) 100vw, 1200px" alt="גג המכל לפני הניקוי" width="960" height="646" loading="lazy">
+    <div class="after-wrap"><img src="assets/img/srcset/tank-after-2400.webp" srcset="assets/img/srcset/tank-after-640.webp 640w, assets/img/srcset/tank-after-1024.webp 1024w, assets/img/srcset/tank-after-1600.webp 1600w, assets/img/srcset/tank-after-2400.webp 2400w" sizes="(max-width: 820px) 100vw, 1200px" alt="גג המכל אחרי הניקוי" width="960" height="646" loading="lazy"></div>
     <span class="lbl l">לפני</span><span class="lbl r">אחרי</span>
     <div class="handle"><span><svg><use href="#i-lr"/></svg></span></div>
    </div>
    <div class="media-card rv d2">
-    <video class="lazyvid" muted loop playsinline preload="none" poster="assets/img/wall-poster.webp" data-src="assets/video/wall-lite.mp4"></video>
+    <video class="lazyvid" muted loop playsinline preload="none" poster="assets/img/srcset/wall-poster-1280.webp" data-src="assets/video/wall.mp4"></video>
     <div class="cap"><h3>ניקוי ממוקד עם סבון פעיל</h3><p>התזה בלחץ גבוה ומדויק – ישירות מהשטח.</p></div>
    </div>
   </div>
   <div class="ba-mini-row">
    <div class="ba rv" id="ba-2" style="--pos:50%" role="slider" aria-label="השוואת גג כיפה לפני ואחרי" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
-    <img src="assets/img/dome-before-960.webp" alt="גג כיפה לפני ניקוי" width="960" height="540" loading="lazy">
-    <div class="after-wrap"><img src="assets/img/dome-after-960.webp" alt="גג כיפה אחרי ניקוי" width="960" height="540" loading="lazy"></div>
+    <img src="assets/img/srcset/dome-before-1800.webp" srcset="assets/img/srcset/dome-before-640.webp 640w, assets/img/srcset/dome-before-1024.webp 1024w, assets/img/srcset/dome-before-1600.webp 1600w, assets/img/srcset/dome-before-1800.webp 1800w" sizes="(max-width: 820px) 100vw, 1200px" alt="גג כיפה לפני ניקוי" width="960" height="540" loading="lazy">
+    <div class="after-wrap"><img src="assets/img/srcset/dome-after-1800.webp" srcset="assets/img/srcset/dome-after-640.webp 640w, assets/img/srcset/dome-after-1024.webp 1024w, assets/img/srcset/dome-after-1600.webp 1600w, assets/img/srcset/dome-after-1800.webp 1800w" sizes="(max-width: 820px) 100vw, 1200px" alt="גג כיפה אחרי ניקוי" width="960" height="540" loading="lazy"></div>
     <span class="lbl l">לפני</span><span class="lbl r">אחרי</span>
     <div class="handle"><span><svg><use href="#i-lr"/></svg></span></div>
    </div>
    <div class="ba rv d2" id="ba-3" style="--pos:50%" role="slider" aria-label="השוואת חלון לפני ואחרי" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
-    <img src="assets/img/window-before-aligned-1000.webp" alt="חלון לפני ניקוי" width="1000" height="1333" loading="lazy">
-    <div class="after-wrap"><img src="assets/img/window-after-aligned-1000.webp" alt="חלון אחרי ניקוי" width="1000" height="1333" loading="lazy"></div>
+    <img src="assets/img/srcset/window-before-1500.webp" srcset="assets/img/srcset/window-before-640.webp 640w, assets/img/srcset/window-before-1024.webp 1024w, assets/img/srcset/window-before-1500.webp 1500w" sizes="(max-width: 820px) 100vw, 1200px" alt="חלון לפני ניקוי" width="1000" height="1333" loading="lazy">
+    <div class="after-wrap"><img src="assets/img/srcset/window-after-1500.webp" srcset="assets/img/srcset/window-after-640.webp 640w, assets/img/srcset/window-after-1024.webp 1024w, assets/img/srcset/window-after-1500.webp 1500w" sizes="(max-width: 820px) 100vw, 1200px" alt="חלון אחרי ניקוי" width="1000" height="1333" loading="lazy"></div>
     <span class="lbl l">לפני</span><span class="lbl r">אחרי</span>
     <div class="handle"><span><svg><use href="#i-lr"/></svg></span></div>
    </div>
@@ -265,7 +265,7 @@
   <div class="center rv"><a class="btn btn-dark" href="#contact">רוצים לשמוע עוד? צרו קשר<svg><use href="#i-arrow"/></svg></a></div>
 
   <div class="banner rv">
-   <video class="lazyvid from-air" muted loop playsinline preload="none" poster="assets/img/commercial-original-poster.webp" data-src="assets/video/banner-lite.mp4"></video>
+   <video class="lazyvid from-air" muted loop playsinline preload="none" poster="assets/img/srcset/banner-poster-1080.webp" data-src="assets/video/banner.mp4"></video>
    <p class="tl">ניקוי חזיתות חכם ויעיל בעזרת רחפנים מתקדמים</p>
    <img class="tr" src="assets/logos/aquadrone-wordmark.png" alt="אקוודרון" style="filter:brightness(2.2)" width="1200" height="106">
    <div class="in">
@@ -311,7 +311,7 @@
    <article class="sys rv">
     <div class="sys-head"><span class="sys-name">SMART<b>FLIGHT</b></span><a class="pill-link" href="#contact">לפרטים<svg width="14" height="14"><use href="#i-arrow"/></svg></a></div>
     <div class="sys-body">
-     <div class="sys-media flight"><img src="assets/img/drone-closeup-1200.webp" alt="רחפן אקוודרון בתקריב" width="1200" height="801" loading="lazy"></div>
+     <div class="sys-media flight"><img src="assets/img/srcset/drone-2048.webp" srcset="assets/img/srcset/drone-640.webp 640w, assets/img/srcset/drone-1024.webp 1024w, assets/img/srcset/drone-1600.webp 1600w, assets/img/srcset/drone-2048.webp 2048w" sizes="(max-width: 820px) 100vw, 1200px" alt="רחפן אקוודרון בתקריב" width="1200" height="801" loading="lazy"></div>
      <div><h3>דיוק בכל תנועה</h3><p class="sub">צילום 4K ובינה מלאכותית שמזהים לכלוך ומכוונים את הניקוי.</p></div>
      <div class="specs four">
       <div class="spec"><svg><use href="#i-eye"/></svg><p>צילום 4K</p></div>
@@ -325,9 +325,9 @@
     <div class="sys-head"><span class="sys-name"><b>ENVELOPE</b></span><a class="pill-link" href="#contact">לפרטים<svg width="14" height="14"><use href="#i-arrow"/></svg></a></div>
     <div class="sys-body">
      <div class="sys-media sys-trio">
-      <img src="assets/img/envelope-1-800.webp" alt="רחפן מתיז מים על חזית אבן ועץ, ועובד בקסדה ואפוד זוהר" width="800" height="600" loading="lazy">
-      <img src="assets/img/envelope-2.webp" alt="רחפן מתיז מים על קיר בהיר גבוה" width="1600" height="1200" loading="lazy">
-      <img src="assets/img/envelope-3.webp" alt="רחפן מנקה חגורת מרפסות לבנה במגדל מגורים" width="1600" height="1200" loading="lazy">
+      <img src="assets/img/srcset/envelope-1-1600.webp" srcset="assets/img/srcset/envelope-1-640.webp 640w, assets/img/srcset/envelope-1-1024.webp 1024w, assets/img/srcset/envelope-1-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 1200px" alt="רחפן מתיז מים על חזית אבן ועץ, ועובד בקסדה ואפוד זוהר" width="800" height="600" loading="lazy">
+      <img src="assets/img/srcset/envelope-2-1600.webp" srcset="assets/img/srcset/envelope-2-640.webp 640w, assets/img/srcset/envelope-2-1024.webp 1024w, assets/img/srcset/envelope-2-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 1200px" alt="רחפן מתיז מים על קיר בהיר גבוה" width="1600" height="1200" loading="lazy">
+      <img src="assets/img/srcset/envelope-3-1600.webp" srcset="assets/img/srcset/envelope-3-640.webp 640w, assets/img/srcset/envelope-3-1024.webp 1024w, assets/img/srcset/envelope-3-1600.webp 1600w" sizes="(max-width: 820px) 100vw, 1200px" alt="רחפן מנקה חגורת מרפסות לבנה במגדל מגורים" width="1600" height="1200" loading="lazy">
      </div>
      <div><h3>מעטפת ניקוי 360</h3><p class="sub">ניקוי של כל מעטפת המבנה, בכל רחבי הארץ.</p></div>
      <div class="surfaces surfaces-accent"><span>חלונות זכוכית</span><span>חיפויי אלומיניום</span><span>חיפויי אבן</span><span>קירות מסך</span><span>פאנלי אלוקובונד</span></div>
@@ -377,7 +377,7 @@
 <!-- CONTACT / LEAD FORM -->
 
 <section class="dark pad contact" id="contact">
- <video class="lazyvid" poster="assets/img/contact-stable-poster.webp" preload="none" muted loop playsinline data-src="assets/video/contact-lite.mp4"></video>
+ <video class="lazyvid" poster="assets/img/srcset/contact-poster-1080.webp" preload="none" muted loop playsinline data-src="assets/video/contact-stable.mp4"></video>
  <div class="wrap">
   <div class="rv">
    <p class="eyebrow">Contact</p>
