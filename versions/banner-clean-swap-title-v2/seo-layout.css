@@ -15,3 +15,32 @@ details.seo-more[open] > summary::after{transform:rotate(225deg);margin-top:4px}
 details.seo-more .post,details.seo-more > .post{max-width:none}
 .wrap.post h2{max-width:22em}
 .wrap.post p,.wrap.post li{max-width:68ch}
+
+/* More-links: pills instead of a plain bullet list. */
+#planned-links{background:#f4f6f8}
+#planned-links .post{max-width:1100px}
+#planned-links h2{margin:0 0 16px;font-size:clamp(22px,2.4vw,28px);letter-spacing:-.02em}
+#planned-links ul{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  list-style:none;
+  margin:0;
+  padding:0;
+  max-width:none;
+}
+#planned-links li{margin:0;max-width:none}
+#planned-links a{
+  display:inline-flex;
+  align-items:center;
+  border:1px solid #d5dbe2;
+  border-radius:999px;
+  padding:10px 16px;
+  background:#fff;
+  color:#1c1e22;
+  text-decoration:none;
+  font-weight:500;
+  font-size:15px;
+  line-height:1.3;
+}
+#planned-links a:hover{background:#111317;color:#fff;border-color:#111317}
