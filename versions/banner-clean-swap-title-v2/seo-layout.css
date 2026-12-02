@@ -1,0 +1,17 @@
+/* Designed treatment for added SEO sections. Copy stays in the HTML. */
+.seo-band{padding-top:clamp(28px,4vw,56px);padding-bottom:clamp(28px,4vw,64px)}
+.seo-band .post{max-width:760px}
+.seo-band .post h2{margin:0 0 14px;font-size:clamp(26px,3vw,34px);line-height:1.25;letter-spacing:-.02em}
+.seo-band .post p,.seo-band .post li{font-size:17.5px;line-height:1.7}
+.seo-band .post p{margin:0 0 14px}
+.seo-band .post ul,.seo-band .post ol{margin:0 0 16px;padding-inline-start:1.2em}
+main > section.seo-band:nth-of-type(even){background:#f3f6f8}
+main > section.seo-band:nth-of-type(odd){background:#fff}
+details.seo-more{margin-top:8px}
+details.seo-more > summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:16px;color:#0b6e96;padding:10px 0}
+details.seo-more > summary::-webkit-details-marker{display:none}
+details.seo-more > summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-4px}
+details.seo-more[open] > summary::after{transform:rotate(225deg);margin-top:4px}
+details.seo-more .post,details.seo-more > .post{max-width:none}
+.wrap.post h2{max-width:22em}
+.wrap.post p,.wrap.post li{max-width:68ch}
