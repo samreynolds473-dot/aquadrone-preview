@@ -97,10 +97,10 @@
   text-align:right;
 }
 .hero-split{
-  display:flex;
-  flex-direction:column;
-  align-items:flex-start;
-  gap:0;
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(280px,0.85fr);
+  align-items:end;
+  gap:clamp(28px,4vw,64px);
   width:100%;
   margin-top:auto;
   direction:rtl;
@@ -146,13 +146,15 @@
   display:flex;
   flex-direction:column;
   align-items:flex-start;
-  gap:26px;
+  justify-self:start;
+  gap:22px;
   max-width:430px;
-  width:auto;
-  margin-top:26px;
+  width:100%;
+  margin-top:0;
   padding-bottom:6px;
   opacity:1;
 }
+.hero-side .hero-intro{margin:0}
 .hero-side p{
   margin:0;
   max-width:24em;
@@ -229,10 +231,10 @@
   .hero-top{flex-direction:column;align-items:flex-start;direction:rtl;gap:10px}
   .hero-kicker{max-width:100%}
   .hero-field{align-items:flex-start;text-align:right}
-  .hero-split{align-items:flex-start;margin-top:auto}
+  .hero-split{display:flex;flex-direction:column;align-items:flex-start;gap:0;margin-top:auto}
   .hero h1{font-size:clamp(30px,8.1vw,33px);max-width:none;top:0;padding-inline-start:0}
   .hero h1 span{white-space:normal}
-  .hero-side{max-width:none;align-items:flex-start;padding-bottom:0;gap:18px;position:relative;top:0;margin-top:18px}
+  .hero-side{max-width:none;align-items:flex-start;padding-bottom:0;gap:18px;position:relative;top:0;margin-top:14px}
   .hero-intro{max-width:40ch;font-size:16px;line-height:1.5;margin-top:14px;padding-inline-start:0}
   .hero-copy{max-width:none}
   .hero .btn{align-self:flex-start}
