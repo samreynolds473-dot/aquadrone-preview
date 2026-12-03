@@ -1,4 +1,4 @@
-/* Homepage-only services dropdown. Loaded from previous/index.html only. */
+/* Services dropdown. Shared by every header in this version. */
 .nav-svc{position:relative;display:inline-flex;align-items:center;gap:2px}
 .nav-svc-btn{display:grid;place-items:center;width:28px;height:28px;margin:0;padding:0;border:0;border-radius:50%;background:transparent;color:rgba(255,255,255,.82);cursor:pointer}
 .nav-svc-btn svg{display:block;transition:transform .2s ease}
