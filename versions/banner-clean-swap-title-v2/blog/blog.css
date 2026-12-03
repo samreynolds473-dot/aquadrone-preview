@@ -41,8 +41,9 @@ body.blog-index .header:not(.scrolled) .burger i::before,
 body.blog-index .header:not(.scrolled) .burger i::after{background:#1c1e22}
 .blog-intro{background:#F8F6F3;padding:148px 0 8px;text-align:center}
 .blog-intro h1{font-family:TelAviv,Heebo,sans-serif;font-weight:700;font-synthesis:none;font-size:clamp(36px,5vw,64px);line-height:1.15;letter-spacing:-.04em;color:#16181c}
-.blog-intro-sub{margin:14px auto 0;max-width:40em;color:#6d727a;font-size:clamp(15px,1.35vw,18px);font-weight:400}
-.blog-filters{display:flex;justify-content:center;margin:28px auto 0;max-width:100%;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.blog-intro-sub{margin:18px auto 0;max-width:760px;color:#1f2937;font-size:20px;font-weight:500;line-height:1.45}
+.blog-intro .blog-intro-lead{margin:14px auto 0;max-width:760px;color:#374151;font-size:17px;line-height:1.7}
+.blog-filters{display:flex;justify-content:center;margin:36px auto 0;max-width:100%;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .blog-filters::-webkit-scrollbar{display:none}
 .blog-filters{background:#fff;border:1px solid #e4dfd8;border-radius:999px;padding:5px;width:max-content}
 .blog-filters button{border:0;background:transparent;color:#2a2e33;font-family:inherit;font-size:15px;font-weight:500;padding:10px 18px;border-radius:999px;cursor:pointer;white-space:nowrap}
