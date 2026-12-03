@@ -156,6 +156,8 @@
 #faq .qa button{padding:18px 0}
 #faq .qa .a p{max-width:none;padding:0 0 18px}
 #planned-links .rel-grid{margin-top:8px}
+#more .more-svc{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:28px}
+@media (max-width:820px){#more .more-svc{grid-template-columns:1fr}}
 #planned-links .related-keep{margin:18px 0 0;font-weight:600}
 #planned-links .related-keep a{color:#0b6e96}
 @media (prefers-reduced-motion:reduce){
