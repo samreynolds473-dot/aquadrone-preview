@@ -147,6 +147,17 @@
   .prop-kicker{font-size:10px;letter-spacing:.14em}
   .prop-label{font-size:22px}
 }
+#service-copy.pad{padding-bottom:28px}
+#faq.pad{padding-top:28px;padding-bottom:12px}
+#planned-links.pad{padding-top:12px}
+#faq .wrap,#planned-links .wrap{width:min(var(--max),100% - 48px)}
+#faq .h2{margin:0 0 18px}
+#faq .qa{background:#fff;border:1px solid rgba(15,17,21,.1);border-radius:18px;box-shadow:0 10px 28px rgba(15,17,21,.05);padding:0 22px;margin:0 0 12px}
+#faq .qa button{padding:18px 0}
+#faq .qa .a p{max-width:none;padding:0 0 18px}
+#planned-links .rel-grid{margin-top:8px}
+#planned-links .related-keep{margin:18px 0 0;font-weight:600}
+#planned-links .related-keep a{color:#0b6e96}
 @media (prefers-reduced-motion:reduce){
   .air-panel video{display:none}
   .air-still{display:block}
