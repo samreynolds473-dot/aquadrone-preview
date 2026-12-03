@@ -23,8 +23,7 @@
     wide.addEventListener('change', syncAir);
   }
 
-  const carousel = $('#filmCarousel');
-  if (!carousel) return;
+  const initCarousel = (carousel) => {
   const slides = $$('.film-slide', carousel);
   const sources = slides.map(s => {
     const img = $('img', s);
@@ -188,4 +187,6 @@
   document.addEventListener('visibilitychange', () => { document.hidden ? stop() : start(); });
   layout(true);
   start();
+  };
+  $$('.film-carousel').forEach(initCarousel);
 })();
