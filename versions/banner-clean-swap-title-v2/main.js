@@ -100,11 +100,16 @@
   // before/after — every .ba slider, including the small row
   $$('.ba').forEach(ba => {
     let drag = false;
+    $$('img', ba).forEach(img => { img.draggable = false; img.setAttribute('draggable', 'false'); });
     const set = p => { p = Math.max(2, Math.min(98, p)); ba.style.setProperty('--pos', p + '%'); ba.setAttribute('aria-valuenow', Math.round(p)); };
     const fromEvt = e => { const r = ba.getBoundingClientRect(); set(((e.clientX - r.left) / r.width) * 100); };
-    ba.addEventListener('pointerdown', e => { drag = true; ba.setPointerCapture(e.pointerId); fromEvt(e); });
-    ba.addEventListener('pointermove', e => drag && fromEvt(e));
+    const blockSelect = e => e.preventDefault();
+    ba.addEventListener('pointerdown', e => { e.preventDefault(); drag = true; ba.setPointerCapture(e.pointerId); fromEvt(e); });
+    ba.addEventListener('mousedown', blockSelect);
+    ba.addEventListener('dragstart', blockSelect);
+    ba.addEventListener('pointermove', e => { if (!drag) return; e.preventDefault(); fromEvt(e); });
     ba.addEventListener('pointerup', () => drag = false);
+    ba.addEventListener('pointercancel', () => drag = false);
     ba.addEventListener('keydown', e => {
       const cur = parseFloat(getComputedStyle(ba).getPropertyValue('--pos')) || 50;
       if (e.key === 'ArrowLeft') set(cur - 4); if (e.key === 'ArrowRight') set(cur + 4);
