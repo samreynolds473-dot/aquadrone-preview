@@ -259,10 +259,15 @@ html[dir="ltr"] .scene .hotspot-row .hotspot .tag{position:relative;left:auto;ri
 .banner h2 .accent{color:var(--aqua)}
 
 /* partners */
-.partners{padding:clamp(60px,7vw,100px) 0}
-.marquee{overflow:hidden;margin-top:44px;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.marquee .track{display:flex;gap:90px;width:max-content;animation:mq 36s linear infinite;direction:ltr}
-.marquee img{height:56px;width:auto;filter:grayscale(1) brightness(.25);opacity:.8}
+.partners{padding:clamp(72px,8vw,120px) 0 clamp(48px,6vw,88px);background:#fff}
+.partners .h2{font-size:clamp(34px,4.4vw,62px);font-weight:600;line-height:1.12;letter-spacing:-.02em;text-align:center;margin:0 auto;max-width:16em}
+.marquee{overflow:hidden;margin-top:clamp(40px,5vw,64px)}
+.marquee .track{display:flex;width:max-content;animation:mq 42s linear infinite;direction:ltr}
+.marquee .half,.marquee .set{display:flex;align-items:center}
+.marquee .set{gap:88px;padding-inline-end:88px}
+.marquee img{height:46px;width:auto;max-width:210px;object-fit:contain;filter:grayscale(1) brightness(.45);opacity:.9;transition:filter .25s ease,opacity .25s ease}
+.marquee img.is-tall{height:78px;max-width:120px}
+.marquee img:hover{filter:none;opacity:1}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* systems */
@@ -521,7 +526,7 @@ a.logo:hover,.footer .brand>a:hover{color:inherit;text-decoration:none}
   .soc-row a svg{width:18px;height:18px}
   .soc-line .icon{width:44px;height:44px;border-radius:12px}
   .soc-line .icon svg{width:18px;height:18px}
-  .marquee img{height:34px}.marquee .track{gap:56px}
+  .marquee img{height:32px}.marquee img.is-tall{height:56px}.marquee .set{gap:48px;padding-inline-end:48px}
   .page-hero{min-height:520px}
   .page-hero .wrap{padding:124px 0 48px}
   .page-hero h1{font-size:clamp(34px,9vw,48px)}
