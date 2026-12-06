@@ -49,6 +49,7 @@
   let startX = 0;
   let dx = 0;
   let pointerKind = 'mouse';
+  let pointerDown = false;
   let recenterTimer = 0;
   const cards = strip.map((logical, i) => {
     const fig = document.createElement('figure');
@@ -143,7 +144,11 @@
     else if (e.key === 'ArrowRight') { e.preventDefault(); prev(); restart(); }
   });
   carousel.addEventListener('pointerdown', e => {
-    if (e.target.closest('button')) return;
+    const kind = e.pointerType || 'mouse';
+    pointerDown = kind === 'mouse' || kind === 'touch';
+    const btn = e.target.closest('button');
+    if (btn && pointerDown) e.preventDefault();
+    if (btn) return;
     touching = true;
     dragged = false;
     pointerKind = e.pointerType || 'mouse';
@@ -161,8 +166,9 @@
     if (pointerKind === 'touch') paused = false;
     restart();
   };
-  carousel.addEventListener('pointerup', endSwipe);
-  carousel.addEventListener('pointercancel', endSwipe);
+  const releasePointer = () => { endSwipe(); pointerDown = false; };
+  carousel.addEventListener('pointerup', releasePointer);
+  carousel.addEventListener('pointercancel', releasePointer);
   const stop = () => { clearInterval(timer); timer = 0; };
   const start = () => {
     stop();
@@ -179,7 +185,11 @@
     paused = carousel.contains(document.activeElement);
     start();
   });
-  carousel.addEventListener('focusin', () => { paused = true; stop(); });
+  carousel.addEventListener('focusin', e => {
+    if (pointerDown && (e.target === carousel || e.target.classList.contains('film-nav') || e.target.classList.contains('film-dot'))) e.target.blur();
+    paused = true;
+    stop();
+  });
   carousel.addEventListener('focusout', () => {
     paused = carousel.matches(':hover');
     start();
