@@ -270,7 +270,7 @@ html[dir="ltr"] .scene .hotspot-row .hotspot .tag{position:relative;left:auto;ri
 .marquee .track{display:flex;width:max-content;animation:mq 42s linear infinite;direction:ltr}
 .marquee .half,.marquee .set{display:flex;align-items:center}
 .marquee .set{gap:88px;padding-inline-end:88px}
-.marquee img{height:46px;width:auto;max-width:210px;object-fit:contain;filter:grayscale(1) brightness(.45);opacity:.9;transition:filter .25s ease,opacity .25s ease}
+.marquee img{height:46px;width:auto;max-width:210px;object-fit:contain;filter:brightness(0) invert(.38);opacity:.95;transition:filter .25s ease,opacity .25s ease}
 .marquee img.is-tall{height:78px;max-width:120px}
 .marquee img:hover{filter:none;opacity:1}
 @keyframes mq{to{transform:translateX(-50%)}}
