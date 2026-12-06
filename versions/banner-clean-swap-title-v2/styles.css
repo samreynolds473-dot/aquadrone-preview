@@ -264,8 +264,8 @@ html[dir="ltr"] .scene .hotspot-row .hotspot .tag{position:relative;left:auto;ri
 .banner h2 .accent{color:var(--aqua)}
 
 /* partners */
-.partners{padding:clamp(72px,8vw,120px) 0 clamp(48px,6vw,88px);background:#fff}
-.partners .h2{font-size:clamp(34px,4.4vw,62px);font-weight:600;line-height:1.12;letter-spacing:-.02em;text-align:center;margin:0 auto;max-width:16em}
+.partners{padding:clamp(72px,8vw,120px) 0 clamp(48px,6vw,88px);background:#fff;color:#111317}
+.partners .h2{font-size:clamp(34px,4.4vw,62px);font-weight:600;line-height:1.12;letter-spacing:-.02em;text-align:center;margin:0 auto;max-width:16em;color:#111317}
 .marquee{overflow:hidden;margin-top:clamp(40px,5vw,64px)}
 .marquee .track{display:flex;width:max-content;animation:mq 42s linear infinite;direction:ltr}
 .marquee .half,.marquee .set{display:flex;align-items:center}
@@ -498,7 +498,7 @@ a.logo:hover,.footer .brand>a:hover{color:inherit;text-decoration:none}
   .scene .hot-hp{--x:36%;--y:45%}
   .scene .hot-ro{--x:62%;--y:49%}
   .scene .hot-4k{--x:68%;--y:14%}
-  .scene .hotspot-row{top:30%;left:4%;right:4%;display:grid;grid-template-columns:1fr 1fr;gap:16px 12px;align-items:start}
+  .scene .hotspot-row{top:18%;left:4%;right:4%;display:grid;grid-template-columns:1fr 1fr;gap:12px 10px;align-items:start}
   .scene .hotspot-row .hotspot .tag{white-space:normal;font-size:11px;padding:6px 8px}
   html[dir="rtl"] .scene .hotspot-row .hotspot .tag,
   html[dir="ltr"] .scene .hotspot-row .hotspot .tag{transform:none;left:auto;right:auto}
