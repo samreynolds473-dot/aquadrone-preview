@@ -213,7 +213,12 @@ html[dir="ltr"] .scene .hotspot-row .hotspot .tag{position:relative;left:auto;ri
   .how-photo{order:0}
   .how-photo img{max-height:420px}
 }
-.home-film{background:#0b0b0d;padding:clamp(36px,5vw,72px) 0 28px}
+.home-film{background:transparent;padding:clamp(28px,4vw,48px) 0 4px}
+.partners .film-dot{background:#c5cbd2}
+.partners .film-dot.is-active{background:#43c3f3}
+.partners .film-card{box-shadow:0 14px 32px rgba(15,17,21,.12)}
+.partners .film-card.is-next,.partners .film-card.is-prev{opacity:.7;filter:none}
+.partners .film-nav{box-shadow:0 8px 18px rgba(15,17,21,.16)}
 .home-film .film-carousel{margin-top:0}
 .film-carousel{--card:min(560px,46vw);--peek:46%;position:relative;margin-top:28px;padding:4px 0 28px;outline:none;touch-action:pan-y}
 .film-carousel:focus-visible{box-shadow:0 0 0 2px #68C1EE}
