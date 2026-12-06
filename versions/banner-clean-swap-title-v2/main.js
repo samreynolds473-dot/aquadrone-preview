@@ -66,6 +66,18 @@
   }), { threshold: .15, rootMargin: '0px 0px -6% 0px' });
   $$('.rv').forEach(el => io.observe(el));
 
+  // Logo strip: one half is wider than 2560px, and the loop moves at about 40px/s.
+  $$('.marquee .track').forEach(track => {
+    const half = $('.half', track);
+    if (!half) return;
+    const apply = () => {
+      const w = half.scrollWidth;
+      if (w > 0) track.style.animationDuration = (w / 40) + 's';
+    };
+    apply();
+    addEventListener('resize', apply);
+  });
+
   // Below the fold: poster only until the film is about to enter view.
   $$('.lazyvid').forEach(armLazy);
 
