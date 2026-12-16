@@ -132,10 +132,10 @@
   margin:22px 0 0;
   padding-inline-start:8px;
   max-width:38ch;
-  font-family:Heebo,sans-serif;
+  font-family:"Assistant",Heebo,sans-serif;
   font-weight:400;
   font-size:clamp(16.5px,1.15vw,18.5px);
-  line-height:1.55;
+  line-height:1.7;
   letter-spacing:0;
   color:#fff;
   text-align:right;
@@ -153,8 +153,11 @@
   margin-top:0;
   padding-bottom:6px;
   opacity:1;
+  position:relative;
+  top:52px;
 }
 .hero-side .hero-intro{margin:0}
+.hero-side p.hero-intro{font-family:"Assistant",Heebo,sans-serif;font-weight:400;line-height:1.7}
 .hero-side p{
   margin:0;
   max-width:24em;
@@ -234,8 +237,8 @@
   .hero-split{display:flex;flex-direction:column;align-items:flex-start;gap:0;margin-top:auto}
   .hero h1{font-size:clamp(30px,8.1vw,33px);max-width:none;top:0;padding-inline-start:0}
   .hero h1 span{white-space:normal}
-  .hero-side{max-width:none;align-items:flex-start;padding-bottom:0;gap:18px;position:relative;top:0;margin-top:14px}
-  .hero-intro{max-width:40ch;font-size:16px;line-height:1.5;margin-top:14px;padding-inline-start:0}
+  .hero-side{max-width:none;align-items:flex-start;padding-bottom:0;gap:18px;position:relative;top:22px;margin-top:14px}
+  .hero-intro{max-width:40ch;font-size:16px;line-height:1.7;margin-top:14px;padding-inline-start:0}
   .hero-copy{max-width:none}
   .hero .btn{align-self:flex-start}
   .hero-foot{position:relative;left:auto;right:auto;bottom:auto;width:100%;align-self:stretch;margin-top:100px;padding:8px 18px 28px;flex-direction:row;justify-content:center;align-items:center;direction:ltr}
