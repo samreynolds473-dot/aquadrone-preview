@@ -1,0 +1,7 @@
+{
+  "previewOrigin": "https://samreynolds473-dot.github.io/aquadrone-preview/versions/banner-clean-swap-title-v2",
+  "productionOrigin": "https://aquadrone.co.il",
+  "siteRoot": "versions/banner-clean-swap-title-v2",
+  "keepNoindex": true,
+  "notes": "Preview stays noindex until go-live. Run seo/swap-production-urls.py --apply only on the production copy. Never run it against aquadrone.co.il."
+}
