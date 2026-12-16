@@ -93,6 +93,6 @@ Knowledge and technology hub Innovation, technology and insights from the world 
 (function(){ var bar=document.querySelector('.blog-filters'); if(!bar) return; var cards=Array.prototype.slice.call(document.querySelectorAll('.blog-card')); var empty=document.querySelector('.blog-empty'); function apply(key){ var n=0; cards.forEach(function(card){ var show=key==='all'||card.getAttribute('data-cat')===key; card.hidden=!show; if(show) n++; }); if(empty) empty.hidden=n!==0; bar.querySelectorAll('button').forEach(function(btn){ var on=btn.getAttribute('data-filter')===key; btn.classList.toggle('is-on', on); btn.setAttribute('aria-pressed', on?'true':'false'); }); } bar.addEventListener('click', function(e){ var btn=e.target.closest('button'); if(!btn||!bar.contains(btn)) return; apply(btn.getAttribute('data-filter')); });
 })();
 </script>
-<script src="../../main.js?v=9" defer></script>
+<script src="../../main.js?v=13" defer></script>
 <script src="../../home-nav.js?v=1" defer></script>
 </body></html>
