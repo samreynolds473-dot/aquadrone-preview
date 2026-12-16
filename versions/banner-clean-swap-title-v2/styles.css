@@ -16,7 +16,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .num{font-family:var(--num);letter-spacing:-.02em}
 .accent{color:var(--aqua)}
 .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.logo-band .grad-text,.svc-intro .title-v2 .grad-text{background:linear-gradient(90deg,#8fa6bf 0%,#5e89af 45%,#22659c 100%)}
+.logo-band .grad-text,.svc-intro .title-v2 .grad-text{background:linear-gradient(90deg,#8fa6bf 0%,#5e89af 45%,#22659c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .eyebrow{font-family:var(--num);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 
 /* buttons */
