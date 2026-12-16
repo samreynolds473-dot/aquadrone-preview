@@ -155,9 +155,10 @@ html[dir="rtl"] .scene .hot-hp .tag,html[dir="ltr"] .scene .hot-hp .tag,html[dir
 html[dir="rtl"] .scene .hotspot-row .hotspot .tag,
 html[dir="ltr"] .scene .hotspot-row .hotspot .tag{position:relative;left:auto;right:auto;top:auto;transform:none}
 .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:10px;position:relative;z-index:3}
+.benefits.home-benefits{align-items:stretch}
 .bcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:grid;grid-template-columns:52px 1fr;gap:18px;transition:border-color .3s,transform .3s,background .3s,box-shadow .3s}
 .bcard:hover{border-color:rgba(67,195,243,.4);transform:translateY(-4px);background:var(--card2)}
-.home-benefits .bcard{display:grid;grid-template-columns:26px minmax(0,1fr);column-gap:10px;row-gap:10px;align-items:center;background:#111418;border:1px solid rgba(255,255,255,.08);border-inline-start:3px solid #3fbff0;border-radius:10px;box-shadow:none;padding:16px 16px 14px}
+.home-benefits .bcard{display:grid;grid-template-columns:26px minmax(0,1fr);column-gap:10px;row-gap:10px;align-items:center;height:100%;background:#111418;border:1px solid rgba(255,255,255,.08);border-inline-start:3px solid #3fbff0;border-radius:10px;box-shadow:none;padding:16px 16px 14px}
 .home-benefits .bcard::before,.home-benefits .bcard::after{content:none}
 .home-benefits .bcard > div{display:contents}
 .home-benefits .bcard .icon{grid-column:1;grid-row:1;width:26px;height:26px;border:0;border-radius:0;background:none;box-shadow:none;color:#3fbff0}
