@@ -275,13 +275,14 @@ html[lang="he"] .home-benefits .bcard h3{font-family:TelAviv,Heebo,sans-serif;fo
 .banner .tl{position:absolute;top:30px;inset-inline-start:36px;inset-inline-end:220px;z-index:2;color:#fff;font-size:15px;max-width:none;white-space:nowrap;text-align:start;line-height:1.35}
 .banner .tr{position:absolute;top:30px;inset-inline-end:36px;z-index:2;height:16px;width:auto;max-width:none;aspect-ratio:1200/106;opacity:.9}
 .banner .in{position:relative;z-index:2;color:#fff;padding:24px}
-.banner h2{font-family:TelAviv,Heebo,sans-serif;font-weight:700;font-synthesis:none;font-size:clamp(38px,4.25vw,62px);line-height:1.11;letter-spacing:normal;max-width:820px;margin:0 auto 30px}
-.banner h2 .accent{color:var(--aqua)}
+.banner h2,.banner .slogan{font-family:TelAviv,Heebo,sans-serif;font-weight:700;font-synthesis:none;font-size:clamp(38px,4.25vw,62px);line-height:1.11;letter-spacing:normal;max-width:820px;margin:0 auto 30px}
+.banner h2 .accent,.banner .slogan .accent{color:var(--aqua)}
 
 /* partners */
 .partners{padding:0 0 clamp(28px,4vw,44px);background:#fff;color:#111317}
 .logo-band{padding:84px 0 28px;background:var(--light)}
-#sectors:has(+ .logo-band){padding-bottom:0}
+#sectors:has(+ .logo-band){padding-bottom:28px}
+.surface-row .chip-list{margin-bottom:0}
 .logo-band .marquee{margin-top:24px}
 .partners .h2{font-size:clamp(34px,4.4vw,62px);font-weight:600;line-height:1.12;letter-spacing:-.02em;text-align:center;margin:0 auto;max-width:16em;color:#111317}
 .marquee{overflow:hidden;margin-top:clamp(40px,5vw,64px);direction:ltr}
@@ -295,7 +296,8 @@ html[lang="he"] .home-benefits .bcard h3{font-family:TelAviv,Heebo,sans-serif;fo
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* systems */
-.systems h2{margin-bottom:56px}
+.systems .h2{margin-bottom:56px}
+.systems h2.eyebrow{margin-bottom:12px}
 .sys{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:30px 34px;position:relative;overflow:hidden;margin-bottom:16px}
 .sys-head{display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;z-index:2}
 .sys-head .eyebrow{min-width:150px}
@@ -351,7 +353,7 @@ html[lang="he"] .home-benefits .bcard h3{font-family:TelAviv,Heebo,sans-serif;fo
 .contact video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 42%;opacity:1}
 .contact::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.15) 100%),linear-gradient(180deg,var(--bg) 0%,transparent 20%,transparent 80%,var(--bg) 100%)}
 .contact .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-.contact h2{font-size:clamp(40px,5vw,72px);font-weight:600;line-height:1.02;letter-spacing:-.02em}
+.contact h2,.contact .slogan{font-size:clamp(40px,5vw,72px);font-weight:600;line-height:1.02;letter-spacing:-.02em}
 .contact .lead{margin:24px 0 34px;color:rgba(255,255,255,.75)}
 .wa{display:flex;align-items:center;gap:14px;font-size:16px;font-weight:600;color:#fff}
 .wa .num{font-size:22px;font-weight:600;color:#fff;direction:ltr}
@@ -523,7 +525,7 @@ a.logo:hover,.footer .brand>a:hover{color:inherit;text-decoration:none}
   .pcard .icon{margin-bottom:20px}
   .banner{width:100%;max-width:none;height:420px;min-height:420px}
   .banner video{object-position:center bottom}
-  .banner h2{font-size:clamp(30px,8.1vw,33px)}
+  .banner h2,.banner .slogan{font-size:clamp(30px,8.1vw,33px)}
   .sys{padding:22px}
   .sys-head .eyebrow{display:none}
   .sys-name{font-size:24px}
@@ -560,3 +562,16 @@ a.logo:hover,.footer .brand>a:hover{color:inherit;text-decoration:none}
 html[lang="he"] .svc-intro .title-v2{font-family:TelAviv,Heebo,sans-serif;font-weight:700;font-synthesis:none}
 html[lang="he"] #results .h2{font-family:TelAviv,Heebo,sans-serif;font-weight:700;font-synthesis:none}
 html[lang="he"] .svc-intro .title-v2 .tv2-b{font-weight:700}
+
+/* Real section headings sit in the small eyebrow slot. The slogan under them keeps the .h2 look. */
+h2.eyebrow{font-weight:500;line-height:1.45}
+html[lang="he"] h2.eyebrow{letter-spacing:.04em;text-transform:none}
+.logo-band h2.eyebrow,.svc-intro h2.eyebrow{color:#0b6e96}
+.surface-row{margin-top:28px}
+.surface-row h3{margin:0 0 12px;font-size:14px;font-weight:500;letter-spacing:.02em;color:#5c6770}
+.surface-row .chip-list,.project-links{justify-content:center}
+.project-links{margin-top:22px}
+.ba-fig{margin:0}
+.ba-cap{margin:10px 2px 0;font-size:15px;line-height:1.45}
+#results .ba-cap a{color:#d5e6f2;text-decoration:underline;text-underline-offset:3px}
+.method-note{max-width:46em;margin:22px auto 0}
