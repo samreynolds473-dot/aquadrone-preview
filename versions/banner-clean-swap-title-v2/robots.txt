@@ -1,3 +1,4 @@
 User-agent: *
+Disallow: /assets/_backup/
 Allow: /
 Sitemap: https://samreynolds473-dot.github.io/aquadrone-preview/versions/banner-clean-swap-title-v2/sitemap.xml

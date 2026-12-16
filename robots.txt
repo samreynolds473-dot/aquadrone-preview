@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /aquadrone-preview/versions/banner-clean-swap-title-v2/assets/_backup/
