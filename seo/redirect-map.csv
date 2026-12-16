@@ -1,0 +1,136 @@
+old_url,new_url,status,reason
+https://aquadrone.co.il/,https://aquadrone.co.il/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/about/,https://aquadrone.co.il/about/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/accessibility-statement/,https://aquadrone.co.il/accessibility-statement/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/alucobond-cleaning/,https://aquadrone.co.il/alucobond-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/aluminium-cladding-cleaning/,https://aquadrone.co.il/aluminium-cladding-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/blog/,https://aquadrone.co.il/blog/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/building-cleaning-drone/,https://aquadrone.co.il/building-cleaning-drone/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/category/טיפים-ותחזוקה/,https://aquadrone.co.il/category/טיפים-ותחזוקה/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/category/טכנולוגיה-וחדשנות/,https://aquadrone.co.il/category/טכנולוגיה-וחדשנות/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/category/מקרי-בוחן-מהשטח/,https://aquadrone.co.il/category/מקרי-בוחן-מהשטח/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/choosing-facade-cleaning-company/,https://aquadrone.co.il/choosing-facade-cleaning-company/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/contact-us/,https://aquadrone.co.il/contact-us/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/curtain-wall-leaks/,https://aquadrone.co.il/ניקוי-קירות-מסך-באמצעות-רחפן/,redirect,No same-path page. Article explains leak signs and what a wash can and cannot show. Closest indexed page is curtain-wall cleaning. Merge that distinction into the target before go-live; do not publish a thin duplicate.
+https://aquadrone.co.il/drone-facade-cleaning-safety-regulation/,https://aquadrone.co.il/drone-vs-rope-access/,redirect,"No same-path page. Safety and regulation article (not legal advice; CAA publishes the binding rules). Closest page compares drone work with rope access. Merge the 'ask before booking' points there. Do not add permit, licence or insurance amounts."
+https://aquadrone.co.il/drone-vs-rope-access/,https://aquadrone.co.il/drone-vs-rope-access/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/,https://aquadrone.co.il/en/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/about/,https://aquadrone.co.il/en/about/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/accessibility-statement/,https://aquadrone.co.il/en/accessibility-statement/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/alucobond-cleaning/,https://aquadrone.co.il/en/alucobond-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/aluminium-cladding-cleaning/,https://aquadrone.co.il/en/aluminium-cladding-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/blog/,https://aquadrone.co.il/en/blog/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/building-cleaning-drone/,https://aquadrone.co.il/en/building-cleaning-drone/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/choosing-facade-cleaning-company/,https://aquadrone.co.il/en/choosing-facade-cleaning-company/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/contact-us/,https://aquadrone.co.il/en/contact-us/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/curtain-wall-leaks/,https://aquadrone.co.il/en/ניקוי-קירות-מסך-באמצעות-רחפן/,redirect,English pair of /curtain-wall-leaks/. Same 301 target.
+https://aquadrone.co.il/en/drone-facade-cleaning-safety-regulation/,https://aquadrone.co.il/en/drone-vs-rope-access/,redirect,English pair of the safety article.
+https://aquadrone.co.il/en/drone-vs-rope-access/,https://aquadrone.co.il/en/drone-vs-rope-access/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/facade-stains-early-cleaning/,https://aquadrone.co.il/en/facade-stains-early-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/factory-facade-cleaning/,https://aquadrone.co.il/en/factory-facade-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/height-cleaning-machine/,https://aquadrone.co.il/en/height-cleaning-machine/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/high-rise-building-washing/,https://aquadrone.co.il/en/ניקוי-מבנים-בגובה-באמצעות-רחפן/,redirect,English pair of the high-rise washing article.
+https://aquadrone.co.il/en/logistics-building-facade-cleaning/,https://aquadrone.co.il/en/factory-facade-cleaning/,redirect,English pair of the logistics case study. Same preference: same-path page before go-live.
+https://aquadrone.co.il/en/new-building-facade-maintenance/,https://aquadrone.co.il/en/new-building-facade-maintenance/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/our-services/,https://aquadrone.co.il/en/our-services/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/preparing-building-drone-cleaning/,https://aquadrone.co.il/en/preparing-building-drone-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/reverse-osmosis-window-cleaning/,https://aquadrone.co.il/en/reverse-osmosis-window-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/roof-parapet-cleaning/,https://aquadrone.co.il/en/ניקוי-גגות-באמצעות-רחפן/,redirect,English pair of the parapet article.
+https://aquadrone.co.il/en/service/בתים-ומגורים/,https://aquadrone.co.il/en/service/בתים-ומגורים/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/service/מבנים-מסחריים/,https://aquadrone.co.il/en/service/מבנים-מסחריים/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/service/סולרי-וגגות/,https://aquadrone.co.il/en/service/סולרי-וגגות/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/service/תעשייה-ותשתיות/,https://aquadrone.co.il/en/service/תעשייה-ותשתיות/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/solar-panel-cleaning-price/,https://aquadrone.co.il/en/solar-panel-cleaning-price/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/solar-roof-cleaning/,https://aquadrone.co.il/en/solar-roof-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/stone-facade-cleaning/,https://aquadrone.co.il/en/stone-facade-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/tile-roof-cleaning/,https://aquadrone.co.il/en/tile-roof-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/touchless-drone-cleaning/,https://aquadrone.co.il/en/touchless-drone-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/winter-facade-maintenance/,https://aquadrone.co.il/en/מתי-לנקות-חזית-בניין/,redirect,English pair of the winter maintenance article.
+https://aquadrone.co.il/en/איך-מסירים-עובש-וכתמי-יונים-מחזית-הבית/,https://aquadrone.co.il/en/איך-מסירים-עובש-וכתמי-יונים-מחזית-הבית/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/כמה-עולה-ניקוי-חזית-בניין-באמצעות-רחפן/,https://aquadrone.co.il/en/כמה-עולה-ניקוי-חזית-בניין-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/מתי-לנקות-חזית-בניין/,https://aquadrone.co.il/en/מתי-לנקות-חזית-בניין/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-בניינים-ללא-פיגומים/,https://aquadrone.co.il/en/ניקוי-בניינים-ללא-פיגומים/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-גגות-באמצעות-רחפן/,https://aquadrone.co.il/en/ניקוי-גגות-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-גשרים-ותשתיות-באמצעות-רחפן/,https://aquadrone.co.il/en/ניקוי-גשרים-ותשתיות-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-חזיתות-בתל-אביב/,https://aquadrone.co.il/en/ניקוי-חזיתות-בתל-אביב/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-חזיתות-מבנים-באמצעות-רחפן-המד/,https://aquadrone.co.il/en/ניקוי-חזיתות-מבנים-באמצעות-רחפן-המד/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-חזיתות-מסחריות/,https://aquadrone.co.il/en/ניקוי-חזיתות-מסחריות/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-חלונות-בגובה-באמצעות-רחפן/,https://aquadrone.co.il/en/ניקוי-חלונות-בגובה-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-חלונות-בגובה-חיפה/,https://aquadrone.co.il/en/ניקוי-חלונות-בגובה-חיפה/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-חלונות-בגובה-ירושלים/,https://aquadrone.co.il/en/ניקוי-חלונות-בגובה-ירושלים/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-חלונות-רמת-גן/,https://aquadrone.co.il/en/ניקוי-חלונות-רמת-גן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-לבנים-והסרת-עובש-באמצעות-רחפן/,https://aquadrone.co.il/en/ניקוי-לבנים-והסרת-עובש-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-מבני-תעשייה-ותשתיות-באמצעות-רחפ/,https://aquadrone.co.il/en/ניקוי-מבני-תעשייה-ותשתיות-באמצעות-רחפ/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-מבנים-באמצעות-רחפן/,https://aquadrone.co.il/en/ניקוי-מבנים-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-מבנים-בגובה-באמצעות-רחפן/,https://aquadrone.co.il/en/ניקוי-מבנים-בגובה-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-מבנים-לאחר-בנייה-באמצעות-רחפן/,https://aquadrone.co.il/en/ניקוי-מבנים-לאחר-בנייה-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-מגדלי-מגורים-באמצעות-רחפן/,https://aquadrone.co.il/en/ניקוי-מגדלי-מגורים-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-מלונות-באמצעות-רחפן/,https://aquadrone.co.il/en/ניקוי-מלונות-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-מרכזי-קניות-באמצעות-רחפן/,https://aquadrone.co.il/en/ניקוי-מרכזי-קניות-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-פאנלים-סולאריים-עם-רחפן/,https://aquadrone.co.il/en/ניקוי-פאנלים-סולאריים-עם-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-קירות-חיצוניים-באמצעות-רחפן/,https://aquadrone.co.il/en/ניקוי-קירות-חיצוניים-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-קירות-מסך-באמצעות-רחפן/,https://aquadrone.co.il/en/ניקוי-קירות-מסך-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/ניקוי-רחפני-מהפכת-התחזוקה/,https://aquadrone.co.il/en/ניקוי-רחפני-מהפכת-התחזוקה/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/רחפני-ניקוי-הדור-הבא/,https://aquadrone.co.il/en/רחפני-ניקוי-הדור-הבא/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/תחזוקת-חזיתות-וערך-הנדלן/,https://aquadrone.co.il/en/תחזוקת-חזיתות-וערך-הנדלן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/תחזוקת-מבנים-מסחריים-למה-ניקוי-חזיתות/,https://aquadrone.co.il/en/תחזוקת-מבנים-מסחריים-למה-ניקוי-חזיתות/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/en/תקנון-האתר/,https://aquadrone.co.il/en/תקנון-האתר/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/facade-stains-early-cleaning/,https://aquadrone.co.il/facade-stains-early-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/factory-facade-cleaning/,https://aquadrone.co.il/factory-facade-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/height-cleaning-machine/,https://aquadrone.co.il/height-cleaning-machine/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/high-rise-building-washing/,https://aquadrone.co.il/ניקוי-מבנים-בגובה-באמצעות-רחפן/,redirect,"No same-path page. Same topic as washing buildings at height, including the rope-access comparison already covered on the height-cleaning page."
+https://aquadrone.co.il/logistics-building-facade-cleaning/,https://aquadrone.co.il/factory-facade-cleaning/,redirect,"No same-path page. Live article is a real logistics-facade case (concrete and brick, bird droppings and dust, 18,000 sqm in four days versus about 30 days with a boom lift). Those figures exist only on this URL. Preferred action before go-live is a same-path page that keeps them. Interim 301 is the industry facade page so the URL does not 404."
+https://aquadrone.co.il/new-building-facade-maintenance/,https://aquadrone.co.il/new-building-facade-maintenance/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/our-services/,https://aquadrone.co.il/our-services/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/preparing-building-drone-cleaning/,https://aquadrone.co.il/preparing-building-drone-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/reverse-osmosis-window-cleaning/,https://aquadrone.co.il/reverse-osmosis-window-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/roof-parapet-cleaning/,https://aquadrone.co.il/ניקוי-גגות-באמצעות-רחפן/,redirect,No same-path page. This URL is the one earning impressions for מעקה גג שפריץ. Preferred action before go-live is a same-path page. Interim 301 is roof cleaning so the queries are not dropped.
+https://aquadrone.co.il/service/בתים-ומגורים/,https://aquadrone.co.il/service/בתים-ומגורים/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/service/מבנים-מסחריים/,https://aquadrone.co.il/service/מבנים-מסחריים/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/service/סולרי-וגגות/,https://aquadrone.co.il/service/סולרי-וגגות/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/service/תעשייה-ותשתיות/,https://aquadrone.co.il/service/תעשייה-ותשתיות/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/solar-panel-cleaning-price/,https://aquadrone.co.il/solar-panel-cleaning-price/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/solar-roof-cleaning/,https://aquadrone.co.il/solar-roof-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/stone-facade-cleaning/,https://aquadrone.co.il/stone-facade-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/tile-roof-cleaning/,https://aquadrone.co.il/tile-roof-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/touchless-drone-cleaning/,https://aquadrone.co.il/touchless-drone-cleaning/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/winter-facade-maintenance/,https://aquadrone.co.il/מתי-לנקות-חזית-בניין/,redirect,No same-path page. Seasonal timing article. Closest page is when to clean a facade. Merge the winter-rain point (rain streaks dirt out of joints; it does not wash the facade) into that page.
+https://aquadrone.co.il/איך-מסירים-עובש-וכתמי-יונים-מחזית-הבית/,https://aquadrone.co.il/איך-מסירים-עובש-וכתמי-יונים-מחזית-הבית/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/כמה-עולה-ניקוי-חזית-בניין-באמצעות-רחפן/,https://aquadrone.co.il/כמה-עולה-ניקוי-חזית-בניין-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/מתי-לנקות-חזית-בניין/,https://aquadrone.co.il/מתי-לנקות-חזית-בניין/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-בניינים-ללא-פיגומים/,https://aquadrone.co.il/ניקוי-בניינים-ללא-פיגומים/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-גגות-באמצעות-רחפן/,https://aquadrone.co.il/ניקוי-גגות-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-גשרים-ותשתיות-באמצעות-רחפן/,https://aquadrone.co.il/ניקוי-גשרים-ותשתיות-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-חזיתות-בתל-אביב/,https://aquadrone.co.il/ניקוי-חזיתות-בתל-אביב/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-חזיתות-מבנים-באמצעות-רחפן-המד/,https://aquadrone.co.il/ניקוי-חזיתות-מבנים-באמצעות-רחפן-המד/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-חזיתות-מסחריות/,https://aquadrone.co.il/ניקוי-חזיתות-מסחריות/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-חלונות-בגובה-באמצעות-רחפן/,https://aquadrone.co.il/ניקוי-חלונות-בגובה-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-חלונות-בגובה-חיפה/,https://aquadrone.co.il/ניקוי-חלונות-בגובה-חיפה/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-חלונות-בגובה-ירושלים/,https://aquadrone.co.il/ניקוי-חלונות-בגובה-ירושלים/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-חלונות-רמת-גן/,https://aquadrone.co.il/ניקוי-חלונות-רמת-גן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-לבנים-והסרת-עובש-באמצעות-רחפן/,https://aquadrone.co.il/ניקוי-לבנים-והסרת-עובש-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-מבני-תעשייה-ותשתיות-באמצעות-רחפ/,https://aquadrone.co.il/ניקוי-מבני-תעשייה-ותשתיות-באמצעות-רחפ/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-מבנים-באמצעות-רחפן/,https://aquadrone.co.il/ניקוי-מבנים-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-מבנים-בגובה-באמצעות-רחפן/,https://aquadrone.co.il/ניקוי-מבנים-בגובה-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-מבנים-לאחר-בנייה-באמצעות-רחפן/,https://aquadrone.co.il/ניקוי-מבנים-לאחר-בנייה-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-מגדלי-מגורים-באמצעות-רחפן/,https://aquadrone.co.il/ניקוי-מגדלי-מגורים-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-מלונות-באמצעות-רחפן/,https://aquadrone.co.il/ניקוי-מלונות-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-מרכזי-קניות-באמצעות-רחפן/,https://aquadrone.co.il/ניקוי-מרכזי-קניות-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-פאנלים-סולאריים-עם-רחפן/,https://aquadrone.co.il/ניקוי-פאנלים-סולאריים-עם-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-קירות-חיצוניים-באמצעות-רחפן/,https://aquadrone.co.il/ניקוי-קירות-חיצוניים-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-קירות-מסך-באמצעות-רחפן/,https://aquadrone.co.il/ניקוי-קירות-מסך-באמצעות-רחפן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/ניקוי-רחפני-מהפכת-התחזוקה/,https://aquadrone.co.il/ניקוי-רחפני-מהפכת-התחזוקה/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/רחפני-ניקוי-הדור-הבא/,https://aquadrone.co.il/רחפני-ניקוי-הדור-הבא/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/תחזוקת-חזיתות-וערך-הנדלן/,https://aquadrone.co.il/תחזוקת-חזיתות-וערך-הנדלן/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/תחזוקת-מבנים-מסחריים-למה-ניקוי-חזיתות/,https://aquadrone.co.il/תחזוקת-מבנים-מסחריים-למה-ניקוי-חזיתות/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/תקנון-האתר/,https://aquadrone.co.il/תקנון-האתר/,match,Preview already has this path. Keep the URL. Do not 301.
+https://aquadrone.co.il/הדור-הבא-של-רחפני-הניקוי-7/,https://aquadrone.co.il/ניקוי-מבנים-באמצעות-רחפן/,legacy-redirect,Live already returns 301 here (old slug). Keep the redirect at go-live. GSC still shows impressions on the old URL.
+https://aquadrone.co.il/הדור-הבא-של-רחפני-הניקוי-2/,https://aquadrone.co.il/ניקוי-מבנים-בגובה-באמצעות-רחפן/,legacy-redirect,Live already returns 301 here (old slug). Keep the redirect.
+https://aquadrone.co.il/הדור-הבא-של-רחפני-הניקוי-4/,https://aquadrone.co.il/ניקוי-רחפני-מהפכת-התחזוקה/,legacy-redirect,Live already returns 301 here (old slug). Keep the redirect.
+https://aquadrone.co.il/en/הדור-הבא-של-רחפני-הניקוי-7/,https://aquadrone.co.il/en/ניקוי-מבנים-באמצעות-רחפן/,legacy-redirect,Live already returns 301 here. Keep the redirect.
+https://aquadrone.co.il/service/מבנים-מסחריים-2/,https://aquadrone.co.il/service/מבנים-מסחריים/,legacy-redirect,Live already returns 301 to the commercial service page (duplicate slug). Keep it. Do not recreate the -2 URL.
+https://aquadrone.co.il/en/service/מבנים-מסחריים-2/,https://aquadrone.co.il/en/service/מבנים-מסחריים/,legacy-redirect,Live already returns 301 to the English commercial service page.
+https://aquadrone.co.il/service/סולי-וגגות/,https://aquadrone.co.il/service/סולרי-וגגות/,legacy-redirect,Live already returns 301 from the typo slug סולי to סולרי. Keep it.
+https://aquadrone.co.il/ניקוי-חלונות-בגובה-ללא-סנפלינג-הפתר/,https://aquadrone.co.il/ניקוי-חלונות-בגובה-באמצעות-רחפן/,legacy-redirect,Live already returns 301 from this truncated slug to the drone window-cleaning page. Keep it. Queries for ניקוי חלונות בגובה stay on that page.
+https://aquadrone.co.il/thank-you/,https://aquadrone.co.il/thank-you/,preview-only,Form thank-you page. Not in the live sitemap. Keep noindex at go-live. Do not add it to the sitemap.
+https://aquadrone.co.il/en/thank-you/,https://aquadrone.co.il/en/thank-you/,preview-only,English thank-you page. Keep noindex. Do not add it to the sitemap.
