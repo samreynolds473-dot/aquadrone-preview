@@ -571,6 +571,7 @@ html[lang="he"] .svc-intro .title-v2 .tv2-b{font-weight:700}
 h2.eyebrow{font-weight:500;line-height:1.45}
 html[lang="he"] h2.eyebrow{letter-spacing:.04em;text-transform:none}
 .logo-band h2.eyebrow,.svc-intro h2.eyebrow{color:#0b6e96}
+.logo-band h2.clients-kicker{margin:0;font-family:TelAviv,Heebo,sans-serif;font-weight:700;font-synthesis:none;font-size:clamp(22px,1.7vw,28px);line-height:1.3;letter-spacing:normal;text-transform:none;text-align:center;color:rgba(70,78,88,.55)}
 .project-links{justify-content:center;margin-top:22px}
 .ba-fig{margin:0}
 .ba-cap{margin:10px 2px 0;font-size:15px;line-height:1.45}
