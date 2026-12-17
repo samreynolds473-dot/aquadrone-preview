@@ -52,6 +52,15 @@ body.blog-index .header:not(.scrolled) .burger i::after{background:#1c1e22}
 .blog-filters button:focus-visible{outline:2px solid #6FA8DC;outline-offset:2px}
 .blog-index-grid{background:#F8F6F3;padding-top:36px}
 .blog-empty{text-align:center;color:#5d646e;margin:8px 0 20px;font-size:16px}
+.blog-topics{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 22px}
+.blog-topics button{border:1px solid #e4dfd8;background:#fff;color:#2a2e33;font-family:inherit;font-size:15px;font-weight:500;padding:10px 18px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.blog-topics button.is-on{background:#6FA8DC;border-color:#6FA8DC;color:#fff}
+.blog-topics button:focus-visible{outline:2px solid #6FA8DC;outline-offset:2px}
+@media (max-width:700px){
+  .blog-topics{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-inline:-4px;padding-bottom:4px}
+  .blog-topics::-webkit-scrollbar{display:none}
+  .blog-topics button{font-size:14px;padding:9px 14px}
+}
 @media (max-width:700px){
   .blog-intro{padding-top:128px}
   .blog-filters{width:100%;flex-wrap:wrap;justify-content:center;overflow:visible;border-radius:28px}
