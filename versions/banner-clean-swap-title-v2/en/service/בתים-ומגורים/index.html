@@ -13,6 +13,7 @@
 <link as="font" crossorigin="" href="../../../assets/fonts/hebrew-400-normal.woff2" rel="preload" type="font/woff2"/>
 <link href="../../../assets/fonts/fonts.css" rel="stylesheet"/>
 <link href="../../../styles.css?v=63" rel="stylesheet"/>
+<link rel="stylesheet" href="../../../service-v2.css?v=9" rel="stylesheet"/>
 <link href="../../../seo-layout.css?v=4" rel="stylesheet"/>
 <link href="../../../blog/blog.css?v=8" rel="stylesheet"/>
 <link href="../../../en/en.css?v=6" rel="stylesheet"/>
@@ -47,14 +48,50 @@
 <div class="mnav" id="mnav"> <button aria-label="Close menu" class="mnav-close" id="mclose">✕</button> <a class="lang-pill" href="../../../service/בתים-ומגורים/" lang="he">עב</a> <a href="../../">Home</a> <div class="mnav-svc" id="mnavSvc"><div class="mnav-svc-row"><a href="../../our-services/">Services</a><button type="button" class="mnav-svc-btn" id="mnavSvcBtn" aria-expanded="false" aria-controls="mnavSvcMenu" aria-haspopup="true" aria-label="Open the services list"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.2 4.3 6 8.1 9.8 4.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><div class="mnav-svc-menu" id="mnavSvcMenu"><a href="../../service/מבנים-מסחריים/">Commercial buildings</a><a href="../../service/בתים-ומגורים/">Homes and residential</a><a href="../../service/סולרי-וגגות/">Solar and roofs</a><a href="../../service/תעשייה-ותשתיות/">Industry and infrastructure</a></div></div> <a href="../../about/">About</a> <a href="../../blog/">Blog</a> <a href="../../contact-us/">Contact</a> <a class="btn btn-primary" href="../../contact-us/">Get a quote</a>
 </div>
 <main id="main">
-<section class="page-hero">
-<img alt="" class="bg" src="../../../assets/img/sector-residential.webp"/>
-<div class="wrap">
-<nav aria-label="Breadcrumb" class="crumbs"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../our-services/">Services</a><span aria-hidden="true">/</span><span aria-current="page">Homes and residential</span></nav>
-<p class="eyebrow">Services</p>
-<h1>Homes and residential</h1>
-<p class="dek">Cleaning for apartment buildings and private homes, including windows, external walls and architectural details, including the hard-to-reach parts, while residents keep their privacy.</p>
-</div>
+<section class="hero">
+ <picture>
+  <img class="poster as-shot" src="../../../assets/img/svc-residential.webp" alt="A drone with a hose beside a residential tower" width="1600" height="1200">
+ </picture>
+ <div class="wrap">
+  <div class="hero-split">
+   <h1><span>Homes and residential</span></h1>
+   <div class="hero-side"><p>Cleaning for apartment buildings and private homes, including windows and external walls, with no scaffolding in front of the windows and no one entering the flat.</p></div>
+  </div>
+ </div>
+</section>
+<section class="dark air-bridge" id="air-bridge">
+ <div class="wrap center">
+  <h2 class="h2">The facade is treated. <span class="grad-text">The day goes on.</span></h2>
+  <p class="lead">The work is done from outside, from the ground. Residents do not have to be home, and there is no scaffold in front of the windows.</p>
+  <ul class="air-chips">
+   <li>No scaffolding at the windows</li>
+   <li>Residents stay home</li>
+   <li>Windows, walls and cladding</li>
+  </ul>
+ </div>
+</section>
+<section class="dark" id="air-film">
+ <div class="wrap">
+  <div class="film-carousel" id="filmCarousel" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Residential cleaning photos">
+   <div class="film-viewport">
+    <figure class="film-slide is-active">
+     <img src="../../../assets/img/svc-residential.webp" alt="A drone with a hose beside a residential tower" width="1600" height="1200">
+     <figcaption>Residential tower</figcaption>
+    </figure>
+    <figure class="film-slide">
+     <img src="../../../assets/img/srcset/window-after-1500.webp" alt="A window after a wash" width="1500" height="2000">
+     <figcaption>Windows</figcaption>
+    </figure>
+    <figure class="film-slide">
+     <img src="../../../assets/img/residential-card-1200.webp" alt="A residential building facade" width="1200" height="1600">
+     <figcaption>Facade</figcaption>
+    </figure>
+   </div>
+   <button class="film-nav film-prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6l6 6-6 6"/></svg></button>
+   <button class="film-nav film-next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6 8 12l6 6"/></svg></button>
+   <div class="film-dots" role="tablist" aria-label="Residential cleaning photos"></div>
+  </div>
+ </div>
 </section>
 <section class="light pad">
 <div class="wrap split">
@@ -193,5 +230,6 @@ Services <strong>&amp; more</strong> </h2>
 </footer>
 <script defer="" src="../../../main.js?v=13"></script>
 <script src="../../../home-nav.js?v=1" defer></script>
+<script src="../../../service-film.js?v=3" defer></script>
 </body>
 </html>

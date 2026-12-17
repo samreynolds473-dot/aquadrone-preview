@@ -13,6 +13,7 @@
 <link as="font" crossorigin="" href="../../assets/fonts/hebrew-400-normal.woff2" rel="preload" type="font/woff2"/>
 <link href="../../assets/fonts/fonts.css" rel="stylesheet"/>
 <link href="../../styles.css?v=63" rel="stylesheet"/>
+<link rel="stylesheet" href="../../service-v2.css?v=9" rel="stylesheet"/>
 <link href="../../seo-layout.css?v=4" rel="stylesheet"/>
 <link href="../../blog/blog.css?v=8" rel="stylesheet"/>
 <!-- seo-parity -->
@@ -47,14 +48,50 @@
 <div class="mnav" id="mnav"> <button aria-label="סגירת תפריט" class="mnav-close" id="mclose">✕</button> <a class="lang-pill" href="../../en/service/סולרי-וגגות/" lang="en">EN</a> <a href="../../">דף הבית</a> <div class="mnav-svc" id="mnavSvc"><div class="mnav-svc-row"><a href="../../our-services/">שירותים</a><button type="button" class="mnav-svc-btn" id="mnavSvcBtn" aria-expanded="false" aria-controls="mnavSvcMenu" aria-haspopup="true" aria-label="פתיחת רשימת השירותים"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.2 4.3 6 8.1 9.8 4.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><div class="mnav-svc-menu" id="mnavSvcMenu"><a href="../../service/מבנים-מסחריים/">מבנים מסחריים</a><a href="../../service/בתים-ומגורים/">בתים ומגורים</a><a href="../../service/סולרי-וגגות/">סולרי וגגות</a><a href="../../service/תעשייה-ותשתיות/">תעשייה ותשתיות</a></div></div> <a href="../../about/">אודות</a> <a href="../../blog/">בלוג</a> <a href="../../contact-us/">צור קשר</a> <a class="btn btn-primary" href="../../contact-us/">קבלו הצעת מחיר</a>
 </div>
 <main id="main">
-<section class="page-hero">
-<img alt="" class="bg" src="../../assets/img/spray-orange.webp"/>
-<div class="wrap">
-<nav aria-label="מיקום בעמוד" class="crumbs"><a href="../../">דף הבית</a><span aria-hidden="true">/</span><a href="../../our-services/">שירותים</a><span aria-hidden="true">/</span><span aria-current="page">סולארי וגגות</span></nav>
-<p class="eyebrow">Services</p>
-<h1>סולארי וגגות</h1>
-<p class="dek">ניקוי אקולוגי במים אולטרה-טהורים להסרת אבק, לכלוך וזיהום – לתפוקת אנרגיה מקסימלית ולשמירה ממושכת על תקינות הפאנלים והגגות.</p>
-</div>
+<section class="hero">
+ <picture>
+  <img class="poster as-shot" src="../../assets/img/service-solar-v2.webp" alt="ניקוי פאנלים סולאריים מהאוויר" width="960" height="475">
+ </picture>
+ <div class="wrap">
+  <div class="hero-split">
+   <h1><span>סולארי וגגות</span></h1>
+   <div class="hero-side"><p>אבק ולכלוך מצטברים על הפאנלים ועל הגג. הניקוי נעשה מהאוויר, במים מטוהרים, בלי לדרוך על הפאנלים.</p></div>
+  </div>
+ </div>
+</section>
+<section class="dark air-bridge" id="air-bridge">
+ <div class="wrap center">
+  <h2 class="h2">מינימום לכלוך. <span class="grad-text">מקסימום אור.</span></h2>
+  <p class="lead">הרחפן שוטף את הפאנלים במים מטוהרים. אף אחד לא דורך על המערכת, ואף אחד לא עולה על הגג.</p>
+  <ul class="air-chips">
+   <li>מים מטוהרים</li>
+   <li>בלי לדרוך על הפאנלים</li>
+   <li>גגות וחוות</li>
+  </ul>
+ </div>
+</section>
+<section class="dark" id="air-film">
+ <div class="wrap">
+  <div class="film-carousel" id="filmCarousel" tabindex="0" role="region" aria-roledescription="carousel" aria-label="תמונות ניקוי פאנלים וגגות">
+   <div class="film-viewport">
+    <figure class="film-slide is-active">
+     <img src="../../assets/img/service-solar-v2.webp" alt="ניקוי פאנלים סולאריים מהאוויר" width="960" height="475">
+     <figcaption>פאנלים</figcaption>
+    </figure>
+    <figure class="film-slide">
+     <img src="../../assets/img/srcset/solar-969.webp" alt="מערכת סולארית על גג" width="968" height="480">
+     <figcaption>גגות</figcaption>
+    </figure>
+    <figure class="film-slide">
+     <img src="../../assets/img/service-solar.jpg" alt="פאנלים סולאריים" width="773" height="383">
+     <figcaption>שדה</figcaption>
+    </figure>
+   </div>
+   <button class="film-nav film-prev" type="button" aria-label="התמונה הקודמת"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6l6 6-6 6"/></svg></button>
+   <button class="film-nav film-next" type="button" aria-label="התמונה הבאה"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6 8 12l6 6"/></svg></button>
+   <div class="film-dots" role="tablist" aria-label="תמונות ניקוי פאנלים וגגות"></div>
+  </div>
+ </div>
 </section>
 <section class="light pad">
 <div class="wrap split">
@@ -215,5 +252,6 @@
 </footer>
 <script defer="" src="../../main.js?v=13"></script>
 <script src="../../home-nav.js?v=1" defer></script>
+<script src="../../service-film.js?v=3" defer></script>
 </body>
 </html>
