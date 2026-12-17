@@ -99,7 +99,9 @@ html[lang="he"] .about-redesign h3{font-family:TelAviv,Heebo,sans-serif;font-wei
 #about-work .work-steps .n::after{content:"";position:absolute;width:8px;height:8px;border-radius:50%;background:#43c3f3;top:calc(100% + 8px);inset-inline-start:10px}
 #about-work .work-steps h3{margin:8px 0 8px;font-size:18px}
 #about-work .work-steps p{margin:0;color:rgba(255,255,255,.74);font-size:15px;line-height:1.5}
-.aq-illus{position:relative;margin:18px auto 4px;border-radius:16px;overflow:hidden;background:#0b0b0d;max-width:920px}
+.aq-illus{position:relative;margin:22px auto 8px;border-radius:16px;overflow:hidden;background:#0b0b0d;max-width:920px}
+#about-work .aq-cap{margin:8px auto 0;text-align:center;font-size:15px;line-height:1.5;color:rgba(255,255,255,.72)}
+#about-work .about-points{margin-top:18px}
 .aq-illus svg{display:block;width:100%;height:auto}
 .aq-wins .dirty{fill:url(#gDirty)}
 .aq-wins .foam{fill:#f7fbff;opacity:0}
@@ -108,17 +110,18 @@ html[lang="he"] .about-redesign h3{font-family:TelAviv,Heebo,sans-serif;font-wei
 .aq-wins .mullion{stroke:rgba(255,255,255,.55);stroke-width:1.1}
 .aq-wins .drip{stroke:#f4fbff;stroke-width:1.4;opacity:0}
 .aq-wins .c1 .foam,.aq-wins .c1 .drip{animation:aq-foam 16s linear infinite}
-.aq-wins .c2 .foam,.aq-wins .c2 .drip{animation:aq-foam 16s linear infinite;animation-delay:1.9s}
-.aq-wins .c3 .foam,.aq-wins .c3 .drip{animation:aq-foam 16s linear infinite;animation-delay:3.8s}
-.aq-wins .c4 .foam,.aq-wins .c4 .drip{animation:aq-foam 16s linear infinite;animation-delay:5.7s}
+.aq-wins .c2 .foam,.aq-wins .c2 .drip{animation:aq-foam 16s linear infinite;animation-delay:1.6s}
+.aq-wins .c3 .foam,.aq-wins .c3 .drip{animation:aq-foam 16s linear infinite;animation-delay:3.2s}
+.aq-wins .c4 .foam,.aq-wins .c4 .drip{animation:aq-foam 16s linear infinite;animation-delay:4.8s}
 .aq-wins .c1 .clean{animation:aq-clean 16s linear infinite}
-.aq-wins .c2 .clean{animation:aq-clean 16s linear infinite;animation-delay:1.9s}
-.aq-wins .c3 .clean{animation:aq-clean 16s linear infinite;animation-delay:3.8s}
-.aq-wins .c4 .clean{animation:aq-clean 16s linear infinite;animation-delay:5.7s}
+.aq-wins .c2 .clean{animation:aq-clean 16s linear infinite;animation-delay:1.6s}
+.aq-wins .c3 .clean{animation:aq-clean 16s linear infinite;animation-delay:3.2s}
+.aq-wins .c4 .clean{animation:aq-clean 16s linear infinite;animation-delay:4.8s}
 .aq-craft{animation:aq-pass 16s linear infinite}
 .aq-bob{animation:aq-bob 1.8s ease-in-out infinite}
-.aq-hose{stroke:#43c3f3;stroke-width:2.4;fill:none;stroke-linecap:round}
-.aq-hose-still{display:none;stroke:#43c3f3;stroke-width:2.4;stroke-linecap:round}
+.aq-hose,.aq-hose-still{fill:none;stroke:#43c3f3;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+.aq-hose-still{display:none}
+.aq-tank{font-family:Heebo,sans-serif;font-size:8px;font-weight:700}
 .spray-soap{fill:rgba(255,255,255,.38);stroke:rgba(255,255,255,.75);stroke-width:1;animation:aq-soap 16s linear infinite}
 .spray-rinse{fill:rgba(90,196,236,.34);stroke:#7fd6f7;stroke-width:1;opacity:0;animation:aq-rinse 16s linear infinite}
 .soap-dots{animation:aq-soap 16s linear infinite}
@@ -128,7 +131,7 @@ html[lang="he"] .about-redesign h3{font-family:TelAviv,Heebo,sans-serif;font-wei
 .aq-phase{position:absolute;top:14px;inset-inline-end:16px;margin:0;font-family:Heebo,sans-serif;font-size:16px;font-weight:700;letter-spacing:.04em;color:#43c3f3}
 .aq-phase-soap{animation:aq-soap 16s linear infinite}
 .aq-phase-rinse{animation:aq-rinse 16s linear infinite}
-@keyframes aq-pass{0%,42%,100%{transform:translate(250px,150px)}12%{transform:translate(390px,150px)}24%{transform:translate(530px,150px)}36%{transform:translate(670px,150px)}54%{transform:translate(390px,150px)}66%{transform:translate(530px,150px)}78%,90%{transform:translate(670px,150px)}}
+@keyframes aq-pass{0%,42%,100%{transform:translate(300px,78px)}6%{transform:translate(300px,320px)}12%{transform:translate(440px,320px)}18%{transform:translate(440px,78px)}24%{transform:translate(580px,78px)}30%{transform:translate(580px,320px)}36%{transform:translate(720px,320px)}48%{transform:translate(300px,320px)}54%{transform:translate(440px,320px)}60%{transform:translate(440px,78px)}66%{transform:translate(580px,78px)}72%{transform:translate(580px,320px)}78%{transform:translate(720px,320px)}88%{transform:translate(720px,78px)}}
 @keyframes aq-bob{50%{transform:translateY(-4px)}}
 @keyframes aq-foam{0%,4%{opacity:0}10%,46%{opacity:1}60%,100%{opacity:0}}
 @keyframes aq-clean{0%,44%{opacity:0}56%,96%{opacity:1}100%{opacity:0}}
@@ -145,9 +148,9 @@ html[lang="he"] .about-redesign h3{font-family:TelAviv,Heebo,sans-serif;font-wei
 }
 @media (prefers-reduced-motion:reduce){
   .aq-craft,.aq-bob,.aq-hose,.aq-wins .foam,.aq-wins .clean,.aq-wins .drip,.spray-soap,.spray-rinse,.soap-dots,.rinse-dots,.rotor,.aq-phase,.soap-dots circle,.rinse-dots circle{animation:none}
-  .aq-craft{transform:translate(390px,150px)}
+  .aq-craft{transform:translate(300px,180px)}
   .aq-hose{display:none}
-  .aq-hose-still{display:inline;x2:392px;y2:154px}
+  .aq-hose-still{display:inline}
   .aq-wins .c1 .foam,.aq-wins .c2 .foam,.aq-wins .c1 .drip,.aq-wins .c2 .drip{opacity:.85}
   .spray-rinse,.rinse-dots,.aq-phase-rinse,.aq-wins .clean{opacity:0}
 }
