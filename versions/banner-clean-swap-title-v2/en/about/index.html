@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#0a0b0d">
 <link rel="icon" href="../../assets/logos/favicon.png">
 <link rel="preload" as="image" href="../../assets/img/srcset/envelope-1-1600.webp" imagesrcset="../../assets/img/srcset/envelope-1-640.webp 640w, ../../assets/img/srcset/envelope-1-1024.webp 1024w, ../../assets/img/srcset/envelope-1-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
-<link rel="stylesheet" href="../../about/about.css?v=16">
+<link rel="stylesheet" href="../../about/about.css?v=17">
 <link rel="stylesheet" href="../../styles.css?v=63">
 <link rel="stylesheet" href="../../seo-layout.css?v=4">
 <link rel="stylesheet" href="../en.css?v=6">
@@ -95,7 +95,7 @@
 <svg viewBox="0 0 960 420" role="img" aria-label="A tethered drone soaping a facade, then rinsing it clean">
  <defs>
   <linearGradient id="gDirty" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a6258"/><stop offset="1" stop-color="#3a3834"/></linearGradient>
-  <pattern id="foamPat" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#fff"/><circle cx="6" cy="5" r="1.1" fill="#e7f6ff"/></pattern>
+  <pattern id="foamPat" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#f7fbff" fill-opacity=".88"/><circle cx="4" cy="5" r="2.3" fill="none" stroke="#fff" stroke-width=".7"/><circle cx="4.7" cy="4.1" r=".55" fill="#fff"/><circle cx="11" cy="11" r="1.7" fill="none" stroke="#d7eef8" stroke-width=".6"/><circle cx="11.4" cy="10.4" r=".4" fill="#fff"/></pattern>
   <linearGradient id="gFoam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7fbff" stop-opacity=".95"/><stop offset="1" stop-color="#d5e7f2" stop-opacity=".8"/></linearGradient>
   <linearGradient id="gClean" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4fbff"/><stop offset=".45" stop-color="#b9d7ea"/><stop offset="1" stop-color="#8fb4cc"/></linearGradient>
   <linearGradient id="gSide" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#12161c"/><stop offset="1" stop-color="#1c242e"/></linearGradient>
@@ -105,7 +105,9 @@
  <path d="M0 372 h960" stroke="rgba(255,255,255,.18)"/>
  <path d="M0 388 h960" stroke="rgba(255,255,255,.08)"/>
  <g class="aq-rig" fill="none" stroke-width="1.3">
-  <rect x="16" y="336" width="200" height="36" rx="3" fill="#141a20" stroke="#43c3f3"/>
+  <path d="M18 348 h46 v-16 h22 l10 16 h112 v24 H18z" fill="#161c24" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
+  <path d="M22 336 h40 v-8 h14 v8" fill="#12181f" stroke="rgba(255,255,255,.35)"/>
+  <path d="M28 332 h10 M44 332 h8" stroke="#9fb4c4" stroke-width="1"/>
   <circle cx="46" cy="372" r="9" fill="#0b0b0d" stroke="#d5e7f2"/>
   <circle cx="176" cy="372" r="9" fill="#0b0b0d" stroke="#d5e7f2"/>
   <path d="M36 336 v-6 h52 v6" stroke="#43c3f3"/>
@@ -133,25 +135,29 @@
 <g class="aq-now"><text class="aq-now-soap" x="4" y="-20" text-anchor="middle">Soap</text><text class="aq-now-rinse" x="4" y="-20" text-anchor="middle">Water rinse</text><text class="aq-now-clean" x="4" y="-20" text-anchor="middle">Clean</text></g>
    <polygon class="spray-soap" points="62,6 128,46 128,-28"/>
    <polygon class="spray-rinse" points="62,6 136,54 136,-36"/>
-   <g class="soap-dots" fill="#f7fbff">
-    <circle cx="78" cy="2" r="2.2"/><circle cx="92" cy="14" r="1.8"/><circle cx="88" cy="-8" r="1.6"/><circle cx="108" cy="8" r="2"/><circle cx="104" cy="22" r="1.5"/><circle cx="116" cy="-4" r="1.7"/>
+   <g class="bubbles">
+    <circle cx="76" cy="-4" r="3.4"/><circle cx="88" cy="10" r="5"/><circle cx="100" cy="-8" r="2.2"/><circle cx="108" cy="6" r="3.6"/><circle cx="118" cy="18" r="2.6"/><circle cx="94" cy="22" r="1.8"/>
+    <circle class="hi" cx="74" cy="-6" r=".7"/><circle class="hi" cx="86" cy="8" r=".8"/><circle class="hi" cx="106" cy="4" r=".6"/>
    </g>
    <g class="rinse-dots" fill="#7fd6f7">
-    <circle cx="80" cy="6" r="2"/><circle cx="96" cy="-6" r="1.7"/><circle cx="100" cy="18" r="1.8"/><circle cx="114" cy="4" r="1.5"/><circle cx="122" cy="16" r="1.6"/><circle cx="90" cy="24" r="1.4"/>
+    <circle cx="80" cy="6" r="1.6"/><circle cx="96" cy="-6" r="1.3"/><circle cx="100" cy="18" r="1.5"/><circle cx="114" cy="4" r="1.2"/><circle cx="122" cy="16" r="1.3"/><circle cx="90" cy="24" r="1.1"/>
    </g>
-   <g fill="none" stroke="#fff" stroke-width="1.35" stroke-linejoin="round">
-    <path d="M-6 -2 L-34 -26 M18 -2 L46 -26 M-6 8 L-34 30 M18 8 L46 30" stroke-width="1.6"/>
-    <rect x="-16" y="-10" width="36" height="20" rx="4" fill="#141a20" stroke="#43c3f3"/>
-    <path d="M-8 -4 h12 M-6 2 h16" stroke="rgba(255,255,255,.45)"/>
-    <path d="M20 0 h42" stroke="#43c3f3" stroke-width="2"/>
-    <circle cx="62" cy="6" r="2.4" fill="#43c3f3" stroke="none"/>
-    <path d="M-8 10 v8 h-10 M10 10 v8 h12" stroke-width="1.3"/>
+   <g class="rinse-streak" fill="none" stroke="#7fd6f7" stroke-width="1" stroke-linecap="round">
+    <path d="M72 -2 v16 M86 4 v20 M102 -6 v18 M114 8 v14"/>
    </g>
-   <g fill="none" stroke="rgba(255,255,255,.8)" stroke-width="1.2">
-    <g class="rotor"><ellipse cx="-34" cy="-26" rx="16" ry="5"/><path d="M-48 -26 h28 M-34 -32 v12"/></g>
-    <g class="rotor"><ellipse cx="46" cy="-26" rx="16" ry="5"/><path d="M32 -26 h28 M46 -32 v12"/></g>
-    <g class="rotor"><ellipse cx="-34" cy="30" rx="16" ry="5"/><path d="M-48 30 h28 M-34 24 v12"/></g>
-    <g class="rotor"><ellipse cx="46" cy="30" rx="16" ry="5"/><path d="M32 30 h28 M46 24 v12"/></g>
+   <g fill="none" stroke="#e8eef3" stroke-width="1.25" stroke-linejoin="round">
+    <path d="M2 -1 L-30 -24 M14 -1 L46 -24 M2 7 L-30 30 M14 7 L46 30" stroke-width="1.7"/>
+    <path d="M-8 -8 h20 l4 6 v8 l-4 6 h-20 l-4 -6 v-8 z" fill="#141a20" stroke="#c5d0da"/>
+    <path d="M-4 -2 h10 M-2 3 h12" stroke="rgba(255,255,255,.4)"/>
+    <path d="M18 2 h40" stroke="#43c3f3" stroke-width="2"/>
+    <circle cx="60" cy="4" r="2.2" fill="#43c3f3" stroke="none"/>
+    <path d="M-10 12 h8 v5 h-14 v-3 z M8 12 h8 v5 h6 v-3 h-14 z" fill="#1c242c" stroke="#9aa8b4" stroke-width="1"/>
+   </g>
+   <g fill="none" stroke="rgba(255,255,255,.75)" stroke-width="1.1">
+    <g class="rotor"><ellipse cx="-30" cy="-24" rx="15" ry="4.5"/><circle cx="-30" cy="-24" r="2.2" fill="#10161c"/></g>
+    <g class="rotor"><ellipse cx="46" cy="-24" rx="15" ry="4.5"/><circle cx="46" cy="-24" r="2.2" fill="#10161c"/></g>
+    <g class="rotor"><ellipse cx="-30" cy="30" rx="15" ry="4.5"/><circle cx="-30" cy="30" r="2.2" fill="#10161c"/></g>
+    <g class="rotor"><ellipse cx="46" cy="30" rx="15" ry="4.5"/><circle cx="46" cy="30" r="2.2" fill="#10161c"/></g>
    </g>
    <g fill="#10161c" stroke="#fff" stroke-width="1.1">
     <circle cx="-34" cy="-26" r="3.2"/><circle cx="46" cy="-26" r="3.2"/>
@@ -182,11 +188,15 @@
   </figure>
   </div>
   <p class="about-lead aq-cap">A system that joins the drone, water filtration and detergent matched to the dirt. Pressure and product are chosen after a look at the building.</p>
-  <div class="about-points">
-   <article class="about-point"><h3>Smart flight control</h3><p>Smart flight control and 4K footage, so the work lands on the right part of the facade.</p></article>
-   <article class="about-point"><h3>Reverse-osmosis water</h3><p>A last rinse with filtered water, so glass dries without limescale marks.</p></article>
-   <article class="about-point"><h3>Detergent and pressure for the surface</h3><p>Biodegradable detergent, and pressure matched to the cladding and the dirt: grease, soot or mould.</p></article>
-   <article class="about-point"><h3>No contact, from the ground</h3><p>The drone does not touch the facade. The work is done from the ground, with no rope access and nobody on the wall.</p></article>
+  <div class="about-tech">
+   <p class="eyebrow">Technology</p>
+   <h2 class="h2">Our technology</h2>
+   <div class="about-points">
+   <article class="about-point"><svg class="tech-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="11" height="8" rx="1"/><circle cx="8" cy="11" r="2"/><path d="M13.5 10 20 7.5v7L13.5 12z"/><path d="M5 4.5h4M7 3v3"/></svg><h3>Smart flight control</h3><p>Smart flight control and 4K footage, so the work lands on the right part of the facade.</p></article>
+   <article class="about-point"><svg class="tech-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.5c2.6 3.2 4 5 4 7a4 4 0 1 1-8 0c0-2 1.4-3.8 4-7z"/><path d="M15 6v12M15 8h4M15 12h3M15 16h4"/></svg><h3>Reverse-osmosis water</h3><p>A last rinse with filtered water, so glass dries without limescale marks.</p></article>
+   <article class="about-point"><svg class="tech-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 6h3V4H7z"/><rect x="5.5" y="6" width="6" height="12" rx="1"/><circle cx="16.5" cy="13" r="3.6"/><path d="M16.5 13 18.2 10.8"/></svg><h3>Detergent and pressure for the surface</h3><p>Biodegradable detergent, and pressure matched to the cladding and the dirt: grease, soot or mould.</p></article>
+   <article class="about-point"><svg class="tech-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19h18"/><path d="M7 15h10"/><circle cx="7.5" cy="12" r="2.1"/><circle cx="16.5" cy="12" r="2.1"/><path d="M7.5 12h9M12 12v3"/></svg><h3>No contact, from the ground</h3><p>The drone does not touch the facade. The work is done from the ground, with no rope access and nobody on the wall.</p></article>
+   </div>
   </div>
  </div>
 </section>
