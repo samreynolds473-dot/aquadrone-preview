@@ -39,6 +39,7 @@
 .cah .prose p{font-size:17px;line-height:1.7;margin:0 0 14px}
 .cah .prose p:last-child{margin-bottom:0}
 .cah .light .prose a{color:#0c6f93}
+.cah .prose.bcard a{color:#8fd4f6}
 .cah .dark .prose a{color:#8fd4f6}
 .cah .bcard{grid-template-columns:1fr;align-content:start}
 .cah .bcard p{color:#c5cdd6;line-height:1.6;margin:0}
@@ -67,6 +68,27 @@
   .cah .grid-2,.cah .grid-3,.cah .fit-list{grid-template-columns:1fr}
   .cah .fit-list li:last-child,.cah .grid-2 .span-row{grid-column:auto}
 }
+
+.cah .hero h1{font-family:TelAviv,Heebo,sans-serif;font-weight:800;font-size:clamp(40px,4.4vw,68px);line-height:1.06;letter-spacing:-.02em;max-width:14em}
+.cah .hero.hero-compact{min-height:560px;max-height:72vh}
+.cah .h2{font-size:clamp(34px,3.8vw,52px)}
+.cah .prose p,.cah .bcard p,.cah .fit-list li{font-size:17px;line-height:1.65;max-width:38em}
+.cah .wrap.prose{background:#fff;border-radius:18px;padding:28px 32px}
+.cah .media-row{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:36px;align-items:center;margin-bottom:8px}
+.cah .media-row.flip .media-shot{order:2}
+.cah .media-shot img{width:100%;height:auto;display:block;border-radius:18px}
+.cah .more{margin-top:12px}
+.cah .more summary{cursor:pointer;color:#0c6f93;font-size:15px;font-weight:600;list-style:none}
+.cah .dark .more summary{color:#43c3f3}
+.cah .more summary::-webkit-details-marker{display:none}
+.cah .bcard h3{font-size:clamp(20px,1.5vw,24px);line-height:1.25}
+@media (max-width:820px){
+  .cah .hero h1{font-size:34px}
+  .cah .media-row,.cah .media-row.flip{grid-template-columns:1fr}
+  .cah .media-row.flip .media-shot{order:0}
+  .cah .wrap.prose{padding:20px 18px}
+}
+
 </style>
 </head>
 <body class="cah">
@@ -88,7 +110,7 @@
  </div>
 </section>
 <section class="light pad">
- <div class="wrap prose">
+ <div class="wrap prose lead-card">
   <p>Cleaning at height is the cleaning of the exterior parts of a building that are too high to reach safely from the ground, from an open window or from a ladder. A building committee, management company or property manager planning this work comes across several methods, among them drone cleaning, in which the team stays on the ground. On this page we explain what the work includes, which methods exist and how they differ, what the work looks like with a drone, which buildings it suits and what is worth preparing in advance.</p>
   <p>This page deals with exterior cleaning of buildings only. An overview of all our services by building type is on the <a href="../">Aquadrone home page</a>.</p>
  </div>
@@ -103,17 +125,18 @@
    <article class="bcard"><div><p>Curtain walls: a cladding system of glass and aluminium that covers the whole facade of the building</p></div></article>
    <article class="bcard"><div><p>Roofs, for example tile roofs, flat roofs and metal roofs</p></div></article>
   </div>
-  <div class="prose" style="margin-top:22px">
+  <div class="prose bcard" style="margin-top:22px">
    <p>The aim is to remove dirt that has built up over time: dust, soot, rain deposits, limescale and droppings. Work that is not cleaning, such as painting or repairing the cladding, is not part of the cleaning. Concrete, plaster and paint residue also does not come off in a wash, and is removed by manual scraping.</p>
-   <p>In Hebrew, cleaning at height is written in two spellings, nikui begova and nikayon begova, and both mean the same thing: exterior cleaning of a building in high places, which can include the facade, the windows, the curtain walls and the roof.</p>
-   <p>When the job is mainly the windows and the glass, see our page on <a href="../ניקוי-חלונות-בגובה-באמצעות-רחפן/">high-level window cleaning</a>, and when it is washing the whole building, see the page on <a href="../ניקוי-מבנים-בגובה-באמצעות-רחפן/">high-rise building washing</a>.</p>
+   <details class="more"><summary>Read more</summary><p>In Hebrew, cleaning at height is written in two spellings, nikui begova and nikayon begova, and both mean the same thing: exterior cleaning of a building in high places, which can include the facade, the windows, the curtain walls and the roof.</p>
+   <p>When the job is mainly the windows and the glass, see our page on <a href="../ניקוי-חלונות-בגובה-באמצעות-רחפן/">high-level window cleaning</a>, and when it is washing the whole building, see the page on <a href="../ניקוי-מבנים-בגובה-באמצעות-רחפן/">high-rise building washing</a>.</p></details>
   </div>
  </div>
 </section>
 <section class="light pad">
  <div class="wrap">
-  <h2 class="h2">The common methods: manual work, lifting equipment and a drone</h2>
+  <div class="media-row"><figure class="media-shot"><img src="../../assets/img/srcset/envelope-1-1600.webp" alt="A drone spraying a brick and stone facade, with a worker in a high-visibility vest beside it" width="1600" height="1200" loading="lazy"></figure><div><h2 class="h2">The common methods: manual work, lifting equipment and a drone</h2>
   <div class="prose"><p>There is no single method that suits every building. The choice depends on the height, the access to the roof or the ground, the type of cladding and the level of dirt. These are the common methods:</p></div>
+  </div></div>
   <div class="grid-3">
    <article class="bcard"><div><p>Rope access: a worker descends from the roof on ropes and cleans the facade by hand, with a squeegee, brush or sponge. The method allows scrubbing and scraping on the spot, and requires suitable anchor points on the roof, training, equipment and certification.</p></div></article>
    <article class="bcard"><div><p>A lifting platform or cherry picker: suitable when there is safe access from the ground and the height is within the platform range. Convenient for focused work, but limited in height and in space to set up, and needs vehicle access.</p></div></article>
@@ -122,17 +145,18 @@
    <article class="bcard"><div><p>Poles and purified water: cleaning from the ground, usually up to a limited height. Suitable for accessible facades and dirt that is not extreme.</p></div></article>
    <article class="bcard"><div><p>A drone: this is the working method of Aquadrone. The operator stays on the ground, and the drone sprays a cleaning solution and rinses the facade with water, without contact and without anchoring on the roof.</p></div></article>
   </div>
-  <div class="prose" style="margin-top:22px">
+  <div class="prose bcard" style="margin-top:22px">
    <p>The main difference between the methods is where the person is during the work. With rope access, a lifting platform and scaffolding, a worker is at height in front of the facade. With a drone, nobody is on the wall: the drone is flown from the ground and washes the facade by spraying. On the other hand, manual work allows scrubbing and scraping, so with a drone, concrete and paint residue needs separate manual scraping. Manual work also reaches deep balconies and hidden corners better.</p>
-   <p>In all the methods, strong wind and rain stop the work. In some buildings the methods are combined: most of the facade is washed by drone, and only the areas that need it are left to manual work. Aquadrone cleans with a drone, without scaffolding and without rope access, when the method suits the building.</p>
-   <p>A detailed comparison between a drone and rope work, including a working day in each method, is in our article <a href="../drone-vs-rope-access/">drone or rope access</a>.</p>
+   <details class="more"><summary>Read more</summary><p>In all the methods, strong wind and rain stop the work. In some buildings the methods are combined: most of the facade is washed by drone, and only the areas that need it are left to manual work. Aquadrone cleans with a drone, without scaffolding and without rope access, when the method suits the building.</p>
+   <p>A detailed comparison between a drone and rope work, including a working day in each method, is in our article <a href="../drone-vs-rope-access/">drone or rope access</a>.</p></details>
   </div>
  </div>
 </section>
 <section class="dark pad">
  <div class="wrap">
-  <h2 class="h2">Safety and licensed operators</h2>
+  <div class="media-row flip"><figure class="media-shot"><img src="../../assets/service-commercial/hero.jpg" alt="Commercial building cleaning by drone" width="1920" height="1080" loading="lazy"></figure><div><h2 class="h2">Safety and licensed operators</h2>
   <div class="prose"><p>Work on a tall building raises a safety question, because in the traditional methods a person works at height in front of the facade. In drone cleaning, nobody hangs in front of the facade or goes up on the roof: all the cleaning is done from the ground. As with any work, safety depends on planning.</p></div>
+  </div></div>
   <div class="grid-2">
    <article class="bcard"><div><p>Licensed operators fly the drone from the ground, in line with Civil Aviation Authority guidelines.</p></div></article>
    <article class="bcard"><div><p>Before the work, the site is checked: the type of cladding, the access and the obstacles around the building, such as power lines, tall trees or an adjacent building.</p></div></article>
@@ -153,15 +177,16 @@
    <li>Buildings with no suitable anchor points on the roof, or where access to the roof is complicated</li>
    <li>Buildings where it matters to disturb residents or activity as little as possible, because the work can also be scheduled after opening hours</li>
   </ul>
-  <div class="prose" style="margin-top:22px">
+  <div class="prose bcard" style="margin-top:22px">
    <p>A drone is not suitable, or not enough on its own, when there is concrete, paint or silicone residue on the facade, on deep balconies and balcony ceilings that the water does not reach at a right angle, when there are obstacles around the building, and when the work needed is not cleaning, such as replacing glass or repairing cladding. The site is therefore checked before committing, and we say in advance what the drone will cover and what needs completing.</p>
-   <p>By building type, see our service pages: <a href="../service/בתים-ומגורים/">residential buildings</a>, <a href="../service/מבנים-מסחריים/">commercial buildings</a>, <a href="../service/תעשייה-ותשתיות/">industry and infrastructure</a> and <a href="../service/סולרי-וגגות/">solar and roofs</a>.</p>
+   <details class="more"><summary>Read more</summary><p>By building type, see our service pages: <a href="../service/בתים-ומגורים/">residential buildings</a>, <a href="../service/מבנים-מסחריים/">commercial buildings</a>, <a href="../service/תעשייה-ותשתיות/">industry and infrastructure</a> and <a href="../service/סולרי-וגגות/">solar and roofs</a>.</p></details>
   </div>
  </div>
 </section>
 <section class="dark pad">
  <div class="wrap">
-  <h2 class="h2">How the work is done with a drone</h2>
+  <div class="media-row"><figure class="media-shot"><img src="../../assets/img/svc-residential.webp" alt="A drone with a hose beside a residential tower" width="1600" height="1200" loading="lazy"></figure><div><h2 class="h2">How the work is done with a drone</h2>
+  </div></div>
   <div class="grid-3">
    <article class="bcard"><div><span class="step-n">01</span><p>Send photos or a video of the facade, including the upper floors, or arrange a site survey. The type of cladding, the level of dirt, the access and the obstacles around the building are checked.</p></div></article>
    <article class="bcard"><div><span class="step-n">02</span><p>A date is arranged with the building committee or the property manager. Residents are asked to close the windows on the side being cleaned, move objects off the sills and not hang laundry outside.</p></div></article>
@@ -170,10 +195,10 @@
    <article class="bcard"><div><span class="step-n">05</span><p>On glass, the final rinse is done with water purified by reverse osmosis, which dries without leaving limescale marks and streaks.</p></div></article>
    <article class="bcard"><div><span class="step-n">06</span><p>At the end of the work, you receive a report with photos.</p></div></article>
   </div>
-  <div class="prose" style="margin-top:22px">
+  <div class="prose bcard" style="margin-top:22px">
    <p>The pressure is matched to the type of cladding. Concrete and plaster are rinsed at medium pressure, aluminium, Alucobond and glass are rinsed gently at low pressure, and on stone the drone does not scrub: it applies a cleaning solution that breaks down dirt, and then rinses. On tile roofs the work is done at low pressure, from the ridge towards the gutter, without anyone going up on the roof.</p>
-   <p>The drone has a 4K camera and AI dirt detection, and the operator sees the work on camera throughout the flight, so areas that need more rinsing can be identified. Depending on site conditions, drone cleaning can save up to 80% of the cleaning time compared with a method based on full scaffolding for the facade.</p>
-   <p>Details by type of cladding are in our guide to <a href="../ניקוי-חזיתות-מבנים-באמצעות-רחפן-המד/">building facade cleaning</a>, and for glass and aluminium facades of office towers, on the page about <a href="../ניקוי-קירות-מסך-באמצעות-רחפן/">curtain wall cleaning</a>.</p>
+   <details class="more"><summary>Read more</summary><p>The drone has a 4K camera and AI dirt detection, and the operator sees the work on camera throughout the flight, so areas that need more rinsing can be identified. Depending on site conditions, drone cleaning can save up to 80% of the cleaning time compared with a method based on full scaffolding for the facade.</p>
+   <p>Details by type of cladding are in our guide to <a href="../ניקוי-חזיתות-מבנים-באמצעות-רחפן-המד/">building facade cleaning</a>, and for glass and aluminium facades of office towers, on the page about <a href="../ניקוי-קירות-מסך-באמצעות-רחפן/">curtain wall cleaning</a>.</p></details>
   </div>
  </div>
 </section>

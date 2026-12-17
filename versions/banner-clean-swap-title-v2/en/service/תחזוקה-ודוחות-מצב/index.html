@@ -58,6 +58,47 @@ html[lang="he"] .maint .plan h3{font-family:TelAviv,Heebo,sans-serif;font-weight
 @media (max-width:700px){
   .maint .pair,.maint .inspect-grid,.maint .show-list{grid-template-columns:1fr}
 }
+
+.maint .hero.hero-compact{height:auto;min-height:560px;max-height:72vh}
+.maint .hero-copy{max-width:min(920px,100%)}
+.maint .hero h1{font-family:TelAviv,Heebo,sans-serif;font-weight:800;font-size:clamp(64px,7vw,104px);line-height:.92;letter-spacing:-.03em}
+.maint .hero h1 .hero-sub{margin-top:10px;font-family:TelAviv,Heebo,sans-serif;font-weight:500;font-size:clamp(18px,1.6vw,26px);letter-spacing:0;line-height:1.25}
+.maint .hero-line{margin:18px 0 0;font-family:TelAviv,Heebo,sans-serif;font-weight:700;font-size:clamp(26px,2.6vw,40px);line-height:1.15;color:#fff;max-width:16em}
+.maint .hero-track{margin:8px 0 0;font-size:clamp(16px,1.3vw,20px);font-weight:400;color:rgba(255,255,255,.88);max-width:28em}
+.maint .hero-intro{margin:16px 0 0;max-width:38em;font-size:17px;line-height:1.65;color:rgba(255,255,255,.82)}
+.maint .h2{font-size:clamp(36px,4vw,56px);margin-bottom:16px}
+.maint .bcard h3{font-size:clamp(20px,1.6vw,26px);line-height:1.25;margin-bottom:8px}
+.maint .bcard p,.maint .lead,.maint .show-list span{font-size:17px;line-height:1.65;max-width:38em}
+.maint .cycle{display:grid;grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr) 56px minmax(0,1fr);gap:0;align-items:start;margin-top:36px}
+.maint .cycle-line{height:1px;background:#9aa3ad;margin-top:132px}
+.maint .cycle-step{text-align:center;padding:0 8px}
+.maint .illust{width:100%;height:auto;display:block;background:#f6f8fa;border-radius:18px}
+.maint .cyc-n{display:block;margin-top:14px;font-size:13px;letter-spacing:.16em;color:#43c3f3;font-weight:600}
+.maint .cycle-step h3{margin:6px 0 0;font-family:TelAviv,Heebo,sans-serif;font-weight:700;font-size:clamp(22px,1.8vw,28px);color:#111}
+.maint .cycle-step .cap{margin:8px auto 0;max-width:22em;color:#3c4652;font-size:15px;line-height:1.5}
+.maint .media-row{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:36px;align-items:center;margin-bottom:8px}
+.maint .media-row.flip .media-shot{order:2}
+.maint .media-shot img{width:100%;height:auto;display:block;border-radius:18px}
+.maint .more{margin-top:10px}
+.maint .more summary{cursor:pointer;color:#43c3f3;font-size:15px;font-weight:600;list-style:none}
+.maint .light .more summary{color:#0c6f93}
+.maint .more summary::-webkit-details-marker{display:none}
+.maint .more p{margin-top:8px}
+.illust .draw{stroke-dasharray:100;stroke-dashoffset:0}
+@media (prefers-reduced-motion:no-preference){
+  .illust .draw{stroke-dashoffset:100;animation:aqdraw 1.5s ease forwards}
+}
+@keyframes aqdraw{to{stroke-dashoffset:0}}
+@media (max-width:820px){
+  .maint .hero.hero-compact{min-height:460px;max-height:none}
+  .maint .hero h1{font-size:52px}
+  .maint .header-cta .btn-primary{display:none}
+  .maint .cycle{grid-template-columns:1fr}
+  .maint .cycle-line{width:1px;height:28px;margin:12px auto 0}
+  .maint .media-row,.maint .media-row.flip{grid-template-columns:1fr}
+  .maint .media-row.flip .media-shot{order:0}
+}
+
 </style>
 </head>
 <body class="maint">
@@ -71,11 +112,11 @@ html[lang="he"] .maint .plan h3{font-family:TelAviv,Heebo,sans-serif;font-weight
 <section class="hero hero-compact">
  <img class="poster" src="../../../assets/img/srcset/drone-2048.webp" srcset="../../../assets/img/srcset/drone-640.webp 640w, ../../../assets/img/srcset/drone-1024.webp 1024w, ../../../assets/img/srcset/drone-1600.webp 1600w, ../../../assets/img/srcset/drone-2048.webp 2048w" sizes="100vw" alt="An Aquadrone drone in front of a glass facade" width="2048" height="1365">
  <div class="wrap">
-  <div class="hero-split">
+  <div class="hero-copy">
    <h1><span>AquaCare</span><span class="hero-sub">Maintenance &amp; Condition Reports</span></h1>
-   <div class="hero-side">
-    <p>Cleaning, photography and mapping, and a condition report. Aquadrone cleans facades and windows by drone, photographs the envelope and builds a model, and prepares a condition report once a year.</p>
-   </div>
+   <p class="hero-line">Your building deserves full care, all in one package</p>
+   <p class="hero-track">Track your building's condition consistently</p>
+   <p class="hero-intro">Cleaning, photography and mapping, and a condition report. Aquadrone cleans facades and windows by drone, photographs the envelope and builds a model, and prepares a condition report once a year.</p>
   </div>
  </div>
 </section>
@@ -83,19 +124,46 @@ html[lang="he"] .maint .plan h3{font-family:TelAviv,Heebo,sans-serif;font-weight
  <div class="wrap">
   <h2 class="h2">Cleaning, mapping and a report <span class="accent">in one service</span></h2>
   <p class="lead" style="margin-top:18px">The condition report is done once a year. Cleaning frequency is agreed with the client.</p>
-  <div class="svc-grid cols-3" style="margin-top:28px">
-   <a class="svc-card" href="#clean">
-    <img src="../../../assets/img/srcset/envelope-1-1600.webp" alt="A drone spraying a brick and stone facade, with a worker in a high-visibility vest beside it" width="1600" height="1200" loading="lazy">
-    <span class="svc-card-cap"><span class="svc-card-name"><span class="n">01</span>Maintenance cleaning</span><span class="svc-card-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
-   </a>
-   <a class="svc-card" href="#inspect">
-    <img src="../../../assets/img/aquacare/aerial-mapping.webp" alt="A nadir aerial photograph of city rooftops" width="1600" height="900" loading="lazy">
-    <span class="svc-card-cap"><span class="svc-card-name"><span class="n">02</span>Photography &amp; mapping</span><span class="svc-card-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
-   </a>
-   <a class="svc-card" href="#report">
-    <img src="../../../assets/img/aquacare/thermal-report.webp" alt="An aerial thermal image of roofs and facades" width="1600" height="900" loading="lazy">
-    <span class="svc-card-cap"><span class="svc-card-name"><span class="n">03</span>Condition report</span><span class="svc-card-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></span>
-   </a>
+  <div class="cycle">
+   <article class="cycle-step"><svg class="illust" viewBox="0 0 480 300" role="img" aria-hidden="true">
+<g fill="none" stroke="#163246" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<path class="draw" pathLength="100" d="M36 248h408"/>
+<path class="draw" pathLength="100" d="M78 248V78h132v170"/>
+<path class="draw" pathLength="100" d="M98 108h28v22H98zm44 0h28v22h-28zm44 0h28v22h-28zM98 150h28v22H98zm44 0h28v22h-28zm44 0h28v22h-28zM98 192h28v22H98zm44 0h28v22h-28z"/>
+<path class="draw" pathLength="100" d="M292 168h46M292 168c-18-8-28-22-24-36"/>
+<path class="draw" pathLength="100" d="M318 132h52v18h-52z"/>
+<path class="draw" pathLength="100" d="M300 128l-16-8M388 128l16-8M300 154l-16 8M388 154l16 8"/>
+<circle class="draw" pathLength="100" cx="284" cy="120" r="10"/><circle class="draw" pathLength="100" cx="404" cy="120" r="10"/>
+<circle class="draw" pathLength="100" cx="284" cy="162" r="10"/><circle class="draw" pathLength="100" cx="404" cy="162" r="10"/>
+<path class="draw" stroke="#43c3f3" pathLength="100" d="M250 150l-28 18M246 162l-22 8M252 140l-18 6"/>
+</g></svg><span class="cyc-n">1</span><h3>Maintenance cleaning</h3><p class="cap">Gentle facade washing from the ground</p></article>
+   <span class="cycle-line" aria-hidden="true"></span>
+   <article class="cycle-step"><svg class="illust" viewBox="0 0 480 300" role="img" aria-hidden="true">
+<g fill="none" stroke="#163246" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<path class="draw" pathLength="100" d="M40 252h200"/>
+<path class="draw" pathLength="100" d="M64 252V64h156v188"/>
+<path class="draw" stroke="#43c3f3" pathLength="100" d="M78 86h128M78 114h128M78 142h128M78 170h128M78 198h128M78 226h128M102 64v188M134 64v188M166 64v188M198 64v188"/>
+<path class="draw" pathLength="100" d="M70 58h18M70 58v18M214 58h-18M214 58v18M70 246h18M70 246v-18M214 246h-18M214 246v-18"/>
+<path class="draw" pathLength="100" d="M300 150h64M300 150c-16-6-26-18-22-32"/>
+<path class="draw" pathLength="100" d="M332 118h58v16h-58z"/>
+<path class="draw" pathLength="100" d="M318 114l-14-7M404 114l14-7M318 148l-14 7M404 148l14 7"/>
+<circle class="draw" pathLength="100" cx="304" cy="107" r="9"/><circle class="draw" pathLength="100" cx="418" cy="107" r="9"/>
+<circle class="draw" pathLength="100" cx="304" cy="155" r="9"/><circle class="draw" pathLength="100" cx="418" cy="155" r="9"/>
+</g></svg><span class="cyc-n">2</span><h3>Photography &amp; Inspection</h3><p class="cap">A scan and photos of the envelope</p></article>
+   <span class="cycle-line" aria-hidden="true"></span>
+   <article class="cycle-step"><svg class="illust" viewBox="0 0 480 300" role="img" aria-hidden="true">
+<g fill="none" stroke="#163246" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<path class="draw" pathLength="100" d="M86 46h250a16 16 0 0 1 16 16v176a16 16 0 0 1-16 16H86a16 16 0 0 1-16-16V62a16 16 0 0 1 16-16z"/>
+<path class="draw" pathLength="100" d="M118 78h150"/>
+<path class="draw" pathLength="100" d="M168 112h70v96h-70z"/>
+<path class="draw" pathLength="100" d="M182 128h16v14h-16zm22 0h16v14h-16zM182 150h16v14h-16zm22 0h16v14h-16z"/>
+<path class="draw" stroke="#43c3f3" pathLength="100" d="M196 168c10-8 22-8 32 0 6 6 8 14 4 22"/>
+<circle class="draw" stroke="#43c3f3" pathLength="100" cx="176" cy="186" r="3.5"/>
+<circle class="draw" stroke="#43c3f3" pathLength="100" cx="214" cy="204" r="3.5"/>
+<circle class="draw" stroke="#43c3f3" pathLength="100" cx="230" cy="176" r="3.5"/>
+<path class="draw" pathLength="100" d="M176 186l-16 10M214 204h18M230 176l14-8"/>
+<path class="draw" pathLength="100" d="M268 128h48M268 148h40M268 168h44M268 188h28"/>
+</g></svg><span class="cyc-n">3</span><h3>Condition &amp; Defects Report</h3><p class="cap">Defects marked in one report</p></article>
   </div>
  </div>
 </section>
@@ -104,9 +172,9 @@ html[lang="he"] .maint .plan h3{font-family:TelAviv,Heebo,sans-serif;font-weight
   <h2 class="h2">Cleaning and inspection in <span class="accent">one maintenance plan</span></h2>
   <p class="lead" style="margin-top:18px">Everything is done by drone, with no scaffolding, no boom lifts and no rope access.</p>
   <div class="benefits trio" style="margin-top:28px">
-   <article class="bcard"><div><span class="plan-kicker">Facade cleaning</span><h3>A clean facade all year</h3><p>The cleaning is gentle. Pressure and the cleaning agent are matched to the cladding, and the work does not stay on a constant high pressure that can damage the facade.</p><p>Dust, soot and salt come off without wearing stone, glass or a coating. Cleaning dates are set with the client.</p></div></article>
-   <article class="bcard"><div><span class="plan-kicker">Window cleaning</span><h3>Glass and frames, without spots</h3><p>The drone washes the outer side of the glass and the frames. Pressure and the cleaning agent are matched to the glass and the frame, not one method for every window.</p><p>The finish is a rinse with reverse-osmosis filtered water, so the glass dries clean without spots. Windows are cleaned to a plan agreed with the client.</p></div></article>
-   <article class="bcard"><div><span class="plan-kicker">Inspection</span><h3>A condition report once a year</h3><p>Once a year the drone photographs the envelope at high resolution, adds thermal imaging and builds a 3D model. Defects are marked on the facade, floor by floor.</p><p>Aquadrone prepares the report. It gathers the photos, the thermal map and the model, and shows what was found and where.</p></div></article>
+   <article class="bcard"><div><span class="plan-kicker">Facade cleaning</span><h3>A clean facade all year</h3><p>The cleaning is gentle. Pressure and the cleaning agent are matched to the cladding, and the work does not stay on a constant high pressure that can damage the facade.</p><details class="more"><summary>Read more</summary><p>Dust, soot and salt come off without wearing stone, glass or a coating. Cleaning dates are set with the client.</p></details></div></article>
+   <article class="bcard"><div><span class="plan-kicker">Window cleaning</span><h3>Glass and frames, without spots</h3><p>The drone washes the outer side of the glass and the frames. Pressure and the cleaning agent are matched to the glass and the frame, not one method for every window.</p><details class="more"><summary>Read more</summary><p>The finish is a rinse with reverse-osmosis filtered water, so the glass dries clean without spots. Windows are cleaned to a plan agreed with the client.</p></details></div></article>
+   <article class="bcard"><div><span class="plan-kicker">Inspection</span><h3>A condition report once a year</h3><p>Once a year the drone photographs the envelope at high resolution, adds thermal imaging and builds a 3D model. Defects are marked on the facade, floor by floor.</p><details class="more"><summary>Read more</summary><p>Aquadrone prepares the report. It gathers the photos, the thermal map and the model, and shows what was found and where.</p></details></div></article>
   </div>
  </div>
 </section>
@@ -115,27 +183,29 @@ html[lang="he"] .maint .plan h3{font-family:TelAviv,Heebo,sans-serif;font-weight
   <h2 class="h2">Why ongoing maintenance <span class="accent">pays off</span></h2>
   <p class="lead" style="margin-top:18px">A facade that is not checked can keep a crack, moisture or loose cladding until the repair is already large. One plan holds the cleaning and the record together.</p>
   <div class="benefits trio" style="margin-top:28px">
-   <article class="bcard"><div><h3>See what changed</h3><p>A repeat flight on the same path compares the envelope with the previous report. A new crack, a moisture stain or a tile that has loosened shows up in the photo, not only from the pavement.</p><p>The photos, the model and the thermal map stay in the report, so the comparison does not depend on memory.</p></div></article>
-   <article class="bcard"><div><h3>A facade that is looked after</h3><p>Cleaning on a plan takes soot and salt off before they sit on the cladding all year. Pressure stays matched to the material, so the wash itself does not wear the surface.</p><p>The windows are washed on that same plan, and the filtered-water finish leaves the glass without spots.</p></div></article>
-   <article class="bcard"><div><h3>A record for management</h3><p>When the people in management change, the report stays. The photos, the thermal image, the model and the defects map sit in one file.</p><p>Aquadrone prepares that report once a year, and building management can see the state of the envelope without collecting separate visits.</p></div></article>
+   <article class="bcard"><div><h3>See what changed</h3><p>A repeat flight on the same path compares the envelope with the previous report. A new crack, a moisture stain or a tile that has loosened shows up in the photo, not only from the pavement.</p><details class="more"><summary>Read more</summary><p>The photos, the model and the thermal map stay in the report, so the comparison does not depend on memory.</p></details></div></article>
+   <article class="bcard"><div><h3>A facade that is looked after</h3><p>Cleaning on a plan takes soot and salt off before they sit on the cladding all year. Pressure stays matched to the material, so the wash itself does not wear the surface.</p><details class="more"><summary>Read more</summary><p>The windows are washed on that same plan, and the filtered-water finish leaves the glass without spots.</p></details></div></article>
+   <article class="bcard"><div><h3>A record for management</h3><p>When the people in management change, the report stays. The photos, the thermal image, the model and the defects map sit in one file.</p><details class="more"><summary>Read more</summary><p>Aquadrone prepares that report once a year, and building management can see the state of the envelope without collecting separate visits.</p></details></div></article>
   </div>
  </div>
 </section>
 <section class="dark pad" id="clean">
  <div class="wrap">
-  <h2 class="h2">Cleaning <span class="accent">by drone</span></h2>
+  <div class="media-row"><figure class="media-shot"><img src="../../../assets/img/srcset/envelope-1-1600.webp" alt="A drone spraying a brick and stone facade, with a worker in a high-visibility vest beside it" width="1600" height="1200" loading="lazy"></figure><div><h2 class="h2">Cleaning <span class="accent">by drone</span></h2>
   <p class="lead" style="margin-top:18px">Cleaning is separate from the condition report. The report is once a year, and cleaning follows the frequency agreed with the client.</p>
+  </div></div>
   <div class="benefits trio" style="margin-top:28px">
-   <article class="bcard"><div><h3>Facades</h3><p>The drone cleans the cladding from the ground, with no scaffold, no boom lift and no rope access. Nobody is on ropes outside the windows, and the crew stays down.</p><p>Pressure and the cleaning agent are chosen for the cladding. Stone, glass and metal are not washed at the same force, because a constant high pressure can damage the facade.</p><p>Dust, soot and salt come off in a wash matched to the surface, not in one method for the whole building.</p></div></article>
-   <article class="bcard"><div><h3>Windows and frames</h3><p>The work includes the outer side of the glass and the frames. Pressure and the cleaning agent are matched to the glass and the frame, as in Aquadrone's window washing.</p><p>The last rinse uses reverse-osmosis filtered water, so the glass dries clean without water marks and without streaks.</p><p>The cleaning date is set with the client, on a work plan, and not on the fixed date of the report.</p></div></article>
-   <article class="bcard"><div><h3>Without closing the building</h3><p>Work is from the ground, facade by facade, and the crew says in advance which side is being worked that day. The entrance stays open.</p><p>There is no scaffold on the pavement and no lift closing off a facade. The drone reaches floors that are hard to clean from inside.</p><p>Cleaning can go on while the building is in use, on the days and hours agreed with management.</p></div></article>
+   <article class="bcard"><div><h3>Facades</h3><p>The drone cleans the cladding from the ground, with no scaffold, no boom lift and no rope access. Nobody is on ropes outside the windows, and the crew stays down.</p><details class="more"><summary>Read more</summary><p>Pressure and the cleaning agent are chosen for the cladding. Stone, glass and metal are not washed at the same force, because a constant high pressure can damage the facade.</p><p>Dust, soot and salt come off in a wash matched to the surface, not in one method for the whole building.</p></details></div></article>
+   <article class="bcard"><div><h3>Windows and frames</h3><p>The work includes the outer side of the glass and the frames. Pressure and the cleaning agent are matched to the glass and the frame, as in Aquadrone's window washing.</p><details class="more"><summary>Read more</summary><p>The last rinse uses reverse-osmosis filtered water, so the glass dries clean without water marks and without streaks.</p><p>The cleaning date is set with the client, on a work plan, and not on the fixed date of the report.</p></details></div></article>
+   <article class="bcard"><div><h3>Without closing the building</h3><p>Work is from the ground, facade by facade, and the crew says in advance which side is being worked that day. The entrance stays open.</p><details class="more"><summary>Read more</summary><p>There is no scaffold on the pavement and no lift closing off a facade. The drone reaches floors that are hard to clean from inside.</p><p>Cleaning can go on while the building is in use, on the days and hours agreed with management.</p></details></div></article>
   </div>
  </div>
 </section>
 <section class="light pad" id="inspect">
  <div class="wrap">
-  <div class="center"><h2 class="h2">What the <span class="accent">inspection includes</span></h2></div>
+  <div class="media-row flip"><figure class="media-shot"><img src="../../../assets/img/aquacare/aerial-mapping.webp" alt="A nadir aerial photograph of city rooftops" width="1600" height="900" loading="lazy"></figure><div class="center" style="text-align:start"><h2 class="h2">What the <span class="accent">inspection includes</span></h2>
   <p class="lead" style="margin-top:18px">Photography, mapping and a look at the envelope. The drone covers the facade and the roof, and the findings go into the report Aquadrone prepares.</p>
+  </div></div>
   <div class="inspect-grid">
    <article class="bcard"><div><h3>High-resolution photos</h3><p>The drone flies close to the facade, floor by floor, and photographs with a high overlap. The photos are built into one continuous image of the whole facade, including detail that is hard to see from the ground.</p></div></article>
    <article class="bcard"><div><h3>Thermal imaging</h3><p>A thermal camera reads heat, not light, and marks where a wall, roof or window is warmer or colder than it should be. That shows heat escaping, thermal bridges, and moisture or water getting in that is not always visible to the eye.</p></div></article>
@@ -150,8 +220,9 @@ html[lang="he"] .maint .plan h3{font-family:TelAviv,Heebo,sans-serif;font-weight
 </section>
 <section class="dark pad" id="shows">
  <div class="wrap">
-  <h2 class="h2">What the yearly condition <span class="accent">report shows</span></h2>
+  <div class="media-row"><figure class="media-shot"><img src="../../../assets/img/aquacare/thermal-report.webp" alt="An aerial thermal image of roofs and facades" width="1600" height="900" loading="lazy"></figure><div><h2 class="h2">What the yearly condition <span class="accent">report shows</span></h2>
   <p class="lead" style="margin-top:18px">The report is done once a year, and Aquadrone prepares it. It shows what was found and where. It is not a repair specification.</p>
+  </div></div>
   <ul class="show-list">
    <li><strong>Facade image</strong><span>An aligned photo of each facade, floor by floor, as the base for the report and the defects map.</span></li>
    <li><strong>Defects map</strong><span>Cracks, loose cladding, moisture, stains and sealing problems, each one marked in its place.</span></li>
@@ -168,8 +239,8 @@ html[lang="he"] .maint .plan h3{font-family:TelAviv,Heebo,sans-serif;font-weight
  <div class="wrap">
   <h2 class="h2">Documentation in a <span class="accent">condition report</span></h2>
   <div class="pair">
-   <article class="bcard"><div><h3>Everything in one place</h3><p>Findings, photos, the thermal image, the model and the defects map are gathered into one report. Building management does not have to collect files from several visits.</p><p>When committee members or the management company change, the report remains the record of the envelope.</p></div></article>
-   <article class="bcard"><div><h3>Prepared by Aquadrone</h3><p>Aquadrone prepares the condition report, once a year. It shows what was found and where: cracks, cladding, moisture and escaping heat.</p><p>Cleaning frequency stays according to the client's request. The report does not set how often the building is washed.</p></div></article>
+   <article class="bcard"><div><h3>Everything in one place</h3><p>Findings, photos, the thermal image, the model and the defects map are gathered into one report. Building management does not have to collect files from several visits.</p><details class="more"><summary>Read more</summary><p>When committee members or the management company change, the report remains the record of the envelope.</p></details></div></article>
+   <article class="bcard"><div><h3>Prepared by Aquadrone</h3><p>Aquadrone prepares the condition report, once a year. It shows what was found and where: cracks, cladding, moisture and escaping heat.</p><details class="more"><summary>Read more</summary><p>Cleaning frequency stays according to the client's request. The report does not set how often the building is washed.</p></details></div></article>
   </div>
  </div>
 </section>
@@ -177,8 +248,8 @@ html[lang="he"] .maint .plan h3{font-family:TelAviv,Heebo,sans-serif;font-weight
  <div class="wrap">
   <h2 class="h2">Who the <span class="accent">report is for</span></h2>
   <div class="pair">
-   <article class="bcard"><div><h3>Building management and owners</h3><p>A management company, a house committee or an owner gets a picture of the envelope, floor by floor, without putting up a scaffold. The report is for the yearly follow-up and for planning the cleaning.</p><p>Cracks, loose cladding, moisture and escaping heat sit in one place, and can be compared with the previous year's report.</p></div></article>
-   <article class="bcard"><div><h3>Facade contractors, before handover</h3><p>Aquadrone also prepares an inspection report for a facade contractor. The contractor can pass the report to their customer before handover of the building.</p><p>The report records the cladding, the cracks and the joints at the time of handover. It does not name customers.</p></div></article>
+   <article class="bcard"><div><h3>Building management and owners</h3><p>A management company, a house committee or an owner gets a picture of the envelope, floor by floor, without putting up a scaffold. The report is for the yearly follow-up and for planning the cleaning.</p><details class="more"><summary>Read more</summary><p>Cracks, loose cladding, moisture and escaping heat sit in one place, and can be compared with the previous year's report.</p></details></div></article>
+   <article class="bcard"><div><h3>Facade contractors, before handover</h3><p>Aquadrone also prepares an inspection report for a facade contractor. The contractor can pass the report to their customer before handover of the building.</p><details class="more"><summary>Read more</summary><p>The report records the cladding, the cracks and the joints at the time of handover. It does not name customers.</p></details></div></article>
   </div>
  </div>
 </section>
@@ -186,9 +257,9 @@ html[lang="he"] .maint .plan h3{font-family:TelAviv,Heebo,sans-serif;font-weight
  <div class="wrap">
   <h2 class="h2">Protect, save, <span class="accent">stay in control</span></h2>
   <div class="benefits trio" style="margin-top:28px">
-   <article class="bcard"><div><h3>Protect</h3><p>Gentle cleaning, with pressure and a cleaning agent matched to the cladding, looks after the stone, the glass and the frames through the year.</p><p>The yearly inspection catches a crack, a loose tile or moisture while they are marked on the facade, before they sit there with no record.</p></div></article>
-   <article class="bcard"><div><h3>Save</h3><p>Cleaning, photography and mapping are done by drone, without putting up scaffolding, a boom lift or rope access for each task on its own.</p><p>One report a year gathers the findings, so management does not book a separate visit only to know the state of the facade.</p></div></article>
-   <article class="bcard"><div><h3>Control</h3><p>Once a year there is a report with photos, a thermal map, a 3D model and a defects map. All of it is in a file Aquadrone prepares.</p><p>Cleaning continues on the plan agreed with the client, and the report shows what changed on the envelope since last time.</p></div></article>
+   <article class="bcard"><div><h3>Protect</h3><p>Gentle cleaning, with pressure and a cleaning agent matched to the cladding, looks after the stone, the glass and the frames through the year.</p><details class="more"><summary>Read more</summary><p>The yearly inspection catches a crack, a loose tile or moisture while they are marked on the facade, before they sit there with no record.</p></details></div></article>
+   <article class="bcard"><div><h3>Save</h3><p>Cleaning, photography and mapping are done by drone, without putting up scaffolding, a boom lift or rope access for each task on its own.</p><details class="more"><summary>Read more</summary><p>One report a year gathers the findings, so management does not book a separate visit only to know the state of the facade.</p></details></div></article>
+   <article class="bcard"><div><h3>Control</h3><p>Once a year there is a report with photos, a thermal map, a 3D model and a defects map. All of it is in a file Aquadrone prepares.</p><details class="more"><summary>Read more</summary><p>Cleaning continues on the plan agreed with the client, and the report shows what changed on the envelope since last time.</p></details></div></article>
   </div>
  </div>
 </section>
