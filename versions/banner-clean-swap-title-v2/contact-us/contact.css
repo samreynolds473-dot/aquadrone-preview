@@ -15,7 +15,7 @@
 .page-hero.page-hero-compact::after{
   background:
     linear-gradient(180deg,rgba(10,11,13,.5) 0%,rgba(10,11,13,.12) 28%,rgba(10,11,13,0) 50%,rgba(10,11,13,.55) 78%,#0a0b0d 100%),
-    linear-gradient(270deg,rgba(10,11,13,.42),transparent 58%);
+    linear-gradient(to inline-end,rgba(10,11,13,.78) 0%,rgba(10,11,13,.5) 36%,transparent 68%);
 }
 .page-hero.page-hero-compact .eyebrow{color:var(--aqua)}
 .page-hero.page-hero-compact h1 .accent{color:var(--aqua)}
