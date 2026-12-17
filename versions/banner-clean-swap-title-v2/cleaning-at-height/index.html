@@ -47,9 +47,8 @@
 .cah .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .cah .grid-2 .span-row{grid-column:1 / -1}
 .cah .step-n{display:block;margin-bottom:8px;font-size:13px;font-weight:500;letter-spacing:.14em;color:#68C1EE}
-.cah .fit-list{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cah .fit-list{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
 .cah .fit-list li{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;color:#c5cdd6;line-height:1.6}
-.cah .fit-list li:last-child{grid-column:1 / -1}
 .cah .h2{margin-bottom:18px}
 @media (max-width:1300px){
   .cah .hero picture img.poster{object-position:center center}
@@ -62,6 +61,7 @@
   .cah .hero.hero-compact .wrap{padding-top:96px;padding-bottom:24px}
   .cah .hero h1{font-size:30px}
   .cah .header-cta .btn-primary{display:none}
+  .cah .fit-list{grid-template-columns:1fr}
 }
 @media (max-width:700px){
   .cah .grid-2,.cah .grid-3,.cah .fit-list{grid-template-columns:1fr}
