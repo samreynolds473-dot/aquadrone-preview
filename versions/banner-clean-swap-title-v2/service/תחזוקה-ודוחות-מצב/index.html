@@ -60,7 +60,7 @@ html[lang="he"] .maint .plan h3{font-family:TelAviv,Heebo,sans-serif;font-weight
 }
 
 .maint .hero.hero-compact{height:auto;min-height:560px;max-height:72vh}
-.maint .hero-copy{max-width:min(920px,100%)}
+.maint .hero-copy{max-width:min(560px,100%)}
 .maint .hero h1{font-family:TelAviv,Heebo,sans-serif;font-weight:800;font-size:clamp(64px,7vw,104px);line-height:.92;letter-spacing:-.03em}
 .maint .hero h1 .hero-sub{margin-top:10px;font-family:TelAviv,Heebo,sans-serif;font-weight:500;font-size:clamp(18px,1.6vw,26px);letter-spacing:0;line-height:1.25}
 .maint .hero-line{margin:18px 0 0;font-family:TelAviv,Heebo,sans-serif;font-weight:700;font-size:clamp(26px,2.6vw,40px);line-height:1.15;color:#fff;max-width:16em}
@@ -84,11 +84,12 @@ html[lang="he"] .maint .plan h3{font-family:TelAviv,Heebo,sans-serif;font-weight
 .maint .light .more summary{color:#0c6f93}
 .maint .more summary::-webkit-details-marker{display:none}
 .maint .more p{margin-top:8px}
-.illust .draw{stroke-dasharray:100;stroke-dashoffset:0}
-@media (prefers-reduced-motion:no-preference){
-  .illust .draw{stroke-dashoffset:100;animation:aqdraw 1.5s ease forwards}
-}
-@keyframes aqdraw{to{stroke-dashoffset:0}}
+.maint .hero .wrap{align-items:flex-start}
+.maint .hero-copy{width:min(560px,100%);margin-inline-start:0;margin-inline-end:auto;text-align:start}
+.maint .hero h1,.maint .hero-line,.maint .hero-track,.maint .hero-intro{text-align:start}
+.maint .hero::after{background:linear-gradient(180deg,rgba(5,6,8,.42) 0%,rgba(5,6,8,.28) 36%,rgba(5,6,8,.62) 68%,rgba(5,6,8,.84) 100%),linear-gradient(to left,rgba(5,6,8,.7) 0%,rgba(5,6,8,.28) 46%,rgba(5,6,8,0) 78%)}
+html[dir="ltr"] .maint .hero::after{background:linear-gradient(180deg,rgba(5,6,8,.42) 0%,rgba(5,6,8,.28) 36%,rgba(5,6,8,.62) 68%,rgba(5,6,8,.84) 100%),linear-gradient(to right,rgba(5,6,8,.7) 0%,rgba(5,6,8,.28) 46%,rgba(5,6,8,0) 78%)}
+.maint .illust .draw{stroke-dasharray:none;stroke-dashoffset:0;animation:none}
 @media (max-width:820px){
   .maint .hero.hero-compact{min-height:460px;max-height:none}
   .maint .hero h1{font-size:52px}
@@ -125,45 +126,109 @@ html[lang="he"] .maint .plan h3{font-family:TelAviv,Heebo,sans-serif;font-weight
   <h2 class="h2">ניקוי, מיפוי ודוח <span class="accent">בשירות אחד</span></h2>
   <p class="lead" style="margin-top:18px">דוח המצב נעשה פעם בשנה. את תדירות הניקוי קובעים עם הלקוח.</p>
   <div class="cycle">
-   <article class="cycle-step"><svg class="illust" viewBox="0 0 480 300" role="img" aria-hidden="true">
-<g fill="none" stroke="#163246" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-<path class="draw" pathLength="100" d="M36 248h408"/>
-<path class="draw" pathLength="100" d="M78 248V78h132v170"/>
-<path class="draw" pathLength="100" d="M98 108h28v22H98zm44 0h28v22h-28zm44 0h28v22h-28zM98 150h28v22H98zm44 0h28v22h-28zm44 0h28v22h-28zM98 192h28v22H98zm44 0h28v22h-28z"/>
-<path class="draw" pathLength="100" d="M292 168h46M292 168c-18-8-28-22-24-36"/>
-<path class="draw" pathLength="100" d="M318 132h52v18h-52z"/>
-<path class="draw" pathLength="100" d="M300 128l-16-8M388 128l16-8M300 154l-16 8M388 154l16 8"/>
-<circle class="draw" pathLength="100" cx="284" cy="120" r="10"/><circle class="draw" pathLength="100" cx="404" cy="120" r="10"/>
-<circle class="draw" pathLength="100" cx="284" cy="162" r="10"/><circle class="draw" pathLength="100" cx="404" cy="162" r="10"/>
-<path class="draw" stroke="#43c3f3" pathLength="100" d="M250 150l-28 18M246 162l-22 8M252 140l-18 6"/>
-</g></svg><span class="cyc-n">1</span><h3>ניקיון תחזוקתי</h3><p class="cap">שטיפה עדינה של החזית, מהקרקע</p></article>
+   <article class="cycle-step"><svg class="illust" viewBox="0 0 560 340" role="img" aria-hidden="true">
+<rect x="36" y="48" width="188" height="236" fill="#e6eef3" stroke="#1b3142" stroke-width="1.6"/>
+<rect x="36" y="228" width="188" height="56" fill="#d3dbe2" stroke="#1b3142" stroke-width="1.2"/>
+<g fill="#dff4fa" stroke="#1b3142" stroke-width="1.1">
+<rect x="52" y="68" width="28" height="22"/><rect x="90" y="68" width="28" height="22"/><rect x="128" y="68" width="28" height="22"/><rect x="166" y="68" width="28" height="22"/>
+<rect x="52" y="102" width="28" height="22"/><rect x="90" y="102" width="28" height="22"/><rect x="128" y="102" width="28" height="22"/><rect x="166" y="102" width="28" height="22"/>
+<rect x="52" y="136" width="28" height="22"/><rect x="90" y="136" width="28" height="22"/><rect x="128" y="136" width="28" height="22"/><rect x="166" y="136" width="28" height="22"/>
+<rect x="52" y="170" width="28" height="22"/><rect x="90" y="170" width="28" height="22"/><rect x="128" y="170" width="28" height="22"/><rect x="166" y="170" width="28" height="22"/>
+</g>
+<rect x="108" y="214" width="44" height="36" fill="#c5d0d8" stroke="#1b3142" stroke-width="1.1"/>
+<path d="M28 284h504" fill="none" stroke="#1b3142" stroke-width="1.5"/>
+<g stroke="#1b3142" stroke-width="2.2" stroke-linecap="round">
+<line x1="430" y1="132" x2="372" y2="96"/>
+<line x1="430" y1="132" x2="488" y2="96"/>
+<line x1="430" y1="150" x2="372" y2="186"/>
+<line x1="430" y1="150" x2="488" y2="186"/>
+</g>
+<rect x="408" y="122" width="44" height="28" rx="6" fill="#1b3142"/>
+<rect x="422" y="150" width="16" height="10" rx="2" fill="#43c3f3"/>
+<g fill="#f7fafc" stroke="#1b3142" stroke-width="1.4">
+<circle cx="372" cy="96" r="16"/><circle cx="488" cy="96" r="16"/>
+<circle cx="372" cy="186" r="16"/><circle cx="488" cy="186" r="16"/>
+</g>
+<g stroke="#1b3142" stroke-width="1.2">
+<line x1="360" y1="96" x2="384" y2="96"/><line x1="372" y1="84" x2="372" y2="108"/>
+<line x1="476" y1="96" x2="500" y2="96"/><line x1="488" y1="84" x2="488" y2="108"/>
+<line x1="360" y1="186" x2="384" y2="186"/><line x1="372" y1="174" x2="372" y2="198"/>
+<line x1="476" y1="186" x2="500" y2="186"/><line x1="488" y1="174" x2="488" y2="198"/>
+</g>
+<path d="M408 146 C360 160 300 150 250 128" fill="none" stroke="#1b3142" stroke-width="1.4"/>
+<g fill="none" stroke="#43c3f3" stroke-width="1.5" stroke-linecap="round">
+<path d="M300 150 C250 132 220 110 196 92"/>
+<path d="M304 160 C248 150 214 138 188 124"/>
+<path d="M306 170 C246 168 210 162 184 154"/>
+<path d="M302 142 C252 118 222 96 198 74"/>
+</g>
+</svg><span class="cyc-n">1</span><h3>ניקיון תחזוקתי</h3><p class="cap">שטיפה עדינה של החזית, מהקרקע</p></article>
    <span class="cycle-line" aria-hidden="true"></span>
-   <article class="cycle-step"><svg class="illust" viewBox="0 0 480 300" role="img" aria-hidden="true">
-<g fill="none" stroke="#163246" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-<path class="draw" pathLength="100" d="M40 252h200"/>
-<path class="draw" pathLength="100" d="M64 252V64h156v188"/>
-<path class="draw" stroke="#43c3f3" pathLength="100" d="M78 86h128M78 114h128M78 142h128M78 170h128M78 198h128M78 226h128M102 64v188M134 64v188M166 64v188M198 64v188"/>
-<path class="draw" pathLength="100" d="M70 58h18M70 58v18M214 58h-18M214 58v18M70 246h18M70 246v-18M214 246h-18M214 246v-18"/>
-<path class="draw" pathLength="100" d="M300 150h64M300 150c-16-6-26-18-22-32"/>
-<path class="draw" pathLength="100" d="M332 118h58v16h-58z"/>
-<path class="draw" pathLength="100" d="M318 114l-14-7M404 114l14-7M318 148l-14 7M404 148l14 7"/>
-<circle class="draw" pathLength="100" cx="304" cy="107" r="9"/><circle class="draw" pathLength="100" cx="418" cy="107" r="9"/>
-<circle class="draw" pathLength="100" cx="304" cy="155" r="9"/><circle class="draw" pathLength="100" cx="418" cy="155" r="9"/>
-</g></svg><span class="cyc-n">2</span><h3>צילום ובדיקה</h3><p class="cap">סריקה וצילום של המעטפת</p></article>
+   <article class="cycle-step"><svg class="illust" viewBox="0 0 560 340" role="img" aria-hidden="true">
+<rect x="40" y="44" width="196" height="240" fill="#e6eef3" stroke="#1b3142" stroke-width="1.6"/>
+<g stroke="#43c3f3" stroke-width="1" opacity=".9">
+<line x1="40" y1="84" x2="236" y2="84"/><line x1="40" y1="124" x2="236" y2="124"/>
+<line x1="40" y1="164" x2="236" y2="164"/><line x1="40" y1="204" x2="236" y2="204"/><line x1="40" y1="244" x2="236" y2="244"/>
+<line x1="80" y1="44" x2="80" y2="284"/><line x1="120" y1="44" x2="120" y2="284"/>
+<line x1="160" y1="44" x2="160" y2="284"/><line x1="200" y1="44" x2="200" y2="284"/>
+</g>
+<g fill="none" stroke="#1b3142" stroke-width="1.6">
+<path d="M28 36h22M28 36v22"/><path d="M248 36h-22M248 36v22"/>
+<path d="M28 292h22M28 292v-22"/><path d="M248 292h-22M248 292v-22"/>
+</g>
+<polygon points="250,150 430,118 430,176" fill="#43c3f3" fill-opacity=".18" stroke="#43c3f3" stroke-width="1.2"/>
+<path d="M36 284h488" fill="none" stroke="#1b3142" stroke-width="1.5"/>
+<g stroke="#1b3142" stroke-width="2.2" stroke-linecap="round">
+<line x1="456" y1="128" x2="404" y2="96"/>
+<line x1="456" y1="128" x2="508" y2="96"/>
+<line x1="456" y1="146" x2="404" y2="178"/>
+<line x1="456" y1="146" x2="508" y2="178"/>
+</g>
+<rect x="436" y="118" width="40" height="26" rx="6" fill="#1b3142"/>
+<rect x="448" y="144" width="16" height="12" rx="2" fill="#43c3f3"/>
+<circle cx="456" cy="168" r="5" fill="#f7fafc" stroke="#1b3142" stroke-width="1.3"/>
+<g fill="#f7fafc" stroke="#1b3142" stroke-width="1.4">
+<circle cx="404" cy="96" r="15"/><circle cx="508" cy="96" r="15"/>
+<circle cx="404" cy="178" r="15"/><circle cx="508" cy="178" r="15"/>
+</g>
+<g stroke="#1b3142" stroke-width="1.2">
+<line x1="392" y1="96" x2="416" y2="96"/><line x1="404" y1="84" x2="404" y2="108"/>
+<line x1="496" y1="96" x2="520" y2="96"/><line x1="508" y1="84" x2="508" y2="108"/>
+<line x1="392" y1="178" x2="416" y2="178"/><line x1="404" y1="166" x2="404" y2="190"/>
+<line x1="496" y1="178" x2="520" y2="178"/><line x1="508" y1="166" x2="508" y2="190"/>
+</g>
+</svg><span class="cyc-n">2</span><h3>צילום ובדיקה</h3><p class="cap">סריקה וצילום של המעטפת</p></article>
    <span class="cycle-line" aria-hidden="true"></span>
-   <article class="cycle-step"><svg class="illust" viewBox="0 0 480 300" role="img" aria-hidden="true">
-<g fill="none" stroke="#163246" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-<path class="draw" pathLength="100" d="M86 46h250a16 16 0 0 1 16 16v176a16 16 0 0 1-16 16H86a16 16 0 0 1-16-16V62a16 16 0 0 1 16-16z"/>
-<path class="draw" pathLength="100" d="M118 78h150"/>
-<path class="draw" pathLength="100" d="M168 112h70v96h-70z"/>
-<path class="draw" pathLength="100" d="M182 128h16v14h-16zm22 0h16v14h-16zM182 150h16v14h-16zm22 0h16v14h-16z"/>
-<path class="draw" stroke="#43c3f3" pathLength="100" d="M196 168c10-8 22-8 32 0 6 6 8 14 4 22"/>
-<circle class="draw" stroke="#43c3f3" pathLength="100" cx="176" cy="186" r="3.5"/>
-<circle class="draw" stroke="#43c3f3" pathLength="100" cx="214" cy="204" r="3.5"/>
-<circle class="draw" stroke="#43c3f3" pathLength="100" cx="230" cy="176" r="3.5"/>
-<path class="draw" pathLength="100" d="M176 186l-16 10M214 204h18M230 176l14-8"/>
-<path class="draw" pathLength="100" d="M268 128h48M268 148h40M268 168h44M268 188h28"/>
-</g></svg><span class="cyc-n">3</span><h3>דוח מצב וליקויים</h3><p class="cap">ליקויים מסומנים בדוח אחד</p></article>
+   <article class="cycle-step"><svg class="illust" viewBox="0 0 560 340" role="img" aria-hidden="true">
+<rect x="78" y="28" width="404" height="284" rx="22" fill="#f4f7f9" stroke="#1b3142" stroke-width="1.8"/>
+<rect x="96" y="48" width="368" height="228" rx="10" fill="#ffffff" stroke="#1b3142" stroke-width="1.3"/>
+<rect x="96" y="48" width="368" height="32" rx="10" fill="#e6eef3"/>
+<rect x="96" y="68" width="368" height="12" fill="#e6eef3"/>
+<circle cx="118" cy="64" r="4" fill="#43c3f3"/>
+<rect x="136" y="58" width="86" height="8" rx="2" fill="#1b3142" opacity=".35"/>
+<rect x="118" y="100" width="128" height="150" fill="#e6eef3" stroke="#1b3142" stroke-width="1.4"/>
+<g fill="#dff4fa" stroke="#1b3142" stroke-width="1">
+<rect x="130" y="112" width="22" height="16"/><rect x="160" y="112" width="22" height="16"/><rect x="190" y="112" width="22" height="16"/>
+<rect x="130" y="138" width="22" height="16"/><rect x="160" y="138" width="22" height="16"/><rect x="190" y="138" width="22" height="16"/>
+<rect x="130" y="164" width="22" height="16"/><rect x="160" y="164" width="22" height="16"/><rect x="190" y="164" width="22" height="16"/>
+</g>
+<rect x="160" y="164" width="40" height="28" fill="#f3d3b4"/>
+<rect x="170" y="172" width="18" height="14" fill="#7ec8e3"/>
+<g fill="none" stroke="#1b3142" stroke-width="1.2">
+<circle cx="148" cy="146" r="4" fill="#43c3f3" stroke="#1b3142"/>
+<circle cx="186" cy="176" r="4" fill="#43c3f3" stroke="#1b3142"/>
+<circle cx="214" cy="128" r="4" fill="#43c3f3" stroke="#1b3142"/>
+<path d="M152 146h28"/><path d="M190 176h26"/><path d="M214 124v-16"/>
+</g>
+<g stroke="#1b3142" stroke-width="1.3" opacity=".45">
+<line x1="280" y1="112" x2="430" y2="112"/>
+<line x1="280" y1="136" x2="410" y2="136"/>
+<line x1="280" y1="160" x2="424" y2="160"/>
+<line x1="280" y1="184" x2="392" y2="184"/>
+<line x1="280" y1="208" x2="418" y2="208"/>
+<line x1="280" y1="232" x2="360" y2="232"/>
+</g>
+</svg><span class="cyc-n">3</span><h3>דוח מצב וליקויים</h3><p class="cap">ליקויים מסומנים בדוח אחד</p></article>
   </div>
  </div>
 </section>
