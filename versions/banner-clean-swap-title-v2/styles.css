@@ -352,7 +352,8 @@ html[lang="he"] .home-benefits .bcard h3{font-family:TelAviv,Heebo,sans-serif;fo
 /* contact */
 .contact{position:relative;overflow:hidden;background:#101318}
 .contact video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 42%;opacity:1}
-.contact::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(to inline-end,rgba(0,0,0,.88) 0%,rgba(0,0,0,.74) 30%,rgba(0,0,0,.36) 52%,rgba(0,0,0,.1) 74%),linear-gradient(180deg,var(--bg) 0%,transparent 20%,transparent 80%,var(--bg) 100%)}
+.contact::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(to left,rgba(0,0,0,.88) 0%,rgba(0,0,0,.74) 30%,rgba(0,0,0,.36) 52%,rgba(0,0,0,.1) 74%),linear-gradient(180deg,var(--bg) 0%,transparent 20%,transparent 80%,var(--bg) 100%)}
+html[dir="ltr"] .contact::before{background:linear-gradient(to right,rgba(0,0,0,.88) 0%,rgba(0,0,0,.74) 30%,rgba(0,0,0,.36) 52%,rgba(0,0,0,.1) 74%),linear-gradient(180deg,var(--bg) 0%,transparent 20%,transparent 80%,var(--bg) 100%)}
 .contact .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
 .contact h2,.contact .slogan{font-size:clamp(40px,5vw,72px);font-weight:600;line-height:1.02;letter-spacing:-.02em}
 .contact .lead{margin:24px 0 34px;color:rgba(255,255,255,.75)}
