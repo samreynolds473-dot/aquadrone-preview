@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#0a0b0d">
 <link rel="icon" href="../assets/logos/favicon.png">
 <link rel="preload" as="image" href="../assets/img/srcset/envelope-1-1600.webp" imagesrcset="../assets/img/srcset/envelope-1-640.webp 640w, ../assets/img/srcset/envelope-1-1024.webp 1024w, ../assets/img/srcset/envelope-1-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
-<link rel="stylesheet" href="about.css?v=12">
+<link rel="stylesheet" href="about.css?v=14">
 <link rel="stylesheet" href="../styles.css?v=63">
 <link rel="stylesheet" href="../seo-layout.css?v=4">
 <!-- seo-parity -->
@@ -89,12 +89,18 @@
  </div>
 </section>
 
-<section class="light pad" id="about-tech">
+<section class="dark pad" id="about-work">
  <div class="wrap">
-  <p class="eyebrow">הטכנולוגיה</p>
-  <h2 class="h2" style="margin-top:14px">בקרת טיסה, מים וסבון לפי המשטח</h2>
-  <p class="about-lead">מערכת שמחברת רחפן, סינון מים וסבון שמותאם ללכלוך. הלחץ והחומר נבחרים אחרי סקר של המבנה.</p>
-  <figure class="aq-illus">
+  <p class="eyebrow">How it works</p>
+  <h2 class="h2" style="margin-top:14px">איך אנחנו עובדים</h2>
+  <p class="about-lead">מסקר של המבנה ועד שטיפה אחרונה במים מסוננים.</p>
+  <div class="about-steps work-steps">
+   <article><span class="n">01</span><h3>סקר אתר</h3><p>בוחנים את המבנה, סוגי המשטחים ורמת הלכלוך, ומתאימים את שיטת הניקוי.</p></article>
+   <article><span class="n">02</span><h3>תכנון ותיאום מועד</h3><p>מתכננים את העבודה וקובעים מועד שנוח לכם, עם הפרעה מינימלית לשגרת הבניין.</p></article>
+   <article><span class="n">03</span><h3>התזה</h3><p>הרחפן מתיז סבון אקולוגי ומתכלה בלחץ שמותאם לאזור.</p></article>
+   <article><span class="n">04</span><h3>שטיפה סופית</h3><p>שטיפה במים באוסמוזה הפוכה, לגימור נקי בלי כתמי מים.</p></article>
+  </div>
+ <figure class="aq-illus">
    <svg viewBox="0 0 960 420" role="img" aria-label="A tethered drone soaping a facade, then rinsing it clean">
  <defs>
   <linearGradient id="gDirty" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a6258"/><stop offset="1" stop-color="#3a3834"/></linearGradient>
@@ -107,20 +113,30 @@
  <rect width="960" height="420" fill="#0b0b0d"/>
  <path d="M0 372 h960" stroke="rgba(255,255,255,.18)"/>
  <path d="M0 388 h960" stroke="rgba(255,255,255,.08)"/>
- <g fill="none" stroke="#fff" stroke-width="1.3">
-  <rect x="28" y="312" width="118" height="58" rx="3" stroke="#43c3f3"/>
-  <rect x="40" y="292" width="28" height="24" rx="2"/>
-  <rect x="74" y="286" width="28" height="30" rx="2"/>
-  <circle cx="52" cy="372" r="8"/><circle cx="108" cy="372" r="8"/>
-  <path d="M46 312 v-16 h22" stroke="#43c3f3"/>
- </g>
+ <g class="aq-rig" fill="none" stroke-width="1.3">
+  <rect x="16" y="336" width="200" height="36" rx="3" fill="#141a20" stroke="#43c3f3"/>
+  <circle cx="46" cy="372" r="9" fill="#0b0b0d" stroke="#d5e7f2"/>
+  <circle cx="176" cy="372" r="9" fill="#0b0b0d" stroke="#d5e7f2"/>
+  <path d="M36 336 v-6 h52 v6" stroke="#43c3f3"/>
+  <rect x="30" y="264" width="14" height="72" rx="7" fill="#102028" stroke="#7fd6f7"/>
+  <rect x="50" y="264" width="14" height="72" rx="7" fill="#102028" stroke="#7fd6f7"/>
+  <rect x="70" y="264" width="14" height="72" rx="7" fill="#102028" stroke="#7fd6f7"/>
+  <rect x="98" y="300" width="36" height="36" rx="3" fill="#f7fbff" stroke="#d5e0ea"/>
+  <text class="aq-tank" x="116" y="322" text-anchor="middle" fill="#1a2430">סבון</text>
+  <rect x="140" y="292" width="38" height="44" rx="3" fill="#143044" stroke="#43c3f3"/>
+  <text class="aq-tank" x="159" y="318" text-anchor="middle" fill="#d7f3ff">מים</text>
+  <rect x="184" y="314" width="24" height="22" rx="2" fill="#1c242e" stroke="#fff"/>
+  <circle cx="196" cy="325" r="5" stroke="#43c3f3"/>
+  <path d="M208 330 h10" stroke="#43c3f3" stroke-width="2.2"/>
+</g>
  <path d="M300 48 L268 28 H860 L892 48 Z" fill="#243140" stroke="rgba(255,255,255,.7)" stroke-width="1.3"/>
  <path d="M268 28 L268 352 L300 372 L300 48 Z" fill="url(#gSide)" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
  <path d="M286 70 v250 M286 120 h-14 M286 190 h-14 M286 260 h-14" stroke="rgba(255,255,255,.28)" fill="none"/>
  <rect x="300" y="48" width="592" height="324" fill="url(#gFace)" stroke="rgba(255,255,255,.8)" stroke-width="1.4"/>
  <path d="M300 112 h592 M300 176 h592 M300 240 h592 M300 304 h592" stroke="rgba(255,255,255,.16)"/>
  <g class="aq-wins"><g class="c1"><g><rect x="348" y="62" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="351" y="65" width="106" height="44"/><path class="streak" d="M362 70 l8 36 M394 68 l-6 38 M426 72 l10 32"/><rect class="foam" x="351" y="65" width="106" height="44"/><path class="drip" d="M372 109 v14 M406 109 v20 M434 109 v12"/><rect class="clean" x="351" y="65" width="106" height="44"/><path class="mullion" d="M406 65 v44 M351 87 h106"/><path d="M356 70 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="348" y="124" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="351" y="127" width="106" height="44"/><path class="streak" d="M362 132 l8 36 M394 130 l-6 38 M426 134 l10 32"/><rect class="foam" x="351" y="127" width="106" height="44"/><path class="drip" d="M372 171 v14 M406 171 v20 M434 171 v12"/><rect class="clean" x="351" y="127" width="106" height="44"/><path class="mullion" d="M406 127 v44 M351 149 h106"/><path d="M356 132 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="348" y="186" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="351" y="189" width="106" height="44"/><path class="streak" d="M362 194 l8 36 M394 192 l-6 38 M426 196 l10 32"/><rect class="foam" x="351" y="189" width="106" height="44"/><path class="drip" d="M372 233 v14 M406 233 v20 M434 233 v12"/><rect class="clean" x="351" y="189" width="106" height="44"/><path class="mullion" d="M406 189 v44 M351 211 h106"/><path d="M356 194 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="348" y="248" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="351" y="251" width="106" height="44"/><path class="streak" d="M362 256 l8 36 M394 254 l-6 38 M426 258 l10 32"/><rect class="foam" x="351" y="251" width="106" height="44"/><path class="drip" d="M372 295 v14 M406 295 v20 M434 295 v12"/><rect class="clean" x="351" y="251" width="106" height="44"/><path class="mullion" d="M406 251 v44 M351 273 h106"/><path d="M356 256 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="348" y="310" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="351" y="313" width="106" height="44"/><path class="streak" d="M362 318 l8 36 M394 316 l-6 38 M426 320 l10 32"/><rect class="foam" x="351" y="313" width="106" height="44"/><path class="drip" d="M372 357 v14 M406 357 v20 M434 357 v12"/><rect class="clean" x="351" y="313" width="106" height="44"/><path class="mullion" d="M406 313 v44 M351 335 h106"/><path d="M356 318 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g></g><g class="c2"><g><rect x="488" y="62" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="491" y="65" width="106" height="44"/><path class="streak" d="M502 70 l8 36 M534 68 l-6 38 M566 72 l10 32"/><rect class="foam" x="491" y="65" width="106" height="44"/><path class="drip" d="M512 109 v14 M546 109 v20 M574 109 v12"/><rect class="clean" x="491" y="65" width="106" height="44"/><path class="mullion" d="M546 65 v44 M491 87 h106"/><path d="M496 70 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="488" y="124" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="491" y="127" width="106" height="44"/><path class="streak" d="M502 132 l8 36 M534 130 l-6 38 M566 134 l10 32"/><rect class="foam" x="491" y="127" width="106" height="44"/><path class="drip" d="M512 171 v14 M546 171 v20 M574 171 v12"/><rect class="clean" x="491" y="127" width="106" height="44"/><path class="mullion" d="M546 127 v44 M491 149 h106"/><path d="M496 132 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="488" y="186" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="491" y="189" width="106" height="44"/><path class="streak" d="M502 194 l8 36 M534 192 l-6 38 M566 196 l10 32"/><rect class="foam" x="491" y="189" width="106" height="44"/><path class="drip" d="M512 233 v14 M546 233 v20 M574 233 v12"/><rect class="clean" x="491" y="189" width="106" height="44"/><path class="mullion" d="M546 189 v44 M491 211 h106"/><path d="M496 194 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="488" y="248" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="491" y="251" width="106" height="44"/><path class="streak" d="M502 256 l8 36 M534 254 l-6 38 M566 258 l10 32"/><rect class="foam" x="491" y="251" width="106" height="44"/><path class="drip" d="M512 295 v14 M546 295 v20 M574 295 v12"/><rect class="clean" x="491" y="251" width="106" height="44"/><path class="mullion" d="M546 251 v44 M491 273 h106"/><path d="M496 256 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="488" y="310" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="491" y="313" width="106" height="44"/><path class="streak" d="M502 318 l8 36 M534 316 l-6 38 M566 320 l10 32"/><rect class="foam" x="491" y="313" width="106" height="44"/><path class="drip" d="M512 357 v14 M546 357 v20 M574 357 v12"/><rect class="clean" x="491" y="313" width="106" height="44"/><path class="mullion" d="M546 313 v44 M491 335 h106"/><path d="M496 318 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g></g><g class="c3"><g><rect x="628" y="62" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="631" y="65" width="106" height="44"/><path class="streak" d="M642 70 l8 36 M674 68 l-6 38 M706 72 l10 32"/><rect class="foam" x="631" y="65" width="106" height="44"/><path class="drip" d="M652 109 v14 M686 109 v20 M714 109 v12"/><rect class="clean" x="631" y="65" width="106" height="44"/><path class="mullion" d="M686 65 v44 M631 87 h106"/><path d="M636 70 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="628" y="124" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="631" y="127" width="106" height="44"/><path class="streak" d="M642 132 l8 36 M674 130 l-6 38 M706 134 l10 32"/><rect class="foam" x="631" y="127" width="106" height="44"/><path class="drip" d="M652 171 v14 M686 171 v20 M714 171 v12"/><rect class="clean" x="631" y="127" width="106" height="44"/><path class="mullion" d="M686 127 v44 M631 149 h106"/><path d="M636 132 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="628" y="186" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="631" y="189" width="106" height="44"/><path class="streak" d="M642 194 l8 36 M674 192 l-6 38 M706 196 l10 32"/><rect class="foam" x="631" y="189" width="106" height="44"/><path class="drip" d="M652 233 v14 M686 233 v20 M714 233 v12"/><rect class="clean" x="631" y="189" width="106" height="44"/><path class="mullion" d="M686 189 v44 M631 211 h106"/><path d="M636 194 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="628" y="248" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="631" y="251" width="106" height="44"/><path class="streak" d="M642 256 l8 36 M674 254 l-6 38 M706 258 l10 32"/><rect class="foam" x="631" y="251" width="106" height="44"/><path class="drip" d="M652 295 v14 M686 295 v20 M714 295 v12"/><rect class="clean" x="631" y="251" width="106" height="44"/><path class="mullion" d="M686 251 v44 M631 273 h106"/><path d="M636 256 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="628" y="310" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="631" y="313" width="106" height="44"/><path class="streak" d="M642 318 l8 36 M674 316 l-6 38 M706 320 l10 32"/><rect class="foam" x="631" y="313" width="106" height="44"/><path class="drip" d="M652 357 v14 M686 357 v20 M714 357 v12"/><rect class="clean" x="631" y="313" width="106" height="44"/><path class="mullion" d="M686 313 v44 M631 335 h106"/><path d="M636 318 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g></g><g class="c4"><g><rect x="768" y="62" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="771" y="65" width="106" height="44"/><path class="streak" d="M782 70 l8 36 M814 68 l-6 38 M846 72 l10 32"/><rect class="foam" x="771" y="65" width="106" height="44"/><path class="drip" d="M792 109 v14 M826 109 v20 M854 109 v12"/><rect class="clean" x="771" y="65" width="106" height="44"/><path class="mullion" d="M826 65 v44 M771 87 h106"/><path d="M776 70 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="768" y="124" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="771" y="127" width="106" height="44"/><path class="streak" d="M782 132 l8 36 M814 130 l-6 38 M846 134 l10 32"/><rect class="foam" x="771" y="127" width="106" height="44"/><path class="drip" d="M792 171 v14 M826 171 v20 M854 171 v12"/><rect class="clean" x="771" y="127" width="106" height="44"/><path class="mullion" d="M826 127 v44 M771 149 h106"/><path d="M776 132 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="768" y="186" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="771" y="189" width="106" height="44"/><path class="streak" d="M782 194 l8 36 M814 192 l-6 38 M846 196 l10 32"/><rect class="foam" x="771" y="189" width="106" height="44"/><path class="drip" d="M792 233 v14 M826 233 v20 M854 233 v12"/><rect class="clean" x="771" y="189" width="106" height="44"/><path class="mullion" d="M826 189 v44 M771 211 h106"/><path d="M776 194 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="768" y="248" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="771" y="251" width="106" height="44"/><path class="streak" d="M782 256 l8 36 M814 254 l-6 38 M846 258 l10 32"/><rect class="foam" x="771" y="251" width="106" height="44"/><path class="drip" d="M792 295 v14 M826 295 v20 M854 295 v12"/><rect class="clean" x="771" y="251" width="106" height="44"/><path class="mullion" d="M826 251 v44 M771 273 h106"/><path d="M776 256 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g><g><rect x="768" y="310" width="112" height="50" rx="1.5" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1.4"/><rect class="dirty" x="771" y="313" width="106" height="44"/><path class="streak" d="M782 318 l8 36 M814 316 l-6 38 M846 320 l10 32"/><rect class="foam" x="771" y="313" width="106" height="44"/><path class="drip" d="M792 357 v14 M826 357 v20 M854 357 v12"/><rect class="clean" x="771" y="313" width="106" height="44"/><path class="mullion" d="M826 313 v44 M771 335 h106"/><path d="M776 318 l18 6" stroke="rgba(255,255,255,.35)" stroke-width="1" fill="none"/></g></g></g>
- <line class="aq-hose" x1="96" y1="312" x2="392" y2="154"/><line class="aq-hose-still" x1="96" y1="312" x2="392" y2="154"/>
+ <polyline class="aq-hose" points="218,372 300,372 300,180"/>
+ <polyline class="aq-hose-still" points="218,372 300,372 300,180"/>
  <g class="aq-craft">
   <g class="aq-bob">
    <polygon class="spray-soap" points="62,6 128,46 128,-28"/>
@@ -154,7 +170,7 @@
 </svg>
    <p class="aq-phase aq-phase-soap">סבון</p>
    <p class="aq-phase aq-phase-rinse">שטיפה</p>
-   <script>
+      <script>
    (function(){
      var line = document.querySelector(".aq-illus .aq-hose");
      var craft = document.querySelector(".aq-craft");
@@ -164,33 +180,21 @@
      function place(){
        var m = new DOMMatrix(getComputedStyle(craft).transform);
        var b = bob ? new DOMMatrix(getComputedStyle(bob).transform) : new DOMMatrix();
-       line.setAttribute("x2", (m.e + b.e + 2).toFixed(1));
-       line.setAttribute("y2", (m.f + b.f + 2).toFixed(1));
+       var x = (m.e + b.e + 8).toFixed(1);
+       var y = (m.f + b.f + 8).toFixed(1);
+       line.setAttribute("points", "218,372 " + x + ",372 " + x + "," + y);
        if (!reduce) requestAnimationFrame(place);
      }
      place();
    })();
    </script>
   </figure>
+  <p class="about-lead aq-cap">מערכת שמחברת רחפן, סינון מים וסבון שמותאם ללכלוך. הלחץ והחומר נבחרים אחרי סקר של המבנה.</p>
   <div class="about-points">
    <article class="about-point"><h3>בקרת טיסה חכמה</h3><p>בקרת טיסה וצילום 4K, כדי לעבוד במקום הנכון על החזית.</p></article>
    <article class="about-point"><h3>מים באוסמוזה הפוכה</h3><p>שטיפה אחרונה במים מסוננים, כדי שהזכוכית תתייבש בלי כתמי אבנית.</p></article>
    <article class="about-point"><h3>סבון ולחץ לפי המשטח</h3><p>סבון מתכלה, והלחץ מותאם לחיפוי ולסוג הלכלוך: שומן, פיח או עובש.</p></article>
    <article class="about-point"><h3>בלי מגע, מהקרקע</h3><p>הרחפן לא נוגע בחזית. העבודה מתבצעת מהקרקע, בלי סנפלינג ובלי עובד על הקיר.</p></article>
-  </div>
- </div>
-</section>
-
-<section class="dark pad" id="about-work">
- <div class="wrap">
-  <p class="eyebrow">How it works</p>
-  <h2 class="h2" style="margin-top:14px">איך אנחנו עובדים</h2>
-  <p class="about-lead">מסקר של המבנה ועד שטיפה אחרונה במים מסוננים.</p>
-  <div class="about-steps work-steps">
-   <article><span class="n">01</span><h3>סקר אתר</h3><p>בוחנים את המבנה, סוגי המשטחים ורמת הלכלוך, ומתאימים את שיטת הניקוי.</p></article>
-   <article><span class="n">02</span><h3>תכנון ותיאום מועד</h3><p>מתכננים את העבודה וקובעים מועד שנוח לכם, עם הפרעה מינימלית לשגרת הבניין.</p></article>
-   <article><span class="n">03</span><h3>התזה</h3><p>הרחפן מתיז סבון אקולוגי ומתכלה בלחץ שמותאם לאזור.</p></article>
-   <article><span class="n">04</span><h3>שטיפה סופית</h3><p>שטיפה במים באוסמוזה הפוכה, לגימור נקי בלי כתמי מים.</p></article>
   </div>
  </div>
 </section>
