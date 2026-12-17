@@ -97,8 +97,8 @@ html[lang="he"] .about-redesign h3{font-family:TelAviv,Heebo,sans-serif;font-wei
 .aq-phase{position:absolute;top:16px;inset-inline-start:18px;margin:0;font-family:Heebo,sans-serif;font-size:13px;letter-spacing:.08em;color:#43c3f3}
 .aq-phase-soap{animation:aq-soap 12s linear infinite}
 .aq-phase-rinse{animation:aq-rinse 12s linear infinite}
-@keyframes aq-pass{0%{transform:translate(186px,52px)}42%{transform:translate(470px,58px)}50%{transform:translate(186px,52px)}92%{transform:translate(470px,58px)}100%{transform:translate(186px,52px)}}
-@keyframes aq-film{0%{opacity:0}40%{opacity:.62}52%{opacity:.62}92%,100%{opacity:0}}
+@keyframes aq-pass{0%{transform:translate(200px,118px)}42%{transform:translate(450px,124px)}50%{transform:translate(200px,118px)}92%{transform:translate(450px,124px)}100%{transform:translate(200px,118px)}}
+@keyframes aq-film{0%{opacity:0}40%{opacity:.88}52%{opacity:.88}92%,100%{opacity:0}}
 @keyframes aq-soap{0%,44%{opacity:1}50%,100%{opacity:0}}
 @keyframes aq-rinse{0%,48%{opacity:0}54%,94%{opacity:1}100%{opacity:0}}
 @keyframes aq-fall{from{transform:translateY(0);opacity:.95}to{transform:translateY(28px);opacity:0}}
