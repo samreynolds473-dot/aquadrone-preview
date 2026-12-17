@@ -1,0 +1,5 @@
+/* Shown only on service pages that have a still instead of the commercial video. */
+.svc-still .air-still{display:block;background:#0a0b0d}
+.svc-still .air-still img{position:absolute;inset:auto;left:50%;top:50%;width:auto;height:auto;max-width:100%;max-height:100%;transform:translate(-50%,-50%);object-fit:contain;object-position:center center}
+.svc-range-photo{margin-top:36px}
+.svc-range-photo img{display:block;width:auto;height:auto;max-width:100%;margin-inline:auto;object-fit:contain}
