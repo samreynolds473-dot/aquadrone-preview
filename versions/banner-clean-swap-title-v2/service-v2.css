@@ -199,6 +199,26 @@ html[dir="rtl"] #air .air-seo{direction:rtl;text-align:right}
 #more > .wrap > .svc-grid.cols-3{width:100%;margin-top:18px;gap:16px}
 #more .svc-card{aspect-ratio:auto;height:260px}
 #more .svc-card img{object-fit:cover;object-position:center center !important}
+#range .prop-trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+#range .prop-trio .prop-tile:nth-child(n+3){border-top:0}
+#range .prop-trio .prop-tile:nth-child(3){border-inline-start:1px solid rgba(15,17,21,.14)}
+#air .air-split:has(.res-cta),
+#air .air-split:has(.com-cta){grid-template-columns:minmax(240px,1fr) 750px}
+#air .res-cta,
+#air .com-cta{width:min(750px,100%);max-width:750px;height:420px}
+@media (max-width:1100px){
+  #air .air-split:has(.res-cta),
+  #air .air-split:has(.com-cta){grid-template-columns:1fr}
+  #air .res-cta,
+  #air .com-cta{justify-self:center}
+}
+@media (max-width:820px){
+  #air .res-cta,
+  #air .com-cta{width:75%;max-width:none;height:315px}
+  #range .prop-trio{grid-template-columns:1fr}
+  #range .prop-trio .prop-tile{border-inline-start:0}
+  #range .prop-trio .prop-tile + .prop-tile{border-top:1px solid rgba(15,17,21,.14)}
+}
 @media (max-width:820px){
   #more > .wrap > .svc-grid.cols-3{grid-template-columns:1fr 1fr;gap:10px}
   #more .svc-card{height:260px}
