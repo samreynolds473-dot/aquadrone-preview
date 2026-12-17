@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#0a0b0d">
 <link rel="icon" href="../assets/logos/favicon.png">
 <link rel="preload" as="image" href="../assets/img/srcset/envelope-1-1600.webp" imagesrcset="../assets/img/srcset/envelope-1-640.webp 640w, ../assets/img/srcset/envelope-1-1024.webp 1024w, ../assets/img/srcset/envelope-1-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
-<link rel="stylesheet" href="about.css?v=14">
+<link rel="stylesheet" href="about.css?v=15">
 <link rel="stylesheet" href="../styles.css?v=63">
 <link rel="stylesheet" href="../seo-layout.css?v=4">
 <!-- seo-parity -->
@@ -68,7 +68,7 @@
   </div>
   <div>
    <p class="eyebrow">הצוות</p>
-   <h2 class="h2" style="margin-top:14px">מי אנחנו</h2>
+   <h2 class="h2" style="margin-top:14px">מי <span class="accent">אנחנו</span></h2>
    <p class="about-lead">אקוודרון היא חברת ניקוי חזיתות ישראלית. הצוות שעובד מהקרקע הוא מפעילים.</p>
    <p class="about-lead">העבודה מתבצעת מהקרקע, תוך שמירה על בטיחות הצוות והסביבה, בלי סנפלינג ובלי פיגומים.</p>
    <p class="about-lead">אקוודרון פועלת בכל רחבי ישראל, עם דגש על מרכז הארץ, אזור השרון, תל אביב וגוש דן.</p>
@@ -76,24 +76,13 @@
  </div>
 </section>
 
-<section class="dark pad" id="about-drone">
- <div class="wrap about-split">
-  <div class="frame"><img src="../assets/img/srcset/envelope-2-1600.webp" srcset="../assets/img/srcset/envelope-2-640.webp 640w, ../assets/img/srcset/envelope-2-1024.webp 1024w, ../assets/img/srcset/envelope-2-1600.webp 1600w" alt="רחפן מתיז מים על קיר בהיר גבוה" width="1600" height="1200"></div>
-  <div>
-   <p class="eyebrow">הרחפן</p>
-   <h2 class="h2" style="margin-top:14px">צינור מהקרקע. התזה על החזית.</h2>
-   <p class="about-lead">הרחפן מחובר בצינור למערכת שעומדת על הקרקע. הוא טס לאורך החזית ומרסס מים וסבון, והצוות שמפעיל אותו נשאר למטה.</p>
-   <p class="about-lead">כך מנקים חזיתות, חלונות, חיפויים ופאנלים סולאריים, וגם גגות, מיכלים וכיפות. הרחפן מגיע לפינות ולגובה בלי לעמוד על המרפסת ובלי להיכנס לדירה.</p>
-   <p class="about-lead">הניקוי מהיר יותר, עם קיצור של עד 80% בזמן הביצוע לעומת שיטות עם פיגומים, ופחות הפרעה לדיירים ולעסקים.</p>
-  </div>
- </div>
-</section>
 
 <section class="dark pad" id="about-work">
  <div class="wrap">
   <p class="eyebrow">How it works</p>
   <h2 class="h2" style="margin-top:14px">איך אנחנו עובדים</h2>
   <p class="about-lead">מסקר של המבנה ועד שטיפה אחרונה במים מסוננים.</p>
+  <div class="work-row">
   <div class="about-steps work-steps">
    <article><span class="n">01</span><h3>סקר אתר</h3><p>בוחנים את המבנה, סוגי המשטחים ורמת הלכלוך, ומתאימים את שיטת הניקוי.</p></article>
    <article><span class="n">02</span><h3>תכנון ותיאום מועד</h3><p>מתכננים את העבודה וקובעים מועד שנוח לכם, עם הפרעה מינימלית לשגרת הבניין.</p></article>
@@ -101,7 +90,8 @@
    <article><span class="n">04</span><h3>שטיפה סופית</h3><p>שטיפה במים באוסמוזה הפוכה, לגימור נקי בלי כתמי מים.</p></article>
   </div>
  <figure class="aq-illus">
-   <svg viewBox="0 0 960 420" role="img" aria-label="A tethered drone soaping a facade, then rinsing it clean">
+   <div class="aq-stages" aria-hidden="true"><span class="s-soap">סבון</span><span class="sep">←</span><span class="s-rinse">שטיפה במים</span><span class="sep">←</span><span class="s-clean">נקי</span></div>
+<svg viewBox="0 0 960 420" role="img" aria-label="A tethered drone soaping a facade, then rinsing it clean">
  <defs>
   <linearGradient id="gDirty" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a6258"/><stop offset="1" stop-color="#3a3834"/></linearGradient>
   <pattern id="foamPat" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#fff"/><circle cx="6" cy="5" r="1.1" fill="#e7f6ff"/></pattern>
@@ -139,6 +129,7 @@
  <polyline class="aq-hose-still" points="218,372 300,372 300,180"/>
  <g class="aq-craft">
   <g class="aq-bob">
+<g class="aq-now"><text class="aq-now-soap" x="4" y="-20" text-anchor="middle">סבון</text><text class="aq-now-rinse" x="4" y="-20" text-anchor="middle">שטיפה במים</text><text class="aq-now-clean" x="4" y="-20" text-anchor="middle">נקי</text></g>
    <polygon class="spray-soap" points="62,6 128,46 128,-28"/>
    <polygon class="spray-rinse" points="62,6 136,54 136,-36"/>
    <g class="soap-dots" fill="#f7fbff">
@@ -168,8 +159,7 @@
   </g>
  </g>
 </svg>
-   <p class="aq-phase aq-phase-soap">סבון</p>
-   <p class="aq-phase aq-phase-rinse">שטיפה</p>
+
       <script>
    (function(){
      var line = document.querySelector(".aq-illus .aq-hose");
@@ -189,6 +179,7 @@
    })();
    </script>
   </figure>
+  </div>
   <p class="about-lead aq-cap">מערכת שמחברת רחפן, סינון מים וסבון שמותאם ללכלוך. הלחץ והחומר נבחרים אחרי סקר של המבנה.</p>
   <div class="about-points">
    <article class="about-point"><h3>בקרת טיסה חכמה</h3><p>בקרת טיסה וצילום 4K, כדי לעבוד במקום הנכון על החזית.</p></article>
@@ -227,6 +218,19 @@
   </div>
   <div class="qa-list">
    <div class="qa"><button aria-expanded="false">למה ניקוי עם רחפן עדיף על השיטה המסורתית?<span class="pm"><svg><use href="#i-plus"/></svg></span></button><div class="a"><div><p>הוא בטוח יותר, מהיר יותר, גורם לפחות הפרעה לדיירים ולעסקים, לא דורש פיגומים, וחוסך בעלויות.</p></div></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark pad" id="about-drone">
+ <div class="wrap about-split">
+  <div class="frame"><img src="../assets/img/srcset/envelope-2-1600.webp" srcset="../assets/img/srcset/envelope-2-640.webp 640w, ../assets/img/srcset/envelope-2-1024.webp 1024w, ../assets/img/srcset/envelope-2-1600.webp 1600w" alt="רחפן מתיז מים על קיר בהיר גבוה" width="1600" height="1200"></div>
+  <div>
+   <p class="eyebrow">הרחפן</p>
+   <h2 class="h2" style="margin-top:14px">צינור מהקרקע. התזה על החזית.</h2>
+   <p class="about-lead">הרחפן מחובר בצינור למערכת שעומדת על הקרקע. הוא טס לאורך החזית ומרסס מים וסבון, והצוות שמפעיל אותו נשאר למטה.</p>
+   <p class="about-lead">כך מנקים חזיתות, חלונות, חיפויים ופאנלים סולאריים, וגם גגות, מיכלים וכיפות. הרחפן מגיע לפינות ולגובה בלי לעמוד על המרפסת ובלי להיכנס לדירה.</p>
+   <p class="about-lead">הניקוי מהיר יותר, עם קיצור של עד 80% בזמן הביצוע לעומת שיטות עם פיגומים, ופחות הפרעה לדיירים ולעסקים.</p>
   </div>
  </div>
 </section>
