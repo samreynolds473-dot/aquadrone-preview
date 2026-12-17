@@ -86,3 +86,25 @@ html[lang="he"] .about-redesign h3{font-family:TelAviv,Heebo,sans-serif;font-wei
   #about-us .frame,#about-us .frame img{height:220px;max-height:220px}
   #about-us .h2{font-size:clamp(26px,7vw,32px)}
 }
+.aq-illus{position:relative;margin:28px 0 8px;border-radius:18px;overflow:hidden;background:#0b0b0d}
+.aq-illus svg{display:block;width:100%;height:auto}
+.aq-craft{transform-box:fill-box;transform-origin:0 0;animation:aq-pass 12s linear infinite}
+.aq-film{opacity:0;animation:aq-film 12s linear infinite}
+.aq-soap-spray{animation:aq-soap 12s linear infinite}
+.aq-rinse-spray{opacity:0;animation:aq-rinse 12s linear infinite}
+.aq-drop{animation:aq-fall .8s linear infinite}
+.aq-drop.d2{animation-delay:.15s}.aq-drop.d3{animation-delay:.3s}.aq-drop.d4{animation-delay:.45s}.aq-drop.d5{animation-delay:.6s}
+.aq-phase{position:absolute;top:16px;inset-inline-start:18px;margin:0;font-family:Heebo,sans-serif;font-size:13px;letter-spacing:.08em;color:#43c3f3}
+.aq-phase-soap{animation:aq-soap 12s linear infinite}
+.aq-phase-rinse{animation:aq-rinse 12s linear infinite}
+@keyframes aq-pass{0%{transform:translate(186px,52px)}42%{transform:translate(470px,58px)}50%{transform:translate(186px,52px)}92%{transform:translate(470px,58px)}100%{transform:translate(186px,52px)}}
+@keyframes aq-film{0%{opacity:0}40%{opacity:.62}52%{opacity:.62}92%,100%{opacity:0}}
+@keyframes aq-soap{0%,44%{opacity:1}50%,100%{opacity:0}}
+@keyframes aq-rinse{0%,48%{opacity:0}54%,94%{opacity:1}100%{opacity:0}}
+@keyframes aq-fall{from{transform:translateY(0);opacity:.95}to{transform:translateY(28px);opacity:0}}
+@media (prefers-reduced-motion:reduce){
+  .aq-craft,.aq-film,.aq-soap-spray,.aq-rinse-spray,.aq-drop,.aq-phase{animation:none}
+  .aq-craft{transform:translate(320px,55px)}
+  .aq-film{opacity:.4}
+  .aq-rinse-spray,.aq-phase-rinse{opacity:0}
+}
