@@ -86,8 +86,12 @@ html[lang="he"] .about-redesign h3{font-family:TelAviv,Heebo,sans-serif;font-wei
   #about-us .frame,#about-us .frame img{height:220px;max-height:220px}
   #about-us .h2{font-size:clamp(26px,7vw,32px)}
 }
-#about-team .about-team-frame{position:relative;overflow:hidden;border-radius:18px;aspect-ratio:1248/900;background:#111}
-#about-team .about-team-frame img{position:absolute;left:0;top:-22%;width:calc(100% / .78);height:calc(100% / .78);max-width:none}
+#about-team .about-team-frame{border-radius:18px;overflow:hidden;aspect-ratio:1600/1411;background:#111}
+#about-team .about-team-frame img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
+#about-drone.pad{padding:clamp(32px,4vw,56px) 0}
+#about-drone .about-split{align-items:center;gap:36px}
+#about-drone .frame{min-height:0;height:auto;border-radius:18px;overflow:hidden}
+#about-drone .frame img{width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:1600/1200;object-fit:contain;display:block}
 #about-work .work-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 28px;margin-top:28px;position:relative}
 #about-work .work-steps::before{content:"";position:absolute;top:58px;inset-inline:8%;height:1px;background:rgba(67,195,243,.55)}
 #about-work .work-steps article{padding:0;border:0}
@@ -133,7 +137,6 @@ html[lang="he"] .about-redesign h3{font-family:TelAviv,Heebo,sans-serif;font-wei
 @keyframes aq-fall{from{transform:translateY(0);opacity:.9}to{transform:translateY(26px);opacity:0}}
 @keyframes aq-spin{to{transform:rotate(360deg)}}
 @media (max-width:820px){
-  #about-team .about-team-frame{aspect-ratio:4/3}
   #about-work .work-steps{grid-template-columns:1fr;padding-inline-start:36px;gap:20px}
   #about-work .work-steps::before{top:6px;bottom:6px;height:auto;width:1px;inset-inline:auto;inset-inline-start:14px}
   #about-work .work-steps .n{margin-bottom:8px}
