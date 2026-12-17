@@ -191,9 +191,7 @@ html[lang="he"] .home-benefits .bcard h3{font-family:TelAviv,Heebo,sans-serif;fo
 .ba-ph-after{background:linear-gradient(160deg,#3c444e,#22262c)}
 .media-card{position:relative;border-radius:var(--r-lg);overflow:hidden;background:#111}
 .media-card video{width:100%;height:100%;object-fit:cover}
-#results .media-card .air-fill{object-fit:cover;object-position:center center;filter:blur(16px) brightness(.48);transform:scale(1.12)}
-#results .media-card .air-fit{position:absolute;z-index:1;left:50%;top:50%;width:auto;height:78%;aspect-ratio:16/9;max-width:none;object-fit:cover;object-position:center center;transform:translate(-50%,-50%)}
-#results .media-card .cap{z-index:2}
+#results .media-card > video{position:relative;inset:auto;width:100%;height:100%;object-fit:cover;object-position:center center;transform:none;filter:none}
 .media-card .cap{position:absolute;inset-inline:0;bottom:0;padding:26px;background:linear-gradient(0deg,rgba(0,0,0,.85),transparent)}
 .media-card .cap h3{font-size:22px;font-weight:600}
 .media-card .cap p{font-size:14px;color:rgba(255,255,255,.75)}
