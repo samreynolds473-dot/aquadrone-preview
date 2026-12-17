@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#0a0b0d">
 <link rel="icon" href="../../assets/logos/favicon.png">
 <link rel="preload" as="image" href="../../assets/img/srcset/envelope-1-1600.webp" imagesrcset="../../assets/img/srcset/envelope-1-640.webp 640w, ../../assets/img/srcset/envelope-1-1024.webp 1024w, ../../assets/img/srcset/envelope-1-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
-<link rel="stylesheet" href="../../about/about.css?v=14">
+<link rel="stylesheet" href="../../about/about.css?v=15">
 <link rel="stylesheet" href="../../styles.css?v=63">
 <link rel="stylesheet" href="../../seo-layout.css?v=4">
 <link rel="stylesheet" href="../en.css?v=6">
@@ -69,7 +69,7 @@
   </div>
   <div>
    <p class="eyebrow">The team</p>
-   <h2 class="h2" style="margin-top:14px">Who we are</h2>
+   <h2 class="h2" style="margin-top:14px">Who <span class="accent">we</span> are</h2>
    <p class="about-lead">Aquadrone is a facade cleaning company in Israel. The crew that works from the ground are the operators.</p>
    <p class="about-lead">All work is carried out from the ground, keeping the team and the surroundings safe, with no rope access and no scaffolding.</p>
    <p class="about-lead">We work throughout Israel, with a focus on central Israel, the Sharon, Tel Aviv and Gush Dan.</p>
@@ -77,24 +77,13 @@
  </div>
 </section>
 
-<section class="dark pad" id="about-drone">
- <div class="wrap about-split">
-  <div class="frame"><img src="../../assets/img/srcset/envelope-2-1600.webp" srcset="../../assets/img/srcset/envelope-2-640.webp 640w, ../../assets/img/srcset/envelope-2-1024.webp 1024w, ../../assets/img/srcset/envelope-2-1600.webp 1600w" alt="A drone spraying a tall pale wall" width="1600" height="1200"></div>
-  <div>
-   <p class="eyebrow">The drone</p>
-   <h2 class="h2" style="margin-top:14px">A hose from the ground. Spray on the facade.</h2>
-   <p class="about-lead">The drone is connected by a hose to a system that stays on the ground. It flies along the facade and sprays water and detergent, and the crew operating it stays down below.</p>
-   <p class="about-lead">That is how we clean facades, windows, cladding and solar panels, and also roofs, tanks and domes. The drone reaches corners and height without standing on a balcony or entering a flat.</p>
-   <p class="about-lead">The work is faster, with up to 80% less working time than methods that use scaffolding, and less disruption for residents and businesses.</p>
-  </div>
- </div>
-</section>
 
 <section class="dark pad" id="about-work">
  <div class="wrap">
   <p class="eyebrow">How it works</p>
   <h2 class="h2" style="margin-top:14px">How we work</h2>
   <p class="about-lead">From a look at the building to a last rinse with filtered water.</p>
+  <div class="work-row">
   <div class="about-steps work-steps">
    <article><span class="n">01</span><h3>Site survey</h3><p>We look at the building, the surfaces and how dirty they are, and match the cleaning method.</p></article>
    <article><span class="n">02</span><h3>Planning &amp; scheduling</h3><p>We plan the job and book a time that suits you, with minimal disruption to the building's routine.</p></article>
@@ -102,7 +91,8 @@
    <article><span class="n">04</span><h3>Final rinse</h3><p>A reverse-osmosis rinse, for a clean finish without water spots.</p></article>
   </div>
  <figure class="aq-illus">
-   <svg viewBox="0 0 960 420" role="img" aria-label="A tethered drone soaping a facade, then rinsing it clean">
+   <div class="aq-stages" aria-hidden="true"><span class="s-soap">Soap</span><span class="sep">→</span><span class="s-rinse">Water rinse</span><span class="sep">→</span><span class="s-clean">Clean</span></div>
+<svg viewBox="0 0 960 420" role="img" aria-label="A tethered drone soaping a facade, then rinsing it clean">
  <defs>
   <linearGradient id="gDirty" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a6258"/><stop offset="1" stop-color="#3a3834"/></linearGradient>
   <pattern id="foamPat" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#fff"/><circle cx="6" cy="5" r="1.1" fill="#e7f6ff"/></pattern>
@@ -140,6 +130,7 @@
  <polyline class="aq-hose-still" points="218,372 300,372 300,180"/>
  <g class="aq-craft">
   <g class="aq-bob">
+<g class="aq-now"><text class="aq-now-soap" x="4" y="-20" text-anchor="middle">Soap</text><text class="aq-now-rinse" x="4" y="-20" text-anchor="middle">Water rinse</text><text class="aq-now-clean" x="4" y="-20" text-anchor="middle">Clean</text></g>
    <polygon class="spray-soap" points="62,6 128,46 128,-28"/>
    <polygon class="spray-rinse" points="62,6 136,54 136,-36"/>
    <g class="soap-dots" fill="#f7fbff">
@@ -169,8 +160,7 @@
   </g>
  </g>
 </svg>
-   <p class="aq-phase aq-phase-soap">Soap</p>
-   <p class="aq-phase aq-phase-rinse">Rinse</p>
+
       <script>
    (function(){
      var line = document.querySelector(".aq-illus .aq-hose");
@@ -190,6 +180,7 @@
    })();
    </script>
   </figure>
+  </div>
   <p class="about-lead aq-cap">A system that joins the drone, water filtration and detergent matched to the dirt. Pressure and product are chosen after a look at the building.</p>
   <div class="about-points">
    <article class="about-point"><h3>Smart flight control</h3><p>Smart flight control and 4K footage, so the work lands on the right part of the facade.</p></article>
@@ -228,6 +219,19 @@
   </div>
   <div class="qa-list">
    <div class="qa"><button aria-expanded="false">Why is drone cleaning better than the traditional method?<span class="pm"><svg><use href="#i-plus"/></svg></span></button><div class="a"><div><p>It is safer, faster, causes less disruption for residents and businesses, needs no scaffolding, and saves cost.</p></div></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark pad" id="about-drone">
+ <div class="wrap about-split">
+  <div class="frame"><img src="../../assets/img/srcset/envelope-2-1600.webp" srcset="../../assets/img/srcset/envelope-2-640.webp 640w, ../../assets/img/srcset/envelope-2-1024.webp 1024w, ../../assets/img/srcset/envelope-2-1600.webp 1600w" alt="A drone spraying a tall pale wall" width="1600" height="1200"></div>
+  <div>
+   <p class="eyebrow">The drone</p>
+   <h2 class="h2" style="margin-top:14px">A hose from the ground. Spray on the facade.</h2>
+   <p class="about-lead">The drone is connected by a hose to a system that stays on the ground. It flies along the facade and sprays water and detergent, and the crew operating it stays down below.</p>
+   <p class="about-lead">That is how we clean facades, windows, cladding and solar panels, and also roofs, tanks and domes. The drone reaches corners and height without standing on a balcony or entering a flat.</p>
+   <p class="about-lead">The work is faster, with up to 80% less working time than methods that use scaffolding, and less disruption for residents and businesses.</p>
   </div>
  </div>
 </section>
