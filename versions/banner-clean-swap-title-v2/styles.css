@@ -341,6 +341,9 @@ html[lang="he"] .home-benefits .bcard h3{font-family:TelAviv,Heebo,sans-serif;fo
 
 /* faq */
 .faq .wrap{display:grid;grid-template-columns:1fr 1.35fr;gap:80px}
+@media (min-width:1024px){
+  #faq .qa-list.faq-cols{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,auto);grid-auto-flow:column;column-gap:40px;align-items:start}
+}
 .faq .intro .lead{margin:22px 0 32px}
 .qa{border-bottom:1px solid #d7dbe0}
 .qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;background:none;border:0;padding:26px 0;text-align:start;font-size:20px;font-weight:500;cursor:pointer;color:var(--ink)}
