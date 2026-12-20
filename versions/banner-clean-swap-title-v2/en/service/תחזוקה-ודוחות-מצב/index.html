@@ -105,6 +105,61 @@ html[dir="ltr"] .maint .hero::after{background:linear-gradient(180deg,rgba(5,6,8
 }
 
 .maint .ico{display:block;width:28px;height:28px;margin:0 0 12px;background:none;border:0;box-shadow:none;overflow:visible}
+
+.maint .care-photos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+.maint .care-photos figure{margin:0}
+.maint .care-photos img{width:100%;height:auto;display:block;border-radius:18px}
+.maint .care-photos figcaption{margin-top:10px;color:#c5cdd6;font-size:15px;line-height:1.55}
+.maint .light .care-photos figcaption{color:#3c4652}
+.maint .care-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.maint .dash{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:40px;align-items:center}
+.maint .dash-list{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:14px}
+.maint .dash-list li{padding-inline-start:16px;border-inline-start:2px solid #43c3f3;color:#3c4652;font-size:16px;line-height:1.55}
+.maint .laptop{min-width:0;max-width:100%}
+.maint .laptop-lid{background:#1b1f24;border-radius:16px 16px 6px 6px;padding:10px 10px 12px;border:1px solid #2a3138}
+.maint .laptop-base{height:12px;margin:0 10%;background:#c5ccd3;border-radius:0 0 10px 10px}
+.maint .aq-app{background:#f7f9fb;border-radius:8px;overflow:hidden;color:#1b3142;font-family:Heebo,Arial,sans-serif}
+.maint .aq-top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;background:#fff;border-bottom:1px solid #e4eaef}
+.maint .aq-top strong{letter-spacing:.08em;font-size:12px}
+.maint .aq-top span{color:#5d6b78;font-size:11px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.maint .aq-body{display:grid;grid-template-columns:124px minmax(0,1fr)}
+.maint .aq-side{display:flex;flex-direction:column;gap:4px;padding:10px 8px;background:#eef3f6;font-size:11px;color:#3c4c5a}
+.maint .aq-side span{padding:6px 8px;border-radius:6px;line-height:1.3;white-space:nowrap}
+html[dir="ltr"] .maint .aq-body{grid-template-columns:156px minmax(0,1fr)}
+.maint .aq-side .on{background:#fff;color:#0d3b52;font-weight:600}
+.maint .aq-main{padding:10px;min-width:0}
+.maint .aq-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.maint .aq-kpis div{background:#fff;border:1px solid #e4eaef;border-radius:8px;padding:8px 6px;min-width:0}
+.maint .aq-kpis small{display:block;color:#6a7782;font-size:10px;line-height:1.3}
+.maint .aq-kpis b{display:block;margin-top:4px;font-size:12px;font-weight:700;line-height:1.25}
+.maint .aq-feed{margin-top:8px;background:#fff;border:1px solid #e4eaef;border-radius:8px;padding:8px 10px}
+.maint .aq-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.maint .aq-tags i{font-style:normal;font-size:11px;line-height:1;padding:4px 8px;border-radius:999px;background:#eef3f6;color:#1b3142}
+.maint .aq-tags .t-crack{background:#f8efe8;color:#8a4b22}
+.maint .aq-tags .t-moist{background:#e7f6fc;color:#0c6f93}
+.maint .aq-tags .t-seal{background:#eef1f6;color:#3d5270}
+.maint .aq-tags .t-ok{background:#e8f6ee;color:#1d6b45}
+.maint .aq-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-top:1px solid #eef2f5;font-size:12px;line-height:1.35}
+.maint .aq-row span{min-width:0}
+.maint .aq-row em{font-style:normal;color:#0c6f93;font-size:11px;white-space:nowrap}
+@media (max-width:1100px){
+  .maint .care-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:980px){
+  .maint .dash{grid-template-columns:1fr;gap:28px}
+  .maint .care-photos{grid-template-columns:1fr}
+}
+@media (max-width:700px){
+  .maint .care-grid{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .maint .aq-body{grid-template-columns:1fr}
+  .maint .aq-side{flex-direction:row;flex-wrap:wrap}
+  html[dir="ltr"] .maint .aq-body{grid-template-columns:1fr}
+  .maint .aq-kpis{grid-template-columns:1fr 1fr}
+  .maint .aq-top{flex-wrap:wrap}
+  .maint .aq-top span{white-space:normal}
+}
 </style>
 </head>
 <body class="maint">
@@ -122,7 +177,7 @@ html[dir="ltr"] .maint .hero::after{background:linear-gradient(180deg,rgba(5,6,8
    <h1><span>AquaCare</span><span class="hero-sub">Maintenance &amp; Condition Reports</span></h1>
    <p class="hero-line">Your building deserves full care, all in one package</p>
    <p class="hero-track">Track your building's condition consistently</p>
-   <p class="hero-intro">Cleaning, photography and mapping, and a condition report. Aquadrone cleans facades and windows by drone, photographs the envelope and builds a model, and prepares a condition report once a year.</p>
+   <p class="hero-intro">Cleaning, photography and mapping, and a condition report. Aquadrone cleans facades and windows by drone, photographs the envelope and builds a model, and prepares a condition report once a year. Aquadrone is the first to offer landlords and building managers an innovative all-in-one package combining drone cleaning, facade mapping, annual condition reports, and the AquaCare dashboard.</p>
   </div>
  </div>
 </section>
@@ -265,24 +320,19 @@ html[dir="ltr"] .maint .hero::after{background:linear-gradient(180deg,rgba(5,6,8
   </div>
  </div>
 </section>
-<section class="dark pad" id="clean">
+<section class="light pad" id="care">
  <div class="wrap">
-  <div class="media-row"><figure class="media-shot"><img src="../../../assets/img/srcset/envelope-1-1600.webp" alt="A drone spraying a brick and stone facade, with a worker in a high-visibility vest beside it" width="1600" height="1200" loading="lazy"></figure><div><h2 class="h2">Cleaning <span class="accent">by drone</span></h2>
-  <p class="lead" style="margin-top:18px">Cleaning is separate from the condition report. The report is once a year, and cleaning follows the frequency agreed with the client.</p>
-  </div></div>
-  <div class="benefits trio" style="margin-top:28px">
+  <h2 class="h2">Drone cleaning <span class="accent">&amp; envelope inspection</span></h2>
+  <p class="lead" style="margin-top:18px">Cleaning is separate from the condition report. The report is once a year, and cleaning follows the frequency agreed with the client. The inspection covers the facade and the roof, and the findings go into the report Aquadrone prepares.</p>
+  <div class="care-photos">
+   <figure><img src="../../../assets/img/srcset/envelope-1-1600.webp" alt="A drone spraying a brick and stone facade, with a worker in a high-visibility vest beside it" width="1600" height="1200" loading="lazy"><figcaption>Drone cleaning from the ground, with no scaffold and no rope access.</figcaption></figure>
+   <figure><img src="../../../assets/img/aquacare/aerial-mapping.webp" alt="A nadir aerial photograph of city rooftops" width="1600" height="900" loading="lazy"><figcaption>Photography, mapping and an envelope check of the facade and the roof.</figcaption></figure>
+  </div>
+  <div class="care-grid">
    <article class="bcard"><div><h3>Facades</h3><p>The drone cleans the cladding from the ground, with no scaffold, no boom lift and no rope access. Nobody is on ropes outside the windows, and the crew stays down.</p><details class="more"><summary>Read more</summary><p>Pressure and the cleaning agent are chosen for the cladding. Stone, glass and metal are not washed at the same force, because a constant high pressure can damage the facade.</p><p>Dust, soot and salt come off in a wash matched to the surface, not in one method for the whole building.</p></details></div></article>
    <article class="bcard"><div><h3>Windows and frames</h3><p>The work includes the outer side of the glass and the frames. Pressure and the cleaning agent are matched to the glass and the frame, as in Aquadrone's window washing.</p><details class="more"><summary>Read more</summary><p>The last rinse uses reverse-osmosis filtered water, so the glass dries clean without water marks and without streaks.</p><p>The cleaning date is set with the client, on a work plan, and not on the fixed date of the report.</p></details></div></article>
    <article class="bcard"><div><h3>Without closing the building</h3><p>Work is from the ground, facade by facade, and the crew says in advance which side is being worked that day. The entrance stays open.</p><details class="more"><summary>Read more</summary><p>There is no scaffold on the pavement and no lift closing off a facade. The drone reaches floors that are hard to clean from inside.</p><p>Cleaning can go on while the building is in use, on the days and hours agreed with management.</p></details></div></article>
-  </div>
- </div>
-</section>
-<section class="light pad" id="inspect">
- <div class="wrap">
-  <div class="media-row flip"><figure class="media-shot"><img src="../../../assets/img/aquacare/aerial-mapping.webp" alt="A nadir aerial photograph of city rooftops" width="1600" height="900" loading="lazy"></figure><div class="center" style="text-align:start"><h2 class="h2">What the <span class="accent">inspection includes</span></h2>
-  <p class="lead" style="margin-top:18px">Photography, mapping and a look at the envelope. The drone covers the facade and the roof, and the findings go into the report Aquadrone prepares.</p>
-  </div></div>
-  <div class="inspect-grid">
+  
    <article class="bcard"><div><svg class="ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 8l1.5-2h7L19 8"/><rect x="4" y="8" width="20" height="14" rx="2"/><circle cx="14" cy="15" r="3.5"/></svg><h3>High-resolution photos</h3><p>The drone flies close to the facade, floor by floor, and photographs with a high overlap. The photos are built into one continuous image of the whole facade, including detail that is hard to see from the ground.</p></div></article>
    <article class="bcard"><div><svg class="ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 20.5a3.2 3.2 0 0 0 0-6.4V6"/><circle cx="14" cy="5" r="1.4"/><path d="M9 11c1.6.8 1.6 2.4 0 3.4M19 11c-1.6.8-1.6 2.4 0 3.4"/></svg><h3>Thermal imaging</h3><p>A thermal camera reads heat, not light, and marks where a wall, roof or window is warmer or colder than it should be. That shows heat escaping, thermal bridges, and moisture or water getting in that is not always visible to the eye.</p></div></article>
    <article class="bcard"><div><svg class="ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4l8 4.5v9L14 22l-8-4.5v-9z"/><path d="M14 13.2l8-4.5M14 13.2v8.8M14 13.2L6 8.7"/></svg><h3>3D model</h3><p>The same photos are used to build a 3D model of the envelope, with a texture that can be looked at from any angle. The model records the condition, and a repeat flight on the same path shows what changed.</p></div></article>
@@ -291,6 +341,38 @@ html[dir="ltr"] .maint .hero::after{background:linear-gradient(180deg,rgba(5,6,8
    <article class="bcard"><div><svg class="ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h16v16H6z"/><path d="M11 6l3 5-3 2 4 9"/></svg><h3>Cracks</h3><p>The photos pick up cracks in render, in concrete and between cladding stones. Each crack is marked on the facade, and it can be compared with the following year's report.</p></div></article>
    <article class="bcard"><div><svg class="ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="8" height="8"/><rect x="15" y="5" width="8" height="8"/><rect x="5" y="15" width="8" height="8"/><rect x="15" y="15" width="8" height="8"/></svg><h3>Tiles and cladding</h3><p>The check looks for tiles and cladding stones that are loose, cracked or missing, and for render that is peeling off the wall. Loose cladding is marked in place, before a piece falls to the street.</p></div></article>
    <article class="bcard"><div><svg class="ico" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h16M6 14h16M6 21h16"/><path d="M14 5v18"/></svg><h3>Sealing and joints</h3><p>The close-ups show joints, cladding edges and sealing problems. Moisture stains and corrosion around reinforcement steel go on the same map.</p></div></article>
+  
+  </div>
+ </div>
+</section>
+<section class="light pad" id="portal">
+ <div class="wrap dash">
+  <div class="dash-copy">
+   <h2 class="h2">The full history of your building <span class="accent">in AquaCare</span></h2>
+   <p class="lead">With an AquaCare plan, clients get direct access to the AquaCare building-condition dashboard. Aquadrone handles the administration and uploads condition reports, high-res photos, thermal scans, 3D models, and full maintenance records in one place.</p>
+   <ul class="dash-list">
+    <li>A dedicated building portal that is always available, with all documentation, reports, and mapping gathered in one place</li>
+    <li>All work and defects are documented with reports and photos — especially useful when board members or managers change, or tenants have questions</li>
+    <li>A complete history builds up over time and gives landlords and managers full transparency with far less administration</li>
+   </ul>
+  </div>
+  <div class="laptop" aria-hidden="true">
+   <div class="laptop-lid"><div class="aq-app">
+    <div class="aq-top"><strong>AQUACARE</strong><span>Commercial Tower — Envelope</span></div>
+    <div class="aq-body">
+     <div class="aq-side"><span class="on">Overview</span><span>Condition reports</span><span>Defects map</span><span>Thermal imaging</span><span>Cleaning records</span></div>
+     <div class="aq-main">
+      <div class="aq-kpis"><div><small>Last inspection</small><b>Yearly report</b></div><div><small>Envelope status</small><b>Tracked</b></div><div><small>Open defects</small><b>3</b></div><div><small>Last cleaning</small><b>On plan</b></div></div>
+      <div class="aq-feed">
+       <div class="aq-tags"><i class="t-crack">Crack</i><i class="t-moist">Moisture</i><i class="t-seal">Seal</i><i class="t-ok">Clear</i></div>
+       <div class="aq-row"><span>Yearly condition report</span><em>Ready</em></div>
+       <div class="aq-row"><span>Thermal map — west facade</span><em>Saved</em></div>
+       <div class="aq-row"><span>Periodic cleaning record</span><em>Updated</em></div>
+      </div>
+     </div>
+    </div>
+   </div></div>
+   <div class="laptop-base"></div>
   </div>
  </div>
 </section>
