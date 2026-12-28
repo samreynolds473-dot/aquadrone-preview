@@ -384,9 +384,10 @@ html[lang="he"] .seo-guide-title{
   #faq .qa button{font-size:17px}
 }
 
-/* Hebrew section headings on the 4 main service pages only (body.svc-nera-h2).
+/* Hebrew light-section headings on the 4 main service pages only (body.svc-nera-h2).
+   Dark-section and CTA-banner h2.h2 headings stay on the previous face.
    AquaCare, cleaning-at-height, and English pages also load this file. */
-html[lang="he"] body.svc-nera-h2 h2.h2{
+html[lang="he"] body.svc-nera-h2 section.light h2.h2{
   font-family:'Merhav Nera',Heebo,sans-serif;
   font-weight:700;
   font-synthesis:weight;
