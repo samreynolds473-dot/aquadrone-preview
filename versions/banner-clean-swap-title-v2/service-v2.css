@@ -161,7 +161,7 @@
 #commercial-ops .ops-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
 #commercial-ops .ops-grid .bcard{grid-template-columns:1fr;align-content:start;padding:28px 24px;min-height:100%}
 #commercial-ops .ops-grid .bcard h3{font-size:22px;line-height:1.25;margin:0 0 8px}
-html[lang="he"] #commercial-ops .ops-grid .bcard h3{font-family:'Merhav Nera',Heebo,sans-serif;font-weight:700;font-synthesis:weight}
+html[lang="he"] #commercial-ops .ops-grid .bcard h3{font-family:'Merhav Nera',Heebo,sans-serif;font-weight:700;font-synthesis:weight;letter-spacing:.03em}
 #commercial-ops .ops-grid .bcard:not(:has(p)){align-content:center;min-height:132px}
 #commercial-ops .ops-grid .bcard:not(:has(p)) h3{margin:0}
 #commercial-ops .ops-grid .bcard p{font-size:16px;line-height:1.55;color:rgba(255,255,255,.78)}
