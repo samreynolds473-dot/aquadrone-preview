@@ -301,8 +301,9 @@ html[lang="he"] .home-benefits .bcard h3{font-family:TelAviv,Heebo,sans-serif;fo
 .marquee .half,.marquee .set{display:flex;align-items:center;flex:none}
 .marquee .set{gap:64px;padding-inline-end:64px}
 .marquee img{height:46px;width:auto;max-width:210px;flex:none;object-fit:contain;filter:brightness(0) invert(.38);opacity:.95;transition:filter .25s ease,opacity .25s ease}
+.marquee img[src*="elbit.svg"]{filter:grayscale(1) brightness(.55)}
 .marquee img.is-tall{height:78px;max-width:120px}
-.marquee img:hover{filter:none;opacity:1}
+.marquee img:hover,.marquee img[src*="elbit.svg"]:hover{filter:none;opacity:1}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* systems */
